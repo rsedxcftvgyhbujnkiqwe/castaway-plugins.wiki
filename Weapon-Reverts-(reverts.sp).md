@@ -120,7 +120,7 @@ case 450: { if (ItemIsEnabled(Wep_Atomizer)) {
 	TF2Items_SetAttribute(item1, 3, 773, 1.0); // single wep deploy time increased
 }}
 ```
-### 4 - OnGameEvent - post_inventory_application (caching block)
+#### 4 - OnGameEvent - post_inventory_application (caching block)
 This block is what tells the plugin which reverts a player has equipped. It is used for any weapons that have special code related reverts that aren't handled just by attributes, but also for information dumps.
 
 Ensure you use the correct enum, and that all the correct weapon indexes are checked. See the above section for more info on indexes.
