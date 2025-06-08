@@ -1,0 +1,94 @@
+## Purpose
+This plugin is the main feature of this repo. It features weapon reverts to various eras, in hopes of getting weapons in their most fun state.
+
+By default all reverts are on, but they can be toggled off using cvars (see below).
+
+Additionally, certain weapons have different variants for reverting to different time periods. This is also controlled with cvars.
+
+## CVars
+To start off with, create the file `tf/cfg/sourcemod/reverts.cfg` on your server. 
+
+Each revert can be modified using a cvar like so:
+```cfg
+sm_reverts__item_<name> 0/1/2/etc.
+```
+- 0: Off
+- 1: On (default, don't need to put a line for this)
+- 2: Variant #1
+- 3: Variant #2
+- etc.
+
+To get the name to use, consult [reverts.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/reverts.sp) and scroll down to the `ItemDefine` block. You will find lines like this:
+```c++
+ItemDefine("Ambassador", "ambassador", "Reverted to pre-inferno, deals full headshot damage (102) at all ranges", CLASSFLAG_SPY, Wep_Ambassador);
+```
+The second parameter, in this case "ambassador", will be used for the cvar. So, to disable the ambassador revert, you would do the following in your `reverts.cfg`:
+```cfg
+sm_reverts__item_ambassador 0
+```
+### Variants
+Some weapons have variants. Variants can be controlled by setting the cvar to a number greater than 1. As of writing this, no item has more than 1 variant, meaning you'll only need to put 2 for any given item.
+
+Example:
+```c++
+ItemDefine("Axtinguisher", "axtinguish", "Reverted to pre-love&war, always deals 195 damage crits to burning targets, no speedboost on kill", CLASSFLAG_PYRO, Wep_Axtinguisher, 1);
+ItemVariant(Wep_Axtinguisher, "Reverted to pre-toughbreak, crits from behind, minicrits from front, no speedboost on kill", 1);
+```
+This means that the Axtinguisher has one variant. The base version, the one shown in the `ItemDefine`, is variant 0, which means you don't need to set anything to use it. Although it's redundant, the cvar would look like this:
+```cfg
+sm_reverts__item_axtinguisher 1
+```
+To get the variant, take the number at the end of the `ItemVariant` definition and add 1.
+
+In this case, the variant has a value of 1, meaning to use it you would set the following in your `reverts.cfg`:
+```cfg
+sm_reverts__item_axtinguisher 2
+```
+## Compiling
+By default the plugin will compile for Linux, and will work on Linux servers with no additional adjustments. 
+
+Since the Linux and Windows server binaries are different, the memory patches are necessarily different and have different byte changes. As such, you will need to compile the plugin for your specific server architecture.
+
+As mentioned above, the default behavior is to compile for Linux. To compile for windows, uncomment the following line near the top of `reverts.sp`:
+```
+//#define WIN32
+```
+Alternatively, you can simply pass `WIN32=` as a command line argument when compiling the plugin.
+
+The github repo also automatically compiles the reverts plugin each time there is a commit. As of writing this, there is no link to where these can be downloaded.
+## Memory Patches
+Certain reverts require memory patches to function. These are more involved reverts that require code changes and can't be accomplished simply with attribute changes. These reverts are done using the source scramble plugin, and make targeted byte changes to the server binary.
+
+As such, these reverts are prone to breaking if there are any TF2 updates that have code updates. Not all updates will result in breakage, but if they do, memory patches can be disabled by commenting out the following line at the top of the `reverts.sp` file:
+```
+#define VERDIUS_PATCHES
+```
+Alternatively, you can simply pass `NO_MEMPATCHES=` as a command line argument when compiling the plugin.
+### Reverts that use memory patches
+- Heavy Minigun ramp up (All miniguns)
+- Cozy Camper
+- Dragon's Fury
+- Disciplinary Action
+- Quick-Fix
+- Wrangler
+- Rescue Ranger
+## Contributing/Modding
+There are a few things to note if you want to set up a new weapon revert or variant.
+
+For regular weapons, there are 4 locations you will need to edit for the plugin to function correctly:
+#### Weapon Enum
+Near the top there is an enum used for identifying weapons for use later in the code. Preferably alphabetized, and make sure `NUM_ITEMS` is always the last value in the enum.
+#### ItemDefine
+To actually initialize the weapon you'll need an `ItemDefine` call. There's a block in `OnPluginStart` where these are all performed. Also preferably alphabetized. 
+ItemDefine params:
+1. Name of the revert. Used in any info like chat messages or console info dumps
+2. Revert cvar identifier. This is used for the name of the cvar that can be used to toggle the revert on/off
+3. Description. Preferably include the time period of the revert, describes what exactly the revert does
+4. Class Flags. This identifies which weapon this revert is for. Used for revert info dumping
+5. Weapon Enum
+6. Number of Variants. Default 0
+
+ItemVariant params:
+1. Weapon Enum
+2. Description. Used in place of the base description
+3. Variant number. Starts at 1, this number + 1 will equal the cvar value that enables this variant
