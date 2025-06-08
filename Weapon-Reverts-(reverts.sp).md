@@ -129,12 +129,14 @@ An example of a well formed cache case:
 ```c++
 case 38, 47, 1000: player_weapons[client][Wep_Axtinguisher] = true;
 ```
-
 Once you have done all of the above, your weapon should be good to go.
 
+### Reverts requiring special code
 If your weapon requires any special code, there are a few functions you can use for determining whether a player has a weapon or not and whether the weapon is enabled or not.
 
-The `player_weapons` array can be used to determine if a player has a reverted weapon in their loadout, without needing to loop over their weapons. Below is an example of checking if an item is enabled, and then checking if a player has the weapon equipped at all:
+The `player_weapons` array can be used to determine if a player has a reverted weapon in their loadout, without needing to loop over their weapons. This method of checking is fast and should ideally be done near the start of an `if` statement to save on CPU, especially inside of functions that are called frequently.
+
+Below is an example of checking if an item is enabled, and then checking if a player has the weapon equipped at all:
 ```c++
 if(
 	ItemIsEnabled(Wep_RocketJumper) &&
