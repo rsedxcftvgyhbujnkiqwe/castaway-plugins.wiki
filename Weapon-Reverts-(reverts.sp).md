@@ -85,9 +85,9 @@ Alternatively, you can simply pass `NO_MEMPATCHES=` as a command line argument w
 There are a few things to note if you want to set up a new weapon revert or variant.
 
 For regular weapons, there are 4 locations you will need to edit for the plugin to function correctly:
-#### Weapon Enum
+#### 1 - Weapon Enum
 Near the top there is an enum used for identifying weapons for use later in the code. Preferably alphabetized, and make sure `NUM_ITEMS` is always the last value in the enum.
-#### ItemDefine
+#### 2 - ItemDefine
 To actually initialize the weapon you'll need an `ItemDefine` call. There's a block in `OnPluginStart` where these are all performed. Also preferably alphabetized. 
 ItemDefine params:
 1. Name of the revert. Used in any info like chat messages or console info dumps
@@ -101,3 +101,31 @@ ItemVariant params:
 1. Weapon Enum
 2. Description. Used in place of the base description
 3. Variant number. Starts at 1, this number + 1 will equal the cvar value that enables this variant
+#### 3 - OnGiveNamedItem (attributes)
+This section is where you set the actual attributes for your reverted weapon.
+
+When adding a new item, make sure to get the weapon's index. It can be found in `tf/scripts/item/items_game.txt`, though there is a helpful page on the AlliedModder's wiki which lists all item indexes in a more readable and searchable format. [Link to the AlliedModders page](https://wiki.alliedmods.net/Team_fortress_2_item_definition_indexes). Note that weapon reskins, and sometimes different weapon qualities, will be considered different indexes, so ensure you note down all of them.
+
+Make sure to follow the pattern provided by the other items, set the `NumAttributes` correctly, and ensure the indexes in `SetAttribute` are unique. 
+
+The following is what a well formed attribute block looks like:
+```c++
+case 450: { if (ItemIsEnabled(Wep_Atomizer)) {
+	item1 = TF2Items_CreateItem(0);
+	TF2Items_SetFlags(item1, (OVERRIDE_ATTRIBUTES|PRESERVE_ATTRIBUTES));
+	TF2Items_SetNumAttributes(item1, 4);
+	TF2Items_SetAttribute(item1, 0, 5, 1.30); // fire rate penalty
+	TF2Items_SetAttribute(item1, 1, 138, 0.80); // dmg penalty vs players
+	TF2Items_SetAttribute(item1, 2, 250, 0.0); // air dash count
+	TF2Items_SetAttribute(item1, 3, 773, 1.0); // single wep deploy time increased
+}}
+```
+### 4 - OnGameEvent - post_inventory_application (caching block)
+This block is what tells the plugin which reverts a player has equipped. It is used for any weapons that have special code related reverts that aren't handled just by attributes, but also for information dumps.
+
+Ensure you use the correct enum, and that all the correct weapon indexes are checked. See the above section for more info on indexes.
+
+An example of a well formed cache case:
+```
+case 38, 47, 1000: player_weapons[client][Wep_Axtinguisher] = true;
+```
