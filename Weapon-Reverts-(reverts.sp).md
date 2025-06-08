@@ -30,7 +30,7 @@ sm_reverts__item_ambassador 0
 ```
 All weapon reverts are defined in the `ItemDefine` block, so you can use it as a quick check to see all available reverts.
 ### Variants
-Some weapons have variants. Variants can be controlled by setting the cvar to a number greater than 1. As of writing this, no item has more than 1 variant, meaning you'll only need to put 2 for any given item.
+Some weapons have variants. Variants can be controlled by setting the cvar to a number greater than 1. As of writing this, no item has more than 1 variant, meaning you'll only need to put 2 at most for given item.
 
 Example:
 ```c++
