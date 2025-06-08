@@ -1,4 +1,6 @@
 ## Purpose
+[File can be found here](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/reverts.sp)
+
 This plugin is the main feature of this repo. It features weapon reverts to various eras, in hopes of getting weapons in their most fun state.
 
 By default all reverts are on, but they can be toggled off using cvars (see below).
