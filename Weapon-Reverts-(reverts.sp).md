@@ -58,6 +58,13 @@ As mentioned above, the default behavior is to compile for Linux. To compile for
 Alternatively, you can simply pass `WIN32=` as a command line argument when compiling the plugin.
 
 The github repo also automatically compiles the reverts plugin each time there is a commit. As of writing this, there is no link to where these can be downloaded.
+### Dependencies
+- 32 bit server/sourcemod - 64 bit not currently supported
+- [TF2Items](https://github.com/nosoop/SMExt-TF2Items)
+- [TF2Attributes](https://github.com/FlaminSarge/tf2attributes)
+- [TF2Utils](https://github.com/nosoop/SM-TFUtils)
+- [TF2 Condition Hooks](https://github.com/Scags/TF2-Condition-Hooks) ([modified source file](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/tf2condhooks.sp), [gamedata](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/gamedata/tf2.condmgr.txt))
+- [Source Scramble](https://github.com/nosoop/SMExt-SourceScramble) - Only required if using the memory patches (see [below](#Memory-Patches) for more info)
 ## Memory Patches
 Certain reverts require memory patches to function. These are more involved reverts that require code changes and can't be accomplished simply with attribute changes. These reverts are done using the source scramble plugin, and make targeted byte changes to the server binary.
 
