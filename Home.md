@@ -1,1 +1,1 @@
-Welcome to the castaway-plugins wiki!
+The purpose of this wiki is to provide information regarding the various plugins stored within this repo. 
