@@ -126,6 +126,30 @@ This block is what tells the plugin which reverts a player has equipped. It is u
 Ensure you use the correct enum, and that all the correct weapon indexes are checked. See the above section for more info on indexes.
 
 An example of a well formed cache case:
-```
+```c++
 case 38, 47, 1000: player_weapons[client][Wep_Axtinguisher] = true;
+```
+
+Once you have done all of the above, your weapon should be good to go.
+
+If your weapon requires any special code, there are a few functions you can use for determining whether a player has a weapon or not and whether the weapon is enabled or not.
+
+The `player_weapons` array can be used to determine if a player has a reverted weapon in their loadout, without needing to loop over their weapons. Below is an example of checking if an item is enabled, and then checking if a player has the weapon equipped at all:
+```c++
+if(
+	ItemIsEnabled(Wep_RocketJumper) &&
+	victim == attacker &&
+	damage_custom == TF_DMG_CUSTOM_TAUNTATK_GRENADE &&
+	player_weapons[victim][Wep_RocketJumper]
+) {
+```
+
+Item Variants can be acquired with `GetItemVariant`. This returns the value of the cvar, which means that a value of `1` would be the base weapon with no variant, and a value of `2` would mean the first variant is active. This can be used in place of ItemIsEnabled if a weapon has variants.
+
+Below is an example of checking for the base revert of the Soda Popper, the non-variant:
+```c++
+if (
+	GetItemVariant(Wep_SodaPopper) == 1 &&
+	players[client].is_under_hype
+) {
 ```
