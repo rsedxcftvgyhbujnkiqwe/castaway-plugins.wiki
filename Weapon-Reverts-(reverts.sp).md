@@ -7,6 +7,9 @@ By default all reverts are on, but they can be toggled off using cvars (see belo
 
 Additionally, certain weapons have different variants for reverting to different time periods. This is also controlled with cvars.
 
+### Further information
+ - [Changelog](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
+
 ## CVars
 To start off with, create the file `tf/cfg/sourcemod/reverts.cfg` on your server. 
 
