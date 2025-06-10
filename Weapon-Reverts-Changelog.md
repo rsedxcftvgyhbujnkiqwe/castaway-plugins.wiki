@@ -2,6 +2,17 @@
 
 [Go back to Castaway.tf Home](https://castaway.tf)
 
+### June 9, 2025
+- **Enabled the revert for pre-Pyromania Equalizer and Escape Plan, which merges the two back to one weapon.**
+ - *The Equalizer and Escape Plan*
+   - Damage and move speed increase as the user becomes injured
+   - No mark-for-death when active
+   - Blocks healing (from Medics) when in use
+- **Re-enabled the alt-fire shove on the Shortstop due to issues with reloading the weapon.**
+
+### June 7, 2025
+- **Removed the alt-fire shove from the Shortstop, which makes it fully historically accurate to the pre-Manniversary version.**
+
 ### June 3, 2025
 - **Reverted the Gloves of Running Urgently to pre-Tough Break**
   - *The Gloves of Running Urgently*
