@@ -258,17 +258,13 @@
     - On Hit: Bleed for 8 seconds
     - -35% damage penalty
 
-### January 15, 2025
+### January 11, 2025
 - **Disabled airblast revert — using current vanilla airblast version**
 
-### January 11, 2025
-- **Reverted Spy-cicle to pre-Gun Mettle**
-  - *The Spy-cicle*
-    - Silent Killer: No attack noise from backstabs
-    - On Hit by Fire: Become fireproof for 2 seconds
-    - Backstab turns victim to ice
-    - Melts in fire, regenerates after 15 seconds
-    - Changed fireproof duration from 3 to 2 seconds
+### January 10, 2025
+- **Fixed some cases where the Crit-a-Cola marked the user for death on attack**
+- **Fixed reflected Sandman balls not stunning**
+- **Fixed Spy-cicle fireproof duration incorrectly being 3 seconds (changed to 2 seconds)**
 
 ### December 29, 2024
 - **Reverted Pretty Boy's Pocket Pistol to release**
