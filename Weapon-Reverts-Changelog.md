@@ -21,6 +21,7 @@
     - -25% damage penalty
     - You are marked for death while active, and for short period after switching weapons
   - **The previously used revert was pre-Jungle Inferno which had a 50% increase in the time to holster the weapon.**
+- **Wrangler shield now fades after 1 second if the Engineer dies with the Wrangler deployed.**
 
 ### June 2, 2025
 - **Reverted the Reserve Shooter to pre-Tough Break**
@@ -186,7 +187,7 @@
 - **Disabled Scottish Resistance revert. The server now uses the modern Scottish Resistance version.**
 - **Reverted the following weapons:**
   - Wrangler to pre-Gun Mettle (shield values only)
-  - Rescue Ranger to pre-Tough Break
+  - Rescue Ranger to pre-Gun Mettle
   - Disciplinary Action to pre-Meet your Match
   - Razorback to pre-Jungle Inferno
   - Warrior's Spirit to pre-Tough Break
