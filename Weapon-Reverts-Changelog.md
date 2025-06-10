@@ -233,6 +233,9 @@
     - 35% slower firing speed
     - No random critical hits
 
+### February 20, 2025
+- **Fixed the Crit-a-Cola marking the user for death when attacking with an all-class melee (weapon class "saxxy")**
+
 ### February 12, 2025
 - **Reverted Backburner to 119th Update version**
   - *The Backburner*
