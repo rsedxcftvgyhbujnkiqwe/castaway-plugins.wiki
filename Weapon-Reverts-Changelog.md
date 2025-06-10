@@ -160,14 +160,17 @@
 - **The reverted Soda Popper's visuals have been updated to be more historically accurate to its release version. When the Hype meter is full, the glow now shows up as a Mini-Crits glow instead of a purple glow.**
   - The purple glow will only appear if the Scout equips the Crit-a-Cola or the Bonk! Atomic Punch due to how the game technically handles Mini-Crit conditions.
 
+### April 23, 2025
+- **Crit-a-Cola no longer marks the user for death for a few frames anymore.**
+
 ### April 21, 2025
 - **The Dead Ringer is now reverted to its most accurate state before Gun Mettle. 90% damage resistance for up to 6.5 seconds that gets reduced by damage received. This Dead Ringer is now able to tank 5 backstabs and 8 stickybombs from 125 HP, and 14 stickybombs when using the Kunai at 200 HP. The previous version of the revert would only tank 1 backstab and up to 4 to 5 stickybombs.**
 - **Fixed reverted Powerjack bug where the Pyro gets healed when an enemy dies to afterburn while the Powerjack is the active weapon. It should only heal due to melee kills by the Powerjack.**
 
 ### April 17, 2025
 - **Fixed reverted Black Box overheal bug where hitting an enemy removes the Soldier's overheal.**
-- **Ball recharge time for the reverted Sandman is now 15 seconds long for historical accuracy (pre-Inferno).**
-- **Claidheamh Mor +0.5s charge time increase now applies to other weapons.**
+- **Ball recharge time for the reverted Sandman is now 15 seconds long for historical accuracy (pre-Jungle Inferno).**
+- **Claidheamh Mor +0.5s charge time increase now applies passively.**
 - **Reverted Powerjack to pre-Gun Mettle version, same stats as the modern one but with +75 HP on kill with overheal.**
 
 	- *The Powerjack*
@@ -182,6 +185,7 @@
   - *The Black Box*
     - On Hit: +15 health
     - -25% clip size
+- **Fixed cases where stuns from e.g. Sandman ended instantly**
 
 ### April 4, 2025
 - **Disabled Scottish Resistance revert. The server now uses the modern Scottish Resistance version.**
