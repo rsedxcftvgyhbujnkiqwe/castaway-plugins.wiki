@@ -7,9 +7,9 @@
 | Ambassador                   | ambassador   | Reverted to pre-inferno, deals full headshot damage (102) at all ranges                                             |
 | Atomizer                     | atomizer     | Reverted to pre-inferno, can always triple jump, taking 10 damage each time                                         |
 | Axtinguisher                 | axtinguish   | Reverted to pre-love&war, always deals 195 damage crits to burning targets, no speedboost on kill                   |
-| Axtinguisher (Variant)       |              | Reverted to pre-toughbreak, crits from behind, minicrits from front, no speedboost on kill                          |
+| Axtinguisher (Variant 1)     |              | Reverted to pre-toughbreak, crits from behind, minicrits from front, no speedboost on kill                          |
 | Backburner                   | backburner   | Reverted to Hatless update, 10% damage bonus                                                                       |
-| Backburner (Variant)         |              | Reverted to 119th update, 20% damage bonus, no airblast                                                            |
+| Backburner (Variant 1)       |              | Reverted to 119th update, 20% damage bonus, no airblast                                                            |
 | B.A.S.E. Jumper              | basejump     | Reverted to pre-toughbreak, can redeploy, more air control, while deployed float mid-air when on fire               |
 | Baby Face's Blaster          | babyface     | Reverted to pre-gunmettle, no boost loss on damage, only -25% on jump                                              |
 | Beggar's Bazooka             | beggars      | Reverted to pre-2013, no radius penalty, misfires don't remove ammo clip                                           |
@@ -26,7 +26,7 @@
 | Crit-a-Cola                  | critcola     | Reverted to pre-matchmaking, +25% movespeed, +10% damage taken, no mark-for-death on attack                        |
 | Dalokohs Bar                 | dalokohsbar  | Reverted to Gun Mettle update, can now overheal to 400 hp again                                                    |
 | Darwin's Danger Shield       | darwin       | Reverted to pre-inferno, +25 max hp, 15% bullet resist (4.7% against crit bullets), 20% blast vuln, no fire resists |
-| Darwin's Danger Shield (Variant) |          | Reverted to pre-2013, +25 max health, no damage modifiers or afterburn immunity                                    |
+| Darwin's Danger Shield (Variant 1)|          | Reverted to pre-2013, +25 max health, no damage modifiers or afterburn immunity                                    |
 | Dead Ringer                  | ringer       | Reverted to pre-gunmettle, can pick up ammo, 90% dmg resist for up to 6.5s (reduced by dmg taken)                  |
 | Degreaser                    | degreaser    | Reverted to pre-toughbreak, 65% faster weapon switch, -10% dmg & -25% afterburn dmg penalties                      |
 | Disciplinary Action          | disciplinary | Reverted to pre-matchmaking, give allies 3 seconds of speed buff on hit                                            |
@@ -41,7 +41,7 @@
 | Half-Zatoichi                | zatoichi     | Reverted to pre-toughbreak, fast switch, less range, cannot switch until kill, full heal, has random crits         |
 | Liberty Launcher             | liberty      | Reverted to release, +40% projectile speed, -25% clip size                                                         |
 | Loch-n-Load                  | lochload     | Reverted to pre-gunmettle, +20% damage against everything                                                          |
-| Loch-n-Load (Variant)        |              | Reverted to pre-2014, +20% damage (15% variance), -50% clip, +25% self dmg, no radius penalty, grenades tumble     |
+| Loch-n-Load (Variant 1)      |              | Reverted to pre-2014, +20% damage (15% variance), -50% clip, +25% self dmg, no radius penalty, grenades tumble     |
 | Loose Cannon                 | cannon       | Reverted to pre-toughbreak, +50% projectile speed, constant 60 dmg impacts                                         |
 | Market Gardener              | gardener     | Reverted to pre-toughbreak, no attack speed penalty                                                                |
 | Natascha                     | natascha     | Reverted to pre-matchmaking, 20% damage resistance (6.7% against crits) when spun up at any health                 |
@@ -50,30 +50,30 @@
 | Pomson 6000                  | pomson       | Increased hitbox size (same as Bison), passes through team, no uber & cloak drain fall-off at any range            |
 | Powerjack                    | powerjack    | Reverted to pre-gunmettle, kills restore 75 health with overheal                                                   |
 | Pretty Boy's Pocket Pistol   | pocket       | Reverted to release, +15 max health, fall damage immunity, 25% slower fire rate, 50% fire vuln                     |
-| Pretty Boy's Pocket Pistol (Variant) |      | Reverted to pre-2018, gain up to +7 health on hit                                                                  |
+| Pretty Boy's Pocket Pistol (Variant 1) |      | Reverted to pre-2018, gain up to +7 health on hit                                                                  |
 | Quick-Fix                    | quickfix     | Reverted to pre-toughbreak, +25% uber build rate, can capture objectives when ubered                               |
 | Quick-Fix (Patchless)        |              | Reverted to pre-matchmaking, +25% uber build rate                                                                  |
 | Razorback                    | razorback    | Reverted to pre-inferno, can be overhealed, shield does not regenerate                                             |
 | Rescue Ranger                | rescueranger | Reverted to pre-gunmettle, heals +75 flat, no metal cost, 130 cost long ranged pickups                             |
 | Reserve Shooter              | reserve      | Reverted to pre-toughbreak, minicrits all airborne targets for 5 sec after deploying, 15% faster switch for all weapons |
-| Reserve Shooter (Variant)    |              | Reverted to pre-inferno, deals minicrits to airblasted targets again                                               |
+| Reserve Shooter (Variant 1)  |              | Reverted to pre-inferno, deals minicrits to airblasted targets again                                               |
 | Righteous Bison              | bison        | Reverted to pre-matchmaking, increased hitbox size, can hit the same player more times                             |
 | Rocket Jumper                | rocketjmp    | Reverted to pre-2013, grants immunity to self-damage from Equalizer/Escape Plan taunt                              |
-| Rocket Jumper (Variant)      |              | Reverted to pre-2013, grants immunity to self-damage from Equalizer/Escape Plan taunt, wearer can pick up intel    |
+| Rocket Jumper (Variant 1)    |              | Reverted to pre-2013, grants immunity to self-damage from Equalizer/Escape Plan taunt, wearer can pick up intel    |
 | Saharan Spy                  | saharan      | Restored release item set bonus, quiet decloak, 0.5s longer cloak blink time. Equip the L'Etranger and YER to gain the bonus, Familiar Fez not required |
 | Sandman                      | sandman      | Reverted to pre-inferno, stuns players on hit again, 15 sec ball recharge time                                     |
 | Scottish Resistance          | scottish     | Reverted to release, 0.4 arm time penalty (from 0.8), no fire rate bonus                                           |
 | Short Circuit                | circuit      | Reverted to pre-matchmaking, alt-fire destroys projectiles in front, costs 15 metal per shot                       |
-| Short Circuit (Variant)      |              | Reverted to pre-gunmettle, primary fire destroys projectiles, no metal from dispensers when active, no alt-fire    |
+| Short Circuit (Variant 1)    |              | Reverted to pre-gunmettle, primary fire destroys projectiles, no metal from dispensers when active, no alt-fire    |
 | Shortstop                    | shortstop    | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo, no shove                     |
-| Shortstop (Variant)          |              | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo; modern shove is kept         |
+| Shortstop (Variant 1)        |              | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo; modern shove is kept         |
 | Soda Popper                  | sodapop      | Reverted to pre-Smissmas 2013, run to build hype and auto gain minicrits                                           |
-| Soda Popper (Variant)        |              | Reverted to pre-matchmaking, run to build hype                                                                     |
+| Soda Popper (Variant 1)      |              | Reverted to pre-matchmaking, run to build hype                                                                     |
 | Solemn Vow                   | solemn       | Reverted to pre-gunmettle, firing speed penalty removed                                                            |
 | Splendid Screen              | splendid     | Reverted to pre-toughbreak, 15% blast resist, no faster recharge, crit after bash, no debuff removal, bash dmg at any range |
 | Spy-cicle                    | spycicle     | Reverted to pre-gunmettle, fire immunity for 2s, silent killer, cannot regenerate from ammo sources                |
 | Sticky Jumper                | stkjumper    | Reverted to Pyromania update, can have 8 stickybombs out at once again                                             |
-| Sticky Jumper (Variant)      |              | Reverted to Pyromania update, can have 8 stickybombs out at once again, wearer can pick up intel                   |
+| Sticky Jumper (Variant 1)    |              | Reverted to Pyromania update, can have 8 stickybombs out at once again, wearer can pick up intel                   |
 | Sydney Sleeper               | sleeper      | Reverted to pre-2018, headshots and fully charged shots splash jarate, no cooldown reduction                       |
 | Tide Turner                  | turner       | Reverted to pre-toughbreak, can deal full crits, 25% blast and fire resist, crit after bash, no debuff removal     |
 | Tomislav                     | tomislav     | Reverted to pre-pyromania, 40% faster spinup, no accuracy bonus, no barrel spin sound, 20% slower firing speed     |
