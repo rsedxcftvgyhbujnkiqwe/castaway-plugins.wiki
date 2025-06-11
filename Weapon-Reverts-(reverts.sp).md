@@ -8,6 +8,7 @@ By default all reverts are on, but they can be toggled off using cvars (see belo
 Additionally, certain weapons have different variants for reverting to different time periods. This is also controlled with cvars.
 
 ### Further information
+ - [Revert List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List)
  - [Changelog](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
 
 ## CVars
