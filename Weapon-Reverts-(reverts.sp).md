@@ -104,12 +104,10 @@ ItemDefine params:
 3. Description. Preferably include the time period of the revert, describes what exactly the revert does
 4. Class Flags. This identifies which weapon this revert is for. Used for revert info dumping
 5. Weapon Enum
-6. Number of Variants. Default 0
 
 ItemVariant params:
 1. Weapon Enum
 2. Description. Used in place of the base description
-3. Variant number. Starts at 1, this number + 1 will equal the cvar value that enables this variant
 
 **3 - OnGiveNamedItem (attributes)**
 
