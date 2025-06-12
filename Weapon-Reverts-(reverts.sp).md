@@ -25,7 +25,7 @@ sm_reverts__item_<name> 0/1/2/etc.
 - etc.
 
 To get the name to use, consult [reverts.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/reverts.sp) and scroll down to the `ItemDefine` block. You will find lines like this:
-```c++
+```sourcepawn
 ItemDefine("Ambassador", "ambassador", "Reverted to pre-inferno, deals full headshot damage (102) at all ranges", CLASSFLAG_SPY, Wep_Ambassador);
 ```
 The second parameter, in this case "ambassador", will be used for the cvar. So, to disable the ambassador revert, you would do the following in your `reverts.cfg`:
@@ -37,15 +37,15 @@ All weapon reverts are defined in the `ItemDefine` block, so you can use it as a
 Some weapons have variants. Variants can be controlled by setting the cvar to a number greater than 1. As of writing this, no item has more than 1 variant, meaning you'll only need to put 2 at most for given item.
 
 Example:
-```c++
-ItemDefine("Axtinguisher", "axtinguish", "Reverted to pre-love&war, always deals 195 damage crits to burning targets, no speedboost on kill", CLASSFLAG_PYRO, Wep_Axtinguisher, 1);
-ItemVariant(Wep_Axtinguisher, "Reverted to pre-toughbreak, crits from behind, minicrits from front, no speedboost on kill", 1);
+```sourcepawn
+ItemDefine("Axtinguisher", "axtinguish", "Reverted to pre-love&war, always deals 195 damage crits to burning targets, no speedboost on kill", CLASSFLAG_PYRO, Wep_Axtinguisher);
+ItemVariant(Wep_Axtinguisher, "Reverted to pre-toughbreak, crits from behind, minicrits from front, no speedboost on kill");
 ```
 This means that the Axtinguisher has one variant. The base version, the one shown in the `ItemDefine`, is variant 0, which means you don't need to set anything to use it. Although it's redundant, the cvar would look like this:
 ```cfg
 sm_reverts__item_axtinguisher 1
 ```
-To get the variant, take the number at the end of the `ItemVariant` definition and add 1.
+The variant identifier is the nth `ItemVariant` declaration starting from 1 (the base version is variant 0).
 
 In this case, the variant has a value of 1, meaning to use it you would set the following in your `reverts.cfg`:
 ```cfg
@@ -120,7 +120,7 @@ When adding a new item, make sure to get the weapon's index. It can be found in 
 Make sure to follow the pattern provided by the other items, set the `NumAttributes` correctly, and ensure the indexes in `SetAttribute` are unique. 
 
 The following is what a well formed attribute block looks like:
-```c++
+```sourcepawn
 case 450: { if (ItemIsEnabled(Wep_Atomizer)) {
 	item1 = TF2Items_CreateItem(0);
 	TF2Items_SetFlags(item1, (OVERRIDE_ATTRIBUTES|PRESERVE_ATTRIBUTES));
@@ -139,7 +139,7 @@ This block is what tells the plugin which reverts a player has equipped. It is u
 Ensure you use the correct enum, and that all the correct weapon indexes are checked. See the above section for more info on indexes.
 
 An example of a well formed cache case:
-```c++
+```sourcepawn
 case 38, 47, 1000: player_weapons[client][Wep_Axtinguisher] = true;
 ```
 Once you have done all of the above, your weapon should be good to go.
@@ -150,7 +150,7 @@ If your weapon requires any special code, there are a few functions you can use 
 The `player_weapons` array can be used to determine if a player has a reverted weapon in their loadout, without needing to loop over their weapons. This method of checking is fast and should ideally be done near the start of an `if` statement to save on CPU, especially inside of functions that are called frequently.
 
 Below is an example of checking if an item is enabled, and then checking if a player has the weapon equipped at all:
-```c++
+```sourcepawn
 if(
 	ItemIsEnabled(Wep_RocketJumper) &&
 	victim == attacker &&
@@ -159,12 +159,12 @@ if(
 ) {
 ```
 
-Item Variants can be acquired with `GetItemVariant`. This returns the value of the cvar, which means that a value of `1` would be the base weapon with no variant, and a value of `2` would mean the first variant is active. This can be used in place of ItemIsEnabled if a weapon has variants.
+Item Variants can be acquired with `GetItemVariant`. This returns one less than the value of the cvar, which means that a value of `0` would be the base weapon with no variant, and a value of `1` would mean the first variant is active. This can be used in place of ItemIsEnabled if a weapon has variants.
 
 Below is an example of checking for the base revert of the Soda Popper, the non-variant:
-```c++
+```sourcepawn
 if (
-	GetItemVariant(Wep_SodaPopper) == 1 &&
+	GetItemVariant(Wep_SodaPopper) == 0 &&
 	players[client].is_under_hype
 ) {
 ```
