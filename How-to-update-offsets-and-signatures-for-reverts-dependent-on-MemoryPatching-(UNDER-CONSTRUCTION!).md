@@ -522,6 +522,6 @@ Rightclick on it in the `Decompiled` Window,
 then pick `Rename Global`.  
 
 In the dialog option, look at `Enter Label:`  
-Name it `gameeventmanager`, change nothing else and just press OK.  
+Name it `gpGlobals`, change nothing else and just press OK.  
 
 Don't forget to press the tiny Save Disk Icon in the top left!
