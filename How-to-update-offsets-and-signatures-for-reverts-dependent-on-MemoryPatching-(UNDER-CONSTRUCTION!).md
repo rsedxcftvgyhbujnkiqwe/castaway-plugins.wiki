@@ -1,0 +1,260 @@
+# How to Find Memory Patch Revert Functions in Ghidra (Windows) for TF2
+
+This guide assumes you are already familiar with basic Ghidra operations such as:
+- Navigating the Listing view
+- Navigating the Decompile view
+- Using the String search ("Defined Strings")
+
+
+The following instructions walk through how to locate the functions in the Team Fortress 2 Windows Server binary using Ghidra, this will be neccesary to update signatures and/or offsets for the reverts for the Weapon Reverts Plugin.
+
+After this section, we will go trough what needs to be done to accomplish each revert.
+
+## !!!STRONGLY RECOMMENDED!!! 
+First: Copy the .so and .dll from their respective folders to some other folder.
+Name the folder something like "tf2_serverbinaries_DATEOFTF2UPDATE"
+For example: tf2_serverbinaries_13May2025
+After running Ghidra, click
+on `File>New Project...`
+Make sure "Non-Shared Project" is selected.
+For Project directory, choose the directory you placed the .so and .dll files in,
+which in our example is tf2_serverbinaries_13May2025
+For name, it would be appropriate to name if something like TF2-Server-Date
+
+Press "Finish".
+
+Now it should say "Active Project: TF2-Server-Date"
+Now click `File>Import File`.
+Unless you intend to make new memorypatches entirely, you can just choose .dll first.
+But I recommend having both of them decompiled.
+So begin with choosing the .so file
+and just follow Ghidras instructions. DO NOT CHANGE ANYTHING!!!
+
+Once it's done, press OK.
+Now when you double click on the file in your project, it will open a window
+called `CodeBrowser`.
+It will also immediatly ask you if you want to analyze the file. Just press "Analyze" or "OK".
+And just press OK until no more dialog pops up, you will
+see a processing bar doing stuff in the `CodeBrowser`
+window at the bottom right. And your computer fans will probably speed up.
+
+This is quite a heavy operation, depending on your computer it can take anywhere from 15 minutes to 45 minutes.
+So lean back and relax or go do something else. DO NOT CLOSE ANY GHIDRA WINDOWS DURING THIS.
+
+After it's done and you see no more stuff happening in the bottom right. Click the little
+Save Disk icon at the top left of `CodeBrowser
+
+When you find and have verified a function, name it for future usage
+and to make it easier to cross reference stuff.
+Rightclick the FUN_
+in the `Decompile` window and pick "Edit Function Signature".
+Look at the field "Function Name".
+In here, copy and paste the function name from this document to this field,
+then press "OK". DO NOT CHANGE ANYTHING ELSE!!!
+
+I also tend to copy over the "plate comment" from the .so binary (Linux)
+and adding it too onto discovered functions in the Windows binary.
+
+For example for CObjectSentrygun::OnWrenchHit function.
+The plate comment in the .so at the top of `Decompile` window
+says 
+`CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)`
+Copy it, then go back to the server.dll
+`Listing` Window, then go to the function you discovered (in this case OnWrenchHit),
+again right click the function name in the `Decompile` window.
+
+But this time, hover the mouse over "Comments"
+and choose "Set Plate Comment".
+
+Make sure the "Plate Comment" tab is selected.
+Paste in the `CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)`
+and change nothing else, just press OK.
+
+Once you are done, press that tiny save disk to the very left of the main window.
+
+
+# The Functions we need to hunt down.
+
+---
+
+> **Note:** `CTFMinigun::GetProjectileDamage` and `CTFMinigun::GetWeaponSpread` were originally located by sheer dumb luck. These instructions are not going to work if Valve messes to much. Pray Valve doesn’t touch these functions ever again so you can just plop in the already found signatures and be happy.
+
+---
+
+
+
+## CTFMinigun::GetProjectileDamage
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+
+Warning: You need to find CTFWeaponBase::GetProjectileDamage first!
+That is done by 
+
+This one is tricky. There is **no clean method**, but one heuristic approach is:
+
+1. Search for the string:
+   ```
+   "ring_of_fire_while_aiming"
+   ```
+2. Look at its cross-references (**XREFs**).  
+   Ignore any that are within `FUN_` labeled functions — you're looking for one that isn't automatically named. This usually means it is the function we want to rename later.
+
+3. If you're in the right spot, the disassembly (listing view) should resemble this:
+
+```
+        1061c675 68 1c 5f    PUSH    s_ring_of_fire_while_aiming_108d5f1c = "ring_of_fire_while_aiming"
+                 8d 10
+        1061c67a 6a 00       PUSH    0x0
+        1061c67c e8 6f 05    CALL    CALL_ATTRIB_HOOK_INT    int CALL_ATTRIB_HOOK_INT(int par
+                 bc ff
+        1061c681 83 c4 14    ADD     ESP,0x14
+```
+
+### Navigating From There
+
+If you see the above, you're likely in the correct spot. Scroll down **slightly**:
+
+- You should see a `FLDZ` instruction.
+- You should also see a `RET` shortly after.
+- After a small gap of undefined bytes (`??`), a **new function** should begin.
+
+That new function is very likely `CTFMinigun::GetProjectileDamage`.
+
+Immediately following that function in memory should be the next function: `CTFMinigun::GetWeaponSpread`.
+
+### Verifying
+
+You can cross-check your find like this:
+
+- Make sure you already found and labeled:
+  - `CTFWeaponBase::GetProjectileDamage`
+  - `CTFWeaponBase::GetWeaponSpread`
+
+- In the function you believe is `CTFMinigun::GetProjectileDamage`, you should see an early call to `CTFWeaponBase::GetProjectileDamage`.
+
+Also, if you look in the `Decompile` window to your right,
+you should see something that looks like this code snippet in it:
+
+  `fVar3 = fVar2 - 0.75;
+  if (fVar2 - 0.75 <= fVar4) {
+    fVar3 = fVar4;
+  }
+  if (fVar3 < 1.0) {
+    fVar2 = (fVar3 - 0.2) * 1.25;
+    if (fVar2 <= 0.0) {
+      fVar2 = 0.0;
+    }
+    if (1.0 <= fVar2) {
+      fVar2 = 1.0;
+    }
+    fVar1 = (float10)((fVar2 + 1.0) * 0.5 * (float)fVar1);
+  }`
+
+---
+
+## CTFMinigun::GetWeaponSpread
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+Warning: You need to find CTFWeaponBase::GetWeaponSpread first!
+Use the same method described above for `GetProjectileDamage`.
+
+Once you find that function, simply scroll to the **very next one** in memory — that should be `CTFMinigun::GetWeaponSpread`.
+
+Again, verify by confirming that it makes an early call to `CTFWeaponBase::GetWeaponSpread`.
+And again, you can also check `Decompile` window to your right and look for this code snippet:
+
+`  }
+  fVar4 = fVar2 - 0.75;
+  if (fVar2 - 0.75 <= fVar3) {
+    fVar4 = fVar3;
+  }
+  if (fVar4 < 1.0) {
+    if (fVar4 <= 0.0) {
+      fVar4 = 0.0;
+    }
+    if (1.0 <= fVar4) {
+      fVar4 = 1.0;
+    }
+    fVar1 = (float10)((1.5 - fVar4 * 0.5) * (float)fVar1);
+  }`
+
+---
+
+
+## CTFPlayer::ApplyPunchImpulseX
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+Extremly easy, just search for the string "aiming_no_flinch"
+Click on it, check out the lone single FUN_ in the XREF in the listing view.
+Done.
+
+
+## CTFProjectile_BallOfFire::Burn
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+
+Search for the string "Weapon_DragonsFury.BonusDamage"
+Click on it then check out the XREF. It's the lone FUN_
+you need to click on. If you arrive 
+at a place with a bunch of CALL PUSH CALL PUSH etc repeating
+then you are at the wrong place.
+
+## CTFWeaponBaseMelee::OnSwingHit
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+
+Search for the string "speed_buff_ally"
+Click on it then check out the XREF.
+Click on the FUN_
+Done.
+
+## CTFGameRules::PlayerMayCapturePoint
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+
+Search for the string "#Cant_cap_disguised"
+Click on it then check out the XREF.
+Click on the FUN_
+Done.
+
+## CObjectSentrygun::OnWrenchHit
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+
+First, we need to find `CTFWrench::GetRepairAmount`
+We can do so by searching for the string 
+"mult_repair_value".
+Click on it. Check the XREF, it does not matter which of the two FUN_ you click
+they are the same function (look at the address part of the FUN_ and you will notice it).
+
+In this function (in the `Listing` window) you will see two FUN_ in the XREF.
+One leads to a shorter function, one leads to a much longer function.
+Click on one of them, if it's the shorter function just go back.
