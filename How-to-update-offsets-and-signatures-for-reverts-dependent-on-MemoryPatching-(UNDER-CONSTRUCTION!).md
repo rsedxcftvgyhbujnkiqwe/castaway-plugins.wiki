@@ -490,8 +490,38 @@ Don't forget to press the tiny Save Disk Icon in the top left!
 ### engine
 Located just below the `gameeventmanager` in PackTouch.  
 Since you have already done the steps for it, you can just rightclick  
-on the DAT_ and repeat.  
+on the DAT_ and repeat with renaming  
 
 The code should look something like this:  
 `uVar7 = (**(code **)(*DAT_10a2b7b4 + 0x3c))();`  
-but use `engine` instead as the label.  
+but use `engine` instead as the label.
+
+### gpGlobals
+
+Probably one of the most important global vars to name
+to make it easier for you.  
+
+It's found in `CTFWeaponBaseGun::GetProjectileDamage`.  
+Open the function so it appears in the `Decompiled` Window.    
+
+Click somewhere in that window, and press CTRL+F.  
+In `Find:`, write `accuracy_scales_damage`, make sure  
+`String` is selected and press `Next`.  
+
+Directly below the search result is a line that looks kinda like this:  
+`ìVar6 = DAT_10a2b7e8;`.
+
+Or for more context:  
+
+`    fVar8 = CALL_ATTRIB_HOOK_FLOAT(1.0,"accuracy_scales_damage",(int)param_1,0,'\x01');  
+    iVar6 = DAT_10a2b7e8;`
+
+It's the line directly below the call to that float function.
+That DAT_ is the gpGlobals.  
+Rightclick on it in the `Decompiled` Window,  
+then pick `Rename Global`.  
+
+In the dialog option, look at `Enter Label:`  
+Name it `gameeventmanager`, change nothing else and just press OK.  
+
+Don't forget to press the tiny Save Disk Icon in the top left!
