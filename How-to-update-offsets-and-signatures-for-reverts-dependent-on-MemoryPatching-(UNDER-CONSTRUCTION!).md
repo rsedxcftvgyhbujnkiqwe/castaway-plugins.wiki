@@ -292,3 +292,71 @@ Click on it then check out the XREF.
 Click on the FUN_
 
 Done.
+
+## CTFProjectile_Arrow::BuildingHealingArrow
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+
+Search for the string "arrow_heals_buildings"
+Click on it then check out the XREF.
+Click on the FUN_
+
+Done.
+
+## CBaseMultiplayerPlayer::AwardAchievement
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+
+It's a good idea to first find two additional functions to make
+it easier to identify the AwardAchivement function.
+
+Search for the string "WRITE_SHORT called with no active message\n"
+and click it, then click on the FUN_ in the XREF.
+This is the function WRITE_SHORT. Name the function as such
+and click the tiny save disk at the top left of `CodeBrowser`
+window.
+
+Then, search for the string "UserMessageBegin:  Unregistered message"
+and click it, then click on the FUN_ in the XREF.
+This is the function UserMessageBegin. Name the function as such
+and click the tiny save disk at the top left of `CodeBrowser`
+window.
+
+Now we can proceed with finding CBaseMultiplayerPlayer::AwardAchievement
+
+Search for the string "AchievementEvent"
+Click on it then check out the XREF.
+There will be two FUN_ in there.
+One leads to a very long one which in the `Decompile`
+window looks like a gigantic amount of strings with a massive
+amount of FUN_ CALL
+This is the wrong one, so click on the other
+FUN_ which should be much shorter.
+Click on the FUN_
+
+In here, you should see something similar to this:
+
+`
+  FUN_1030c540(local_24);
+  local_24[0] = &PTR_`scalar_deleting_destructor'_1078e4f0;
+  FUN_1030c960(local_24,(int)this);
+  UserMessageBegin(local_24,0x1079725c);
+  WRITE_SHORT(param_1);
+  WRITE_SHORT(param_2);
+  FUN_1026fce0();
+  FUN_1030c6e0(local_24);
+  return;
+`
+
+
+If you do, you have likely found CBaseMultiplayerPlayer::AwardAchievement
+Name the function as such.
+Done.
