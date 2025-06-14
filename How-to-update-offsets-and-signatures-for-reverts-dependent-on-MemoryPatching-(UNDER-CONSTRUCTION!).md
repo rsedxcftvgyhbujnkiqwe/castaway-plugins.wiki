@@ -403,3 +403,95 @@ return;
 If you do, you have likely found CBaseMultiplayerPlayer::AwardAchievement  
 Name the function as such.  
 Done.
+
+# Preparing to make it easier to decode the mess in Decompile Window
+
+## Functions that are good to have to make it easier to read the Decompile Window
+
+### CTFPlayerShared::InCond
+
+Found in `CTFWeaponBaseGun::GetProjectileDamage`.
+Use the function filter and search for it (you did name the function when you found it in the steps  
+for `CTFMinigun::GetProjectileDamage`, right?).
+
+When the function has been opened in the `Decompile` Window,  
+click somewhere inside of it. Then press `CTRL+´F` to open
+the search window.  
+
+For `Find:`, enter `mult_dmg_disguised`. Make sure 
+`String` is selected. Then press `Next`.
+
+You should now have arrived at  
+something that looks something like this:  
+
+`    bVar2 = FUN_1051ff20(piVar3 + 0x6b8,3);
+    if (!bVar2) goto LAB_106385b3;
+    fVar8 = FUN_1044b7d0((float)fVar8,"mult_dmg_disguised",(int)param_1,0,'\x01');
+    local_8 = (float)fVar8;`
+
+Look at the first line, what's interesting is the last parameter, which is 3.  
+Keep this in mind.  
+Now go to the original SourceCode (source sdk 2013).  
+
+Search for `mult_dmg_disguised` in the file  
+`src/game/shared/tf/tf_weaponbase_gun.cpp`.
+
+You ought to arrive at something like this:
+
+` // Some weapons mod dmg when not disguised
+  bool bDisguised = pPlayer && pPlayer->m_Shared.InCond( TF_COND_DISGUISED );
+  if ( bDisguised )
+  {
+    CALL_ATTRIB_HOOK_FLOAT( flDamage, mult_dmg_disguised );
+  }`
+
+If you also check the file `src/game/shared/tf/tf_shareddefs.h`.   
+The Value of `TF_COND_DISGUISED``is 3.  
+
+Besides as the final verify: We know that `mult_dmg_disguised`  
+only has a single FUN_ in the XREF.  
+bVar2 is assigned whatever we got from FUN_1051ff20  
+which can be nothing else but InCond function.
+
+Rightclick on `FUN_1051ff20` in the `Decompiled` Window in Ghidra.  
+Name it `CTFPlayerShared::InCond`. 
+
+### CALL_ATTRIB_HOOK_FLOAT
+
+Just follow the steps for `CTFPlayerShared::InCond` as the FUN_  
+directly after the if statement is that one.
+
+## Vars that are good to have to make it easier to read the Decompile Window
+
+Something one can do to make it easier to read the decompiled code  
+and compare to the .so binary (and the original source code)  
+is to find and name the vars.  
+
+### gameeventmanager
+Search for the string `halloween_pumpkin_grab`
+and click it, in the XREF you should see PackTouch (PackTouch is always avaible  
+despite Windows TF2 server binary not containing debug symbols).
+
+Double Click on `PackTouch`.
+Now go to `Decompile` Window.
+You should see something like this:
+
+`piVar8 = (int *)(**(code **)(*DAT_10a2b7d4 + 0x18))("halloween_pumpkin_grab");`
+
+That DAT_ is the gameeventmanager.  
+Rightclick on it in the `Decompiled` Window,  
+then pick `Rename Global`.  
+
+In the dialog option, look at `Enter Label:`  
+Name it `gameeventmanager`, change nothing else and just press OK.  
+
+Don't forget to press the tiny Save Disk Icon in the top left!
+
+### engine
+Located just below the `gameeventmanager` in PackTouch.  
+Since you have already done the steps for it, you can just rightclick  
+on the DAT_ and repeat.  
+
+The code should look something like this:  
+`uVar7 = (**(code **)(*DAT_10a2b7b4 + 0x3c))();`  
+but use `engine` instead as the label.  
