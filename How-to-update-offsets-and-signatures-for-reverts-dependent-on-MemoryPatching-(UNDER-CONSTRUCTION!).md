@@ -5,10 +5,21 @@ This guide assumes you are already familiar with basic Ghidra operations such as
 - Navigating the Decompile view
 - Using the String search ("Defined Strings")
 
-
-The following instructions walk through how to locate the functions in the Team Fortress 2 Windows Server binary using Ghidra, this will be neccesary to update signatures and/or offsets for the reverts for the Weapon Reverts Plugin.
+The following instructions walk through how to locate the functions in the Team Fortress 2 Windows Server binary using Ghidra, this will be necessary to update signatures and/or offsets for the reverts for the Weapon Reverts Plugin.
 
 After this section, we will go trough what needs to be done to accomplish each revert.
+
+## A quick look at CodeBrowser
+
+![CodeBrowser](https://github.com/user-attachments/assets/853a99ce-7353-4af9-9dc8-e759656588d3)
+
+1: Save Disk, should be pressed whenever after you are done analyzing and decompiling a binary on first run, thereafter it should be pressed whenever
+you find and name a function, change plate comments, or when you update any Global Var.  
+2: This is where you filter for functions. On Linux the symbols are already in, but it can be hard to directly type in something  
+like `CTFWeaponBaseMelee::OnSwingHit` because on Linux they look typically like this:
+`_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace` as the so called "Mangled name"
+contains the var types too. So you will have to make do with just inputting
+the function name. Such as `OnSwingHit`  
 
 ## !!!STRONGLY RECOMMENDED!!! 
 First: Copy the .so and .dll from their respective folders (Dedicated server install folders  
