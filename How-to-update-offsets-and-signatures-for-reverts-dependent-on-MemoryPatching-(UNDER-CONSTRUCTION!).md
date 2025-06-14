@@ -94,7 +94,8 @@ Once you are done, press that tiny save disk to the very left of the main window
 ### Finding It Without a Signature
 
 Warning: You need to find CTFWeaponBase::GetProjectileDamage first!
-That is done by 
+That is done by searching for the string "medic_healed_damage_bonus".
+Click the result, then check the XREF, that FUN_ is CTFWeaponBase::GetProjectileDamage
 
 This one is tricky. There is **no clean method**, but one heuristic approach is:
 
