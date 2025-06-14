@@ -645,25 +645,25 @@ After just a few seconds, you should see output at the bottom of `CodeBrowser` W
 If you are using my modified one from the wiki, you will see this:  
 
 `Signature for CTFWeaponBaseGun::GetProjectileDamage
-Shortest Unique:
-Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D
-Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D
-Optional 24-Byte Signature:
-Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D ? E8 ? ? ? ? 8B F8 85 FF 74
-Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D\x2A\xE8\x2A\x2A\x2A\x2A\x8B\xF8\x85\xFF\x74
-Optional 32-Byte Signature:
-Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D ? E8 ? ? ? ? 8B F8 85 FF 74 ? 8B 17 8B CF 8B 92 ?
-Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D\x2A\xE8\x2A\x2A\x2A\x2A\x8B\xF8\x85\xFF\x74\x2A\x8B\x17\x8B\xCF\x8B\x92\x2A`
+Shortest Unique:  
+Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D  
+Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D  
+Optional 24-Byte Signature:  
+Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D ? E8 ? ? ? ? 8B F8 85 FF 74  
+Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D\x2A\xE8\x2A\x2A\x2A\x2A\x8B\xF8\x85\xFF\x74  
+Optional 32-Byte Signature:  
+Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D ? E8 ? ? ? ? 8B F8 85 FF 74 ? 8B 17 8B CF 8B 92 ?  
+Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D\x2A\xE8\x2A\x2A\x2A\x2A\x8B\xF8\x85\xFF\x74\x2A\x8B\x17\x8B\xCF\x8B\x92\x2A`  
 
 If you are using the original one nosoop made, you will see this:
 
-`Signature for CTFWeaponBaseGun::GetProjectileDamage
-55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D
-\x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D`
+`Signature for CTFWeaponBaseGun::GetProjectileDamage  
+55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D  
+\x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D`  
 
 The one without \x is used to search in the binary for that sequence of bytes
 which can be handy (`Search>Memory...`. While the \x one is 
-for the gamedata folder.
+for the gamedata folder.  
 
 There's not much more to it really. The next section will 
 take all we have learned so far, and show how
