@@ -35,7 +35,7 @@ and just follow Ghidras instructions. DO NOT CHANGE ANYTHING!!!
 Once it's done, press OK.
 Now when you double click on the file in your project, it will open a window
 called `CodeBrowser`.
-It will also immediatly ask you if you want to analyze the file. Just press "Analyze" or "OK".
+It will also immediately ask you if you want to analyze the file. Just press "Analyze" or "OK".
 And just press OK until no more dialog pops up, you will
 see a processing bar doing stuff in the `CodeBrowser`
 window at the bottom right. And your computer fans will probably speed up.
@@ -44,7 +44,16 @@ This is quite a heavy operation, depending on your computer it can take anywhere
 So lean back and relax or go do something else. DO NOT CLOSE ANY GHIDRA WINDOWS DURING THIS.
 
 After it's done and you see no more stuff happening in the bottom right. Click the little
-Save Disk icon at the top left of `CodeBrowser
+Save Disk icon at the top left of `CodeBrowser` if it's not already greyed out.
+
+Now close the `CodeBrowser` Window and
+proceed to the Ghidra window where you have your project.
+Proceed to import the `server.dll`and repeat the process.
+
+Once you have both the .so and .dll files analyzed and decompiled,  
+you can go to `File>Open...`to open the other file (if you are following along, the  
+latest decompile you will have open in the `CodeBrowser` Window is the .dll file, so  
+just choose the .so file.) This makes it so you don't need to have several `CodeBrowser` Windows open.
 
 ## What to do when you find a function (also strongly recommended)
 
