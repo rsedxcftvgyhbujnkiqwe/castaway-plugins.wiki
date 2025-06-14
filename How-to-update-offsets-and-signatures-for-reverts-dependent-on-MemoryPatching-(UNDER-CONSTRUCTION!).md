@@ -1,3 +1,4 @@
+
 ### Written by: VerdiusArcana
 ### Editing and proofreading by: protons oppai
 
@@ -551,12 +552,14 @@ Alternatively click on the Green Play Button in the toolbar.
 
 With the Script Manager open, it ought to ask you the first time around where you want your scripts.  
 If it did not, click this button.
+![scriptmanager_toolbar](https://github.com/user-attachments/assets/b3623e1d-c496-4f5c-ada9-7b6d89a0541d)
+(Note! you will need to click it anyways even if Ghidra asked you to create a folder, it does not automatically activate that folder).
 
 Then, in the `Bundle Manager` Window, click the red + sign.   
 A dialog option should open asking you to choose a folder,  
 jar or bnd files.  
 
-You want to create a new folder in whatever location is appropiate for you.
+You want to create a new folder in whatever location is appropriate for you.
 
 If Linux:
 `/home/YOUR_USER_NAME/ghidra_scripts`
@@ -565,7 +568,7 @@ If Windows:
 `C:\Users\YOUR_USER_NAME\Mina dokument\ghidra_scripts`
 
 The folder MUST be named `ghidra_scripts` or Ghidra    
-will not accept it.  
+will not accept it and it turns red and ugly in the Bundle Manager.  
 Once you are done, make sure it's ticked in the square checkbox  
 in the Bundle Manager, Ghidra should have done this automatically but best to check.    
 
