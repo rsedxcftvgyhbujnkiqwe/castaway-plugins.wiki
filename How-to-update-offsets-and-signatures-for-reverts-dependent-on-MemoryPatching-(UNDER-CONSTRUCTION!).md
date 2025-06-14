@@ -260,3 +260,14 @@ they are the same function (look at the address part of the FUN_ and you will no
 In this function (in the `Listing` window) you will see two FUN_ in the XREF.
 One leads to a shorter function, one leads to a much longer function.
 Click on one of them, if it's the shorter function just go back.
+Try the other one, this should lead to a longer function.
+
+In this longer function, you should see this style of code:
+
+`    if (*(int *)((int)this + 0xb34) == 1) {
+      fVar8 = (float10)((float)fVar8 * 0.33);
+    }
+`
+Click once inside the `Decompile` window.
+Press CTRL+F
+search for "0.33", if you find three of them and all of them have that kind of * math, you are in CObjectSentrygun::OnWrenchHit
