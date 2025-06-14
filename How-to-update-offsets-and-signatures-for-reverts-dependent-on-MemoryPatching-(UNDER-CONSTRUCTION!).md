@@ -229,6 +229,7 @@ then you are at the wrong place.
 Search for the string "speed_buff_ally"
 Click on it then check out the XREF.
 Click on the FUN_
+
 Done.
 
 ## CTFGameRules::PlayerMayCapturePoint
