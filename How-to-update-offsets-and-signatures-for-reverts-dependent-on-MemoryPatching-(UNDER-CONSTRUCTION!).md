@@ -139,9 +139,26 @@ If you see the above, you're likely in the correct spot. Scroll down **slightly*
 - You should also see a `RET` shortly after.
 - After a small gap of undefined bytes (`??`), a **new function** should begin.
 
-That new function is very likely `CTFMinigun::GetProjectileDamage`.
+In Ghidra (In the Windows Binary of TF2), a function (That is not Undefined) could look like this:
 
-Immediately following that function in memory should be the next function: `CTFMinigun::GetWeaponSpread`.
+`
+                             **************************************************************
+                             *                          FUNCTION                          *
+                             **************************************************************
+                             int __fastcall FUN_10208fe0(int param_1)
+             int               EAX:4          <RETURN>
+             int               ECX:4          param_1
+                             FUN_10208fe0                                    XREF[2]:     FUN_104dfd00:104dfd03(c), 
+                                                                                          10797198(*)  
+        10208fe0 a1 e8 b7        MOV        EAX,[gpGlobals]
+                 a2 10
+`
+(Just took a random function to show what it can look like)
+
+That new function after the bunch of ?? is very likely `CTFMinigun::GetProjectileDamage`.
+
+Immediately following that function in memory should be a new function. 
+which is very very likely to be `CTFMinigun::GetWeaponSpread`.
 
 ### Verifying
 
