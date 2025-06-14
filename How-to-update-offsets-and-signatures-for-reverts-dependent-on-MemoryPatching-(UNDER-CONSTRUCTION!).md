@@ -44,6 +44,8 @@ So lean back and relax or go do something else. DO NOT CLOSE ANY GHIDRA WINDOWS 
 After it's done and you see no more stuff happening in the bottom right. Click the little
 Save Disk icon at the top left of `CodeBrowser
 
+## What to do when you find a function
+
 When you find and have verified a function, name it for future usage
 and to make it easier to cross reference stuff.
 Rightclick the FUN_
