@@ -246,6 +246,7 @@ Done.
 Search for the string "#Cant_cap_disguised"
 Click on it then check out the XREF.
 Click on the FUN_
+
 Done.
 
 ## CObjectSentrygun::OnWrenchHit
@@ -276,3 +277,18 @@ In this longer function, you should see this style of code:
 Click once inside the `Decompile` window.
 Press CTRL+F
 search for "0.33", if you find three of them and all of them have that kind of * math, you are in CObjectSentrygun::OnWrenchHit
+
+
+## CTFLunchBox::ApplyBiteEffects
+
+### Signature (as of 14th June 2025)
+
+*(Exact signature and offset omitted for now. Fill in when finalized.)*
+
+### Finding It Without a Signature
+
+Search for the string "lunchbox_healing_scale"
+Click on it then check out the XREF.
+Click on the FUN_
+
+Done.
