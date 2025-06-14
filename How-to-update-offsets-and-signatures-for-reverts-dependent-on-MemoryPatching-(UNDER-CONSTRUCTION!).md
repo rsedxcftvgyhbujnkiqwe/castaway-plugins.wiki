@@ -1,6 +1,5 @@
-
-### Written by: VerdiusArcana
-### Editing and proofreading by: protons oppai
+Written by: VerdiusArcana
+Editing and proofreading by: protons oppai
 
 # How to Find Memory Patch Revert Functions in Ghidra (Windows) for TF2
 
@@ -552,8 +551,8 @@ Alternatively click on the Green Play Button in the toolbar.
 
 With the Script Manager open, it ought to ask you the first time around where you want your scripts.  
 If it did not, click this button.
-![scriptmanager_toolbar](https://github.com/user-attachments/assets/b3623e1d-c496-4f5c-ada9-7b6d89a0541d)
-(Note! you will need to click it anyways even if Ghidra asked you to create a folder, it does not automatically activate that folder).
+
+![scriptmanager_toolbar](https://github.com/user-attachments/assets/4dcb7671-d26a-493f-907f-d875e569132f)
 
 Then, in the `Bundle Manager` Window, click the red + sign.   
 A dialog option should open asking you to choose a folder,  
@@ -568,11 +567,100 @@ If Windows:
 `C:\Users\YOUR_USER_NAME\Mina dokument\ghidra_scripts`
 
 The folder MUST be named `ghidra_scripts` or Ghidra    
-will not accept it and it turns red and ugly in the Bundle Manager.  
+will not accept it.  
 Once you are done, make sure it's ticked in the square checkbox  
 in the Bundle Manager, Ghidra should have done this automatically but best to check.    
 
 Now close down `Bundle Manager` and press the button next to the `Refresh Button`.  
 
+![scriptmanager_toolbar_createnew](https://github.com/user-attachments/assets/e13ecda9-076c-41eb-9372-e888b9e162c7)
+
+Ghidra will ask you what type of script you are planning to make.  
+Choose `Jython` if it's not already selected, and press OK.  
+
+It will then ask you to select a directory, you should
+now see the earlier `ghidra_scripts` folder that you created.  
+Select it, and for `Enter script file name:`  
+write in `makesig.py` and press `OK`.
+
+If you see this dialog:
+
+![dialog directory activate automatically scriptmanager](https://github.com/user-attachments/assets/51e8f5fd-e259-4e74-9898-b5281c3ad479)
+
+Then just press OK.
+
+It should now open a editor, it should look kinda like this:
+
+![script editor scriptmanager](https://github.com/user-attachments/assets/8e9aeb7c-94cf-46a4-a188-f7f72f0d3e94)
+
+Just remove everything inside of makesig.py, then paste in
+the makesig.py code you either got from this wiki or nosoops original.
+
+![finished makesig scriptmanager](https://github.com/user-attachments/assets/914b375b-60f6-4598-99b3-0cd4b2b7a0a9)
+
+Press the tiny Save Disk, and you are done.
 
 
+## Speeding up makesig.py usage
+
+Instead of having to constantly open the script manager, you can assign a hotkey to  
+the makesig.py script.
+
+![hotkeying makesig - scriptmanager](https://github.com/user-attachments/assets/fc63b3e2-6cc3-4664-8ec1-68b13acf6db1)
+
+If you have issues finding the makesig.py script, just type `makesig` 
+into the `Filter:` field at the bottom of `Script Manager`.
+
+Then, rightclick the makesig script and select `Assign Key Binding`.
+Now, just press your Hotkey, then click OK.
+(I use CTRL+NUMPAD0 if you are wondering).
+
+## Finally using makesig.py
+
+Now we are setup to start generating signatures.
+We will use `CTFWeaponBaseGun::GetProjectileDamage` for this exercise.  
+
+Begin by opening the function in the `CodeBrowser`.
+Once you have it open, look in the `Listing` Window.
+
+IMAGE_HERE
+
+After you have clicked one of the two (which one does not matter).
+Press your hotkey or open `Script Manager` and double-click on `makesig.py`
+
+You will see a dragon logo that looks like it's chewing on bits of data (lmfao).
+after it's done loading, you should see this:
+
+![running makesig - generating signature](https://github.com/user-attachments/assets/d8c8d943-970d-4ef1-89a5-b5fd32aad619)
+
+You want to have `start of function`  
+selected, then press `OK`.
+
+After just a few seconds, you should see output at the bottom of `CodeBrowser` Window.
+
+If you are using my modified one from the wiki, you will see this:
+
+`Signature for CTFWeaponBaseGun::GetProjectileDamage
+Shortest Unique:
+Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D
+Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D
+Optional 24-Byte Signature:
+Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D ? E8 ? ? ? ? 8B F8 85 FF 74
+Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D\x2A\xE8\x2A\x2A\x2A\x2A\x8B\xF8\x85\xFF\x74
+Optional 32-Byte Signature:
+Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D ? E8 ? ? ? ? 8B F8 85 FF 74 ? 8B 17 8B CF 8B 92 ?
+Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D\x2A\xE8\x2A\x2A\x2A\x2A\x8B\xF8\x85\xFF\x74\x2A\x8B\x17\x8B\xCF\x8B\x92\x2A`
+
+If you are using the original one nosoop made, you will see this:
+
+`Signature for CTFWeaponBaseGun::GetProjectileDamage
+55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D
+\x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D`
+
+The one without \x is used to search in the binary for that sequence of bytes
+which can be handy (`Search>Memory...`. While the \x one is 
+for the gamedata folder.
+
+There's not much more to it really. The next section will 
+take all we have learned so far, and show how
+the reverts are actually done. 
