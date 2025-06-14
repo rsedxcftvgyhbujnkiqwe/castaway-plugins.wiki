@@ -344,7 +344,7 @@ Click on the FUN_
 
 In here, you should see something similar to this:
 
-``
+~~~
 FUN_1030c540(local_24);
 local_24[0] = &PTR_`scalar_deleting_destructor'_1078e4f0;
 FUN_1030c960(local_24,(int)this);
@@ -354,7 +354,7 @@ WRITE_SHORT(param_2);
 FUN_1026fce0();
 FUN_1030c6e0(local_24);
 return;
-```
+~~~
 
 
 If you do, you have likely found CBaseMultiplayerPlayer::AwardAchievement
