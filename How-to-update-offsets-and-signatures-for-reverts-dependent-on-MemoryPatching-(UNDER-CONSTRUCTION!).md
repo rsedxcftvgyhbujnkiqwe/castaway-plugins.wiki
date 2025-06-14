@@ -20,6 +20,10 @@ like `CTFWeaponBaseMelee::OnSwingHit` because on Linux they look typically like 
 `_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace` as the so called "Mangled name"
 contains the var types too. So you will have to make do with just inputting
 the function name. Such as `OnSwingHit`  
+3: Output of any scripts you run. Typically the makesig output appears here. (See section: makesig.py script)
+4: `Decompile` Window. Whenever you see "`Decompile` Window" in the instructions of this How to,
+this is the tab meant.
+5: Defined Strings. Whenever you are told to search for a string, this is where you do it. 
 
 ## !!!STRONGLY RECOMMENDED!!! 
 First: Copy the .so and .dll from their respective folders (Dedicated server install folders  
