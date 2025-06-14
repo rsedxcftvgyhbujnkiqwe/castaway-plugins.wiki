@@ -1,5 +1,5 @@
-Written by: VerdiusArcana.
-Editing and proofreading by: protons oppai
+### Written by: VerdiusArcana.
+### Editing and proofreading by: protons oppai
 
 # How to Find Memory Patch Revert Functions in Ghidra (Windows) for TF2
 
