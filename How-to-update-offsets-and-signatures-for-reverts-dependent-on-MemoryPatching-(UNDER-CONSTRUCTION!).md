@@ -1,9 +1,14 @@
+Written by: VerdiusArcana.
+Editing and proofreading by: protons oppai
+
 # How to Find Memory Patch Revert Functions in Ghidra (Windows) for TF2
 
 This guide assumes you are already familiar with basic Ghidra operations such as:
 - Navigating the Listing view
 - Navigating the Decompile view
 - Using the String search ("Defined Strings")
+- That you have computer knowledge and programming knowledge in general  
+
 
 The following instructions walk through how to locate the functions in the Team Fortress 2 Windows Server binary using Ghidra, this will be necessary to update signatures and/or offsets for the reverts for the Weapon Reverts Plugin.
 
@@ -13,17 +18,17 @@ After this section, we will go trough what needs to be done to accomplish each r
 
 ![CodeBrowser](https://github.com/user-attachments/assets/853a99ce-7353-4af9-9dc8-e759656588d3)
 
-1: Save Disk, should be pressed whenever after you are done analyzing and decompiling a binary on first run, thereafter it should be pressed whenever  
+1: Save Disk, should be pressed whenever after you are done analyzing and decompiling a binary on first run, thereafter it should be pressed whenever
 you find and name a function, change plate comments, or when you update any Global Var.  
 2: This is where you filter for functions. On Linux the symbols are already in, but it can be hard to directly type in something  
-like `CTFWeaponBaseMelee::OnSwingHit` because on Linux they look typically like this:  
-`_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace` as the so called "Mangled name"  
-contains the var types too. So you will have to make do with just inputting  
+like `CTFWeaponBaseMelee::OnSwingHit` because on Linux they look typically like this:
+`_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace` as the so called "Mangled name"
+contains the var types too. So you will have to make do with just inputting
 the function name. Such as `OnSwingHit`  
-3: Output of any scripts you run. Typically the makesig output appears here. (See section: makesig.py script)  
-4: `Decompile` Window. Whenever you see "`Decompile` Window" in the instructions of this How to,  
-this is the tab meant.  
-5: Defined Strings. Whenever you are told to search for a string, this is where you do it.  
+3: Output of any scripts you run. Typically the makesig output appears here. (See section: makesig.py script)
+4: `Decompile` Window. Whenever you see "`Decompile` Window" in the instructions of this How to,
+this is the tab meant.
+5: Defined Strings. Whenever you are told to search for a string, this is where you do it. 
 
 ## !!!STRONGLY RECOMMENDED!!! 
 First: Copy the .so and .dll from their respective folders (Dedicated server install folders  
@@ -525,3 +530,46 @@ In the dialog option, look at `Enter Label:`
 Name it `gpGlobals`, change nothing else and just press OK.  
 
 Don't forget to press the tiny Save Disk Icon in the top left!
+
+
+# makesig.py - the wonder tool that builds signatures for you.
+
+makesig.py is a script that helps you build the shortest unique signatures for the Windows Binary.
+It can also be used for Linux if for some weird reason the mangled name does not work,  
+but 99.99% of the time you will not need to use a byte signature for the Linux binary.
+
+The ultimate chad: nosoop, made this tool. You can go here if you want to see the original.  
+https://github.com/nosoop/ghidra_scripts
+Big thanks to our lord and savior (he also made SourceScramble. Kneel apes!)
+
+You can find the script in the makesig.py section (It's quite large which is why it has it's own   
+wikipage): WIKIPAGE HERE
+
+After you have copied the script, Look at the top of your `CodeBrowser`
+window. Find `Window`, click it. Then click at `Script Manager`.
+Alternatively click on the Green Play Button in the toolbar.
+
+With the Script Manager open, it ought to ask you the first time around where you want your scripts.  
+If it did not, click this button.
+
+Then, in the `Bundle Manager` Window, click the red + sign.   
+A dialog option should open asking you to choose a folder,  
+jar or bnd files.  
+
+You want to create a new folder in whatever location is appropiate for you.
+
+If Linux:
+`/home/YOUR_USER_NAME/ghidra_scripts`
+
+If Windows:
+`C:\Users\YOUR_USER_NAME\Mina dokument\ghidra_scripts`
+
+The folder MUST be named `ghidra_scripts` or Ghidra    
+will not accept it.  
+Once you are done, make sure it's ticked in the square checkbox  
+in the Bundle Manager, Ghidra should have done this automatically but best to check.    
+
+Now close down `Bundle Manager` and press the button next to the `Refresh Button`.  
+
+
+
