@@ -161,7 +161,8 @@ If you see the above, you're likely in the correct spot. Scroll down **slightly*
 
 In Ghidra (In the Windows Binary of TF2), a function (That is not Undefined) could look like this:
 ![function in ghidra](https://github.com/user-attachments/assets/28adb321-b8a6-430f-ac86-73c28c6a58d2)  
-(Just took a random function to show what it can look like)
+(Just took a random function to show what it can look like  
+the function in the image is NOT `CTFMinigun::GetProjectileDamage`)
 
 That new function after the bunch of ?? is very likely `CTFMinigun::GetProjectileDamage`.
 
