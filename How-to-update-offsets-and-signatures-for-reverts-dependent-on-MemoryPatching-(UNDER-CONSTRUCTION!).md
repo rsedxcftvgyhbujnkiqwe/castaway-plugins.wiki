@@ -346,7 +346,7 @@ In here, you should see something similar to this:
 
 `
 FUN_1030c540(local_24);
-local_24[0] = &PTR_\`scalar_deleting_destructor'_1078e4f0;
+local_24[0] = &PTR_`scalar_deleting_destructor'_1078e4f0;
 FUN_1030c960(local_24,(int)this);
 UserMessageBegin(local_24,0x1079725c);
 WRITE_SHORT(param_1);
