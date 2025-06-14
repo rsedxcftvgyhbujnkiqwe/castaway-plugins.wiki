@@ -11,18 +11,20 @@ The following instructions walk through how to locate the functions in the Team 
 After this section, we will go trough what needs to be done to accomplish each revert.
 
 ## !!!STRONGLY RECOMMENDED!!! 
-First: Copy the .so and .dll from their respective folders (Dedicated server install) to a new folder.
-Name the folder something like "tf2_serverbinaries_DATEOFTF2UPDATE"
-For example: tf2_serverbinaries_13May2025
-After running Ghidra, click
+First: Copy the .so and .dll from their respective folders (Dedicated server install folders  
+typically found in `/tf/bin/`) to a new folder.  
+Name the folder something like `tf2_serverbinaries_DATEOFTF2UPDATE`  
+For example: `tf2_serverbinaries_13May2025`  
+After running Ghidra, click  
 on `File>New Project...`
-Make sure "Non-Shared Project" is selected.
-For Project directory, choose the directory you placed the .so and .dll files in,
-which in our example is tf2_serverbinaries_13May2025
-For name, it would be appropriate to name if something like TF2-Server-Date
+Make sure "Non-Shared Project" is selected.  
+For Project directory, choose the directory you placed the .so and .dll files in,  
+which in our example is `tf2_serverbinaries_13May2025`
+For name, it would be appropriate to name if something like TF2-Server-Date  
+which for our example could be `TF2-Server-13May2025`
 
-Press "Finish".
-
+Press `Finish`.  
+  
 Now it should say "Active Project: TF2-Server-Date"
 Now click `File>Import File`.
 Unless you intend to make new memorypatches entirely, you can just choose .dll first.
