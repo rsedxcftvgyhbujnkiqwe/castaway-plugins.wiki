@@ -358,5 +358,5 @@ return;
 
 
 If you do, you have likely found CBaseMultiplayerPlayer::AwardAchievement
-Name the function as such.
+Name the function as such.  
 Done.
