@@ -44,7 +44,7 @@ So lean back and relax or go do something else. DO NOT CLOSE ANY GHIDRA WINDOWS 
 After it's done and you see no more stuff happening in the bottom right. Click the little
 Save Disk icon at the top left of `CodeBrowser
 
-## What to do when you find a function
+## What to do when you find a function (also strongly recommended)
 
 When you find and have verified a function, name it for future usage
 and to make it easier to cross reference stuff.
@@ -96,6 +96,9 @@ Once you are done, press that tiny save disk to the very left of the main window
 Warning: You need to find CTFWeaponBase::GetProjectileDamage first!
 That is done by searching for the string "medic_healed_damage_bonus".
 Click the result, then check the XREF, that FUN_ is CTFWeaponBase::GetProjectileDamage
+
+Once you have tracked down CTFWeaponBase::GetProjectileDamage (and preferably named it. see "What to do when you find a function")
+then you can proceed with trying to find CTFMinigun::GetProjectileDamage.
 
 This one is tricky. There is **no clean method**, but one heuristic approach is:
 
