@@ -19,7 +19,7 @@ After running Ghidra, click
 on `File>New Project...`
 Make sure "Non-Shared Project" is selected.  
 For Project directory, choose the directory you placed the .so and .dll files in,  
-which in our example is `tf2_serverbinaries_13May2025`
+which in our example is `tf2_serverbinaries_13May2025`  
 For name, it would be appropriate to name if something like TF2-Server-Date  
 which for our example could be `TF2-Server-13May2025`
 
