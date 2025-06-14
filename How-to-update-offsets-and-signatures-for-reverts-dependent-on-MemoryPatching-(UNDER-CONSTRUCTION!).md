@@ -1,3 +1,5 @@
+
+
 Written by: VerdiusArcana
 Editing and proofreading by: protons oppai
 
@@ -622,23 +624,25 @@ We will use `CTFWeaponBaseGun::GetProjectileDamage` for this exercise.
 
 Begin by opening the function in the `CodeBrowser`.
 Once you have it open, look in the `Listing` Window.
+Click on either the function name in the `Decompiled` Window
+OR the start address of the function (you do not need to select it as if selecting text, just click once).
 
-IMAGE_HERE
+![click here or here for makesig - signature_generation](https://github.com/user-attachments/assets/a95c64b8-8cc2-4889-8fae-1ebe68482dd5)
 
-After you have clicked one of the two (which one does not matter).
-Press your hotkey or open `Script Manager` and double-click on `makesig.py`
+After you have clicked one of the two (which one does not matter).  
+Press your hotkey or open `Script Manager` and double-click on `makesig.py`  
 
-You will see a dragon logo that looks like it's chewing on bits of data (lmfao).
-after it's done loading, you should see this:
+You will see a dragon logo that looks like it's chewing on bits of data (lmfao).  
+after it's done loading, you should see this:  
 
 ![running makesig - generating signature](https://github.com/user-attachments/assets/d8c8d943-970d-4ef1-89a5-b5fd32aad619)
 
 You want to have `start of function`  
 selected, then press `OK`.
 
-After just a few seconds, you should see output at the bottom of `CodeBrowser` Window.
+After just a few seconds, you should see output at the bottom of `CodeBrowser` Window.  
 
-If you are using my modified one from the wiki, you will see this:
+If you are using my modified one from the wiki, you will see this:  
 
 `Signature for CTFWeaponBaseGun::GetProjectileDamage
 Shortest Unique:
@@ -663,4 +667,9 @@ for the gamedata folder.
 
 There's not much more to it really. The next section will 
 take all we have learned so far, and show how
-the reverts are actually done. 
+to update signatures and offsets.
+
+
+# How to update signatures and offsets
+
+UNDER CONSTRUCTION
