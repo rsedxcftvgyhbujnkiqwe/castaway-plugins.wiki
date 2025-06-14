@@ -13,17 +13,17 @@ After this section, we will go trough what needs to be done to accomplish each r
 
 ![CodeBrowser](https://github.com/user-attachments/assets/853a99ce-7353-4af9-9dc8-e759656588d3)
 
-1: Save Disk, should be pressed whenever after you are done analyzing and decompiling a binary on first run, thereafter it should be pressed whenever
+1: Save Disk, should be pressed whenever after you are done analyzing and decompiling a binary on first run, thereafter it should be pressed whenever  
 you find and name a function, change plate comments, or when you update any Global Var.  
 2: This is where you filter for functions. On Linux the symbols are already in, but it can be hard to directly type in something  
-like `CTFWeaponBaseMelee::OnSwingHit` because on Linux they look typically like this:
-`_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace` as the so called "Mangled name"
-contains the var types too. So you will have to make do with just inputting
+like `CTFWeaponBaseMelee::OnSwingHit` because on Linux they look typically like this:  
+`_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace` as the so called "Mangled name"  
+contains the var types too. So you will have to make do with just inputting  
 the function name. Such as `OnSwingHit`  
-3: Output of any scripts you run. Typically the makesig output appears here. (See section: makesig.py script)
-4: `Decompile` Window. Whenever you see "`Decompile` Window" in the instructions of this How to,
-this is the tab meant.
-5: Defined Strings. Whenever you are told to search for a string, this is where you do it. 
+3: Output of any scripts you run. Typically the makesig output appears here. (See section: makesig.py script)  
+4: `Decompile` Window. Whenever you see "`Decompile` Window" in the instructions of this How to,  
+this is the tab meant.  
+5: Defined Strings. Whenever you are told to search for a string, this is where you do it.  
 
 ## !!!STRONGLY RECOMMENDED!!! 
 First: Copy the .so and .dll from their respective folders (Dedicated server install folders  
