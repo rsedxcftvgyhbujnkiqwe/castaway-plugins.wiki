@@ -12,7 +12,7 @@ This guide assumes you are already familiar with basic Ghidra operations such as
 
 The following instructions walk through how to locate the functions in the Team Fortress 2 Windows Server binary using Ghidra, this will be necessary to update signatures and/or offsets for the reverts for the Weapon Reverts Plugin.
 
-After this section, we will go trough what needs to be done to accomplish each revert.
+After this section, we will go through what needs to be done to accomplish each revert.
 
 ## A quick look at CodeBrowser
 
