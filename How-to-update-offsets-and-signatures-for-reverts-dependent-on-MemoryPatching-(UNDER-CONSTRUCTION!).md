@@ -18,92 +18,67 @@ After this section, we will go through what needs to be done to accomplish each 
 
 ![CodeBrowser](https://github.com/user-attachments/assets/853a99ce-7353-4af9-9dc8-e759656588d3)
 
-1: Save Disk, should be pressed whenever after you are done analyzing and decompiling a binary on first run, thereafter it should be pressed whenever
+1. Save Disk, should be pressed whenever after you are done analyzing and decompiling a binary on first run, thereafter it should be pressed whenever
 you find and name a function, change plate comments, or when you update any Global Var.  
-2: This is where you filter for functions. On Linux the symbols are already in, but it can be hard to directly type in something  
+2. This is where you filter for functions. On Linux the symbols are already in, but it can be hard to directly type in something  
 like `CTFWeaponBaseMelee::OnSwingHit` because on Linux they look typically like this:
 `_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace` as the so called "Mangled name"
 contains the var types too. So you will have to make do with just inputting
 the function name. Such as `OnSwingHit`  
-3: Output of any scripts you run. Typically the makesig output appears here. (See section: makesig.py script)
-4: `Decompile` Window. Whenever you see "`Decompile` Window" in the instructions of this How to,
+3. Output of any scripts you run. Typically the makesig output appears here. (See section: makesig.py script)
+4. `Decompile` Window. Whenever you see "`Decompile` Window" in the instructions of this How to,
 this is the tab meant.
-5: Defined Strings. Whenever you are told to search for a string, this is where you do it. 
+5. Defined Strings. Whenever you are told to search for a string, this is where you do it. 
 
 ## !!!STRONGLY RECOMMENDED!!! 
-First: Copy the .so and .dll from their respective folders (Dedicated server install folders  
-typically found in `/tf/bin/`) to a new folder.  
-Name the folder something like `tf2_serverbinaries_DATEOFTF2UPDATE`  
-For example: `tf2_serverbinaries_13May2025`  
-After running Ghidra, click  
-on `File>New Project...`
-Make sure "Non-Shared Project" is selected.  
-For Project directory, choose the directory you placed the .so and .dll files in,  
-which in our example is `tf2_serverbinaries_13May2025`  
-For name, it would be appropriate to name if something like TF2-Server-Date  
-which for our example could be `TF2-Server-13May2025`
+1. First: Copy the .so and .dll from their respective folders (Dedicated server install folders typically found in `/tf/bin/`) to a new folder.  
+    * Name the folder something like `tf2_serverbinaries_DATEOFTF2UPDATE`  
+      * For example: `tf2_serverbinaries_13May2025`  
+    * After running Ghidra, click on `File>New Project...`
+    * Make sure "Non-Shared Project" is selected.  
+    * For Project directory, choose the directory you placed the .so and .dll files in, which in our example is `tf2_serverbinaries_13May2025`  
+    * For name, it would be appropriate to name if something like TF2-Server-Date, which for our example could be `TF2-Server-13May2025`
 
-Press `Finish`.  
-  
-Now it should say "Active Project: TF2-Server-Date"
-Now click `File>Import File`.
-Unless you intend to make new memorypatches entirely, you can just choose .dll first.
-But I recommend having both of them decompiled.
-So begin with choosing the .so file
-and just follow Ghidras instructions. DO NOT CHANGE ANYTHING!!!
+2. Press `Finish`.  
+    * Now it should say "Active Project: TF2-Server-Date"
+    * Now click `File>Import File`.
+    * Unless you intend to make new memorypatches entirely, you can just choose .dll first, but I recommend having both of them decompiled.
+    * So begin with choosing the .so file and just follow Ghidra's instructions. DO NOT CHANGE ANYTHING!!!
 
-Once it's done, press OK.
-Now when you double click on the file in your project, it will open a window
-called `CodeBrowser`.
-It will also immediately ask you if you want to analyze the file. Just press "Analyze" or "OK".
-And just press OK until no more dialog pops up, you will
-see a processing bar doing stuff in the `CodeBrowser`
-window at the bottom right. And your computer fans will probably speed up.
+3. Once it's done, press OK.
+    * Now when you double click on the file in your project, it will open a window called `CodeBrowser`.
+    * It will also immediately ask you if you want to analyze the file. Just press "Analyze" or "OK".
+    * And just press OK until no more dialog pops up, you will see a processing bar doing stuff in the `CodeBrowser` window at the bottom right. And your computer fans will probably speed up.
+    * This is quite a heavy operation, depending on your computer it can take anywhere from 15 minutes to 45 minutes. So lean back and relax or go do something else. DO NOT CLOSE ANY GHIDRA WINDOWS DURING THIS.
 
-This is quite a heavy operation, depending on your computer it can take anywhere from 15 minutes to 45 minutes.
-So lean back and relax or go do something else. DO NOT CLOSE ANY GHIDRA WINDOWS DURING THIS.
+4. After it's done and you see no more stuff happening in the bottom right. 
+    * Click the little Save Disk icon at the top left of `CodeBrowser` if it's not already greyed out.
 
-After it's done and you see no more stuff happening in the bottom right. Click the little
-Save Disk icon at the top left of `CodeBrowser` if it's not already greyed out.
+5. Now close the `CodeBrowser` Window and proceed to the Ghidra window where you have your project. 
+    * Proceed to import the `server.dll`and repeat the process.
 
-Now close the `CodeBrowser` Window and
-proceed to the Ghidra window where you have your project.
-Proceed to import the `server.dll`and repeat the process.
-
-Once you have both the .so and .dll files analyzed and decompiled,  
-you can go to `File>Open...`to open the other file (if you are following along, the  
-latest decompile you will have open in the `CodeBrowser` Window is the .dll file, so  
-just choose the .so file.) This makes it so you don't need to have several `CodeBrowser` Windows open.
+6. Once you have both the .so and .dll files analyzed and decompiled, you can go to `File>Open...`to open the other file (if you are following along, the  
+latest decompile you will have open in the `CodeBrowser` Window is the .dll file, so just choose the .so file). 
+    * This makes it so you don't need to have several `CodeBrowser` Windows open.
 
 ## What to do when you find a function (also strongly recommended)
 
-When you find and have verified a function, name it for future usage
-and to make it easier to cross reference stuff.
-Rightclick the FUN_
-in the `Decompile` window and pick "Edit Function Signature".
-Look at the field "Function Name".
-In here, copy and paste the function name from this document to this field,
-then press "OK". DO NOT CHANGE ANYTHING ELSE!!!
+* When you find and have verified a function, name it for future usage and to make it easier to cross reference stuff.
+* Rightclick the FUN_ in the `Decompile` window and pick "Edit Function Signature".
+* Look at the field "Function Name".
+* In here, copy and paste the function name from this document to this field, then press "OK". DO NOT CHANGE ANYTHING ELSE!!!
 
-I also tend to copy over the "plate comment" from the .so binary (Linux)
-and adding it too onto discovered functions in the Windows binary.
+* I also tend to copy over the "plate comment" from the .so binary (Linux) and adding it too onto discovered functions in the Windows binary.
 
-For example for CObjectSentrygun::OnWrenchHit function.
-The plate comment in the .so at the top of `Decompile` window
-says 
-`CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)`
-Copy it, then go back to the server.dll
-`Listing` Window, then go to the function you discovered (in this case OnWrenchHit),
-again right click the function name in the `Decompile` window.
+* For example for CObjectSentrygun::OnWrenchHit function.
+   * The plate comment in the .so at the top of `Decompile` window says `CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)`
+   * Copy it, then go back to the server.dll `Listing` Window, then go to the function you discovered (in this case OnWrenchHit), again right click the function name in the `Decompile` window.
 
-But this time, hover the mouse over "Comments"
-and choose "Set Plate Comment".
+* But this time, hover the mouse over "Comments" and choose "Set Plate Comment".
 
-Make sure the "Plate Comment" tab is selected.
-Paste in the `CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)`
-and change nothing else, just press OK.
+* Make sure the "Plate Comment" tab is selected. Paste in the `CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)` and change nothing else, just press OK.
 
-Once you are done, press that tiny save disk to the very left of the main window.
+* Once you are done, press that tiny save disk to the very left of the main window.
 
 
 # The Functions we need to hunt down.
