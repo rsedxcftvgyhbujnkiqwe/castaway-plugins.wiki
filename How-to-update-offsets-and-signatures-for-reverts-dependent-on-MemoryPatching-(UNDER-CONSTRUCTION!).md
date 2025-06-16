@@ -710,7 +710,7 @@ write in `makesig.py` and press `OK`.
 
 If you see this dialog:
 
-![dialog directory activate automatically scriptmanager](https://github.com/user-attachments/assets/51e8f5fd-e259-4e74-9898-b5281c3ad479)
+![dialog directory activate automatically scriptmanager](https://github.com/user-attachments/assets/50c7ea9a-4ea4-47e9-808f-28e47becccc8)
 
 Then just press OK.
 
