@@ -61,25 +61,34 @@ this is the tab meant.
 latest decompile you will have open in the `CodeBrowser` Window is the .dll file, so just choose the .so file). 
     * This makes it so you don't need to have several `CodeBrowser` Windows open.
 
+---
+
+> **Before we begin:** `FUN_********` is a function that Ghidra has discovered, but since
+the Windows binary does not contain debug information, Ghidra has labeled it according to it's
+starting address. I'm not gonna go into technical depth about this.
+When you see things like `Double-Click on the FUN_` and similar mentions
+in this guide as I don't write out the full `FUN_` name, it's because it's pointless for me to write out the address that comes attached, like `FUN_106ac67a` because you might see something different.
+
+---
+
 ## What to do when you find a function (also strongly recommended)
 
 * When you find and have verified a function, name it for future usage and to make it easier to cross reference stuff.
-* Rightclick the FUN_ in the `Decompile` window and pick "Edit Function Signature".
-* Look at the field "Function Name".
-* In here, copy and paste the function name from this document to this field, then press "OK". DO NOT CHANGE ANYTHING ELSE!!!
+* Rightclick the `FUN_` in the `Decompile` window and pick "Edit Function Signature".
+* Look at the field `Function Name`.
+* In here, copy and paste the function name from this document to this field, then press `OK`. DO NOT CHANGE ANYTHING ELSE!!!
 
 * I also tend to copy over the "plate comment" from the .so binary (Linux) and adding it too onto discovered functions in the Windows binary.
 
-* For example for CObjectSentrygun::OnWrenchHit function.
+* For example for `CObjectSentrygun::OnWrenchHit` function.
    * The plate comment in the .so at the top of `Decompile` window says `CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)`
-   * Copy it, then go back to the server.dll `Listing` Window, then go to the function you discovered (in this case OnWrenchHit), again right click the function name in the `Decompile` window.
+   * Select it with the cursor and `CTRL+C`, then go back to the server.dll `Listing` Window, then go to the function you discovered (in this case `CObjectSentrygun::OnWrenchHit`), again right click the function name in the `Decompile` window.
 
-* But this time, hover the mouse over "Comments" and choose "Set Plate Comment".
+* But this time, hover the mouse over `Comments` and choose `Set Plate Comment`.
 
-* Make sure the "Plate Comment" tab is selected. Paste in the `CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)` and change nothing else, just press OK.
+* Make sure the `Plate Comment` tab is selected. Paste in the `CObjectSentrygun::OnWrenchHit(CTFPlayer*, CTFWrench*, Vector)` and change nothing else, just press OK.
 
-* Once you are done, press that tiny save disk to the very left of the main window.
-
+* Once you are done, press that tiny save disk to the very top-left of the `CodeBrowser` Window.
 
 # The Functions we need to hunt down.
 
@@ -89,31 +98,35 @@ latest decompile you will have open in the `CodeBrowser` Window is the .dll file
 
 ---
 
-
-
 ## CTFMinigun::GetProjectileDamage
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signatures (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x51\x56\x8B\xF1\xE8\x2A\x2A\x2A\x2A\xF3\x0F\x10\x8E\x2A\x2A\x2A\x2A\x0F\x57\xD2\x0F\x2F\xCA\xA1\x2A\x2A\x2A\x2A\xD9\x55\x2A\x72\x2A\xF3\x0F\x10\x40\x2A\xF3\x0F\x5C\xC1\xEB\x2A\x0F\x28\xC2\xF3\x0F\x10\x9E\x2A\x2A\x2A\x2A\x0F\x2F\xDA\x5E\xF3\x0F\x5C\x05\x2A\x2A\x2A\x2A\x72\x2A\xF3\x0F\x10\x48\x2A\xF3\x0F\x5C\xCB\xEB\x2A\x0F\x28\xCA\x0F\x2F\xC1\x77\x2A\x0F\x28\xC1\xF3\x0F\x10\x1D\x2A\x2A\x2A\x2A\x0F\x2F\xD8\x76\x2A\xF3\x0F\x5C\x05" 
+"linux"   "@_ZN10CTFMinigun19GetProjectileDamageEv"
+```
 ### Finding It Without a Signature
 
-Warning: You need to find CTFWeaponBase::GetProjectileDamage first!
-That is done by searching for the string "medic_healed_damage_bonus".
-Click the result, then check the XREF, that FUN_ is CTFWeaponBase::GetProjectileDamage
+You need to find `CTFWeaponBase::GetProjectileDamage` first to help
+verify that you have found `CTFMinigun::GetProjectileDamage`!
 
-Once you have tracked down CTFWeaponBase::GetProjectileDamage (and preferably named it. see "What to do when you find a function")
-then you can proceed with trying to find CTFMinigun::GetProjectileDamage.
+* Search for the string:
+```
+mult_dmg_disguised
+```
+* Look at its cross-references (**XREFs**) in the `Listing` Window.  
+  You should see a single `FUN_` there. Double-Click it.
+* Rename the `FUN_` to `CTFWeaponBase::GetProjectileDamage`
 
-This one is tricky. There is **no clean method**, but one heuristic approach is:
+Now with `CTFWeaponBase::GetProjectileDamage` discovered.
+We can make a attempt at finding `CTFMinigun::GetProjectileDamage`
 
 1. Search for the string:
    ```
-   "ring_of_fire_while_aiming"
+   ring_of_fire_while_aiming
    ```
 2. Look at its cross-references (**XREFs**).  
-   Ignore any that are within `FUN_` labeled functions — you're looking for one that isn't automatically named. This usually means it is the function we want to rename later.
+   Ignore any that are within `FUN_` labeled functions — you're looking for one that isn't automatically named with a `FUN_`
 
 3. If you're in the right spot, the disassembly (listing view) should resemble this:
 
@@ -155,104 +168,193 @@ You can cross-check your find like this:
 - In the function you believe is `CTFMinigun::GetProjectileDamage`, you should see an early call to `CTFWeaponBase::GetProjectileDamage`.
 
 Also, if you look in the `Decompile` window to your right,
-you should see something that looks like this code snippet in it:
+you should see something that looks like this code snippet in it with values such as  
+`0.75`,`1.0`,`1.25` and so on:  
 
-  `fVar3 = fVar2 - 0.75;
-  if (fVar2 - 0.75 <= fVar4) {
-    fVar3 = fVar4;
-  }
-  if (fVar3 < 1.0) {
-    fVar2 = (fVar3 - 0.2) * 1.25;
-    if (fVar2 <= 0.0) {
-      fVar2 = 0.0;
+  `fVar3 = fVar2 - 0.75;  
+  if (fVar2 - 0.75 <= fVar4) {  
+    fVar3 = fVar4;  
+  }  
+  if (fVar3 < 1.0) {  
+    fVar2 = (fVar3 - 0.2) * 1.25;  
+    if (fVar2 <= 0.0) {  
+      fVar2 = 0.0;  
     }
-    if (1.0 <= fVar2) {
-      fVar2 = 1.0;
+    if (1.0 <= fVar2) {  
+      fVar2 = 1.0;  
     }
-    fVar1 = (float10)((fVar2 + 1.0) * 0.5 * (float)fVar1);
+    fVar1 = (float10)((fVar2 + 1.0) * 0.5 * (float)fVar1);  
   }`
 
 ---
 
 ## CTFMinigun::GetWeaponSpread
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x51\x56\x8B\xF1\xE8\x2A\x2A\x2A\x2A\xF3\x0F\x10\x8E\x2A\x2A\x2A\x2A\x0F\x57\xD2\x0F\x2F\xCA\xA1\x2A\x2A\x2A\x2A\xD9\x55\x2A\x72\x2A\xF3\x0F\x10\x40\x2A\xF3\x0F\x5C\xC1\xEB\x2A\x0F\x28\xC2\xF3\x0F\x10\x9E\x2A\x2A\x2A\x2A\x0F\x2F\xDA\x5E\xF3\x0F\x5C\x05\x2A\x2A\x2A\x2A\x72\x2A\xF3\x0F\x10\x48\x2A\xF3\x0F\x5C\xCB\xEB\x2A\x0F\x28\xCA\x0F\x2F\xC1\x77\x2A\x0F\x28\xC1\xF3\x0F\x10\x1D\x2A\x2A\x2A\x2A\x0F\x2F\xD8\x76\x2A\x0F\x57\xC9"
+"linux"   "@_ZN10CTFMinigun15GetWeaponSpreadEv"
+```
 ### Finding It Without a Signature
-Warning: You need to find CTFWeaponBase::GetWeaponSpread first!
-Use the same method described above for `GetProjectileDamage`.
+You need to find `CTFWeaponBase::GetWeaponSpread` first to help
+verify that you have found `CTFMinigun::GetWeaponSpread`!
 
-Once you find that function, simply scroll to the **very next one** in memory — that should be `CTFMinigun::GetWeaponSpread`.
+* Search for the string:
+```
+mult_spread_scales_consecutive
+```
+* Look at its cross-references (**XREFs**) in the `Listing` Window.  
+  You should see a single `FUN_` there. Double-Click it.
+* Rename the `FUN_` to `CTFWeaponBase::GetWeaponSpread`
 
-Again, verify by confirming that it makes an early call to `CTFWeaponBase::GetWeaponSpread`.
-And again, you can also check `Decompile` window to your right and look for this code snippet:
+Now with `CTFWeaponBase::GetWeaponSpread` discovered.
+We can make a attempt at finding `CTFMinigun::GetWeaponSpread`
 
-`  }
-  fVar4 = fVar2 - 0.75;
-  if (fVar2 - 0.75 <= fVar3) {
-    fVar4 = fVar3;
+1. Just look at the next function after `CTFMinigun::GetProjectileDamage` in the `Listing` Window
+
+2. Verify if you found the correct one by confirming that it makes an early call to `CTFWeaponBase::GetWeaponSpread`.
+And again, you can also check `Decompile` window to your right and  
+you should see something that looks like this code snippet in it with values such as  
+`0.75`,`1.0` and so on (it's slightly different from `CTFMinigun::GetProjectileDamage`):
+
+~~~
+  fVar4 = fVar2 - 0.75;  
+  if (fVar2 - 0.75 <= fVar3) {  
+    fVar4 = fVar3;  
+  }  
+  if (fVar4 < 1.0) {  
+    if (fVar4 <= 0.0) {  
+      fVar4 = 0.0;  
+    }  
+    if (1.0 <= fVar4) {  
+      fVar4 = 1.0;  
+    }  
+    fVar1 = (float10)((1.5 - fVar4 * 0.5) * (float)fVar1);  
   }
-  if (fVar4 < 1.0) {
-    if (fVar4 <= 0.0) {
-      fVar4 = 0.0;
-    }
-    if (1.0 <= fVar4) {
-      fVar4 = 1.0;
-    }
-    fVar1 = (float10)((1.5 - fVar4 * 0.5) * (float)fVar1);
-  }`
+~~~
+
+3. If you successfully found it, Rename the `FUN_` to `CTFMinigun::GetWeaponSpread`
 
 ---
 
 
 ## CTFPlayer::ApplyPunchImpulseX
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x83\xEC\x08\x53\x56\x8B\xF1\xB3\x01"
+"linux"   "@_ZN9CTFPlayer18ApplyPunchImpulseXEf"
+```
 ### Finding It Without a Signature
-Extremly easy, just search for the string "aiming_no_flinch"
-Click on it, check out the lone single FUN_ in the XREF in the listing view.
-Done.
+
+1. Search for the string:
+   ```
+   aiming_no_flinch
+   ```
+2. Click on the result once.
+
+3. Look at its cross-references (**XREFs**) in the `Listing` Window.  
+   You should see a single `FUN_` there. Double-Click it.
+
+4. If you are really unsure, look now at the decompiled code in the `Decompile` Window.
+   You should see this line in there:
+   ```
+   uVar5 = FUN_101dcbf0(0,"aiming_no_flinch",(int)this,0,'\x01');
+   ```
+5. Rename the `FUN_` to `CTFPlayer::ApplyPunchImpulseX`
 
 
 ## CTFProjectile_BallOfFire::Burn
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x53\x8B\xDC\x83\xEC\x08\x83\xE4\xF0\x83\xC4\x04\x55\x8B\x6B\x2A\x89\x6C\x24\x2A\x8B\xEC\x81\xEC\x48\x02\x00\x00\x56\x57\x8B\xF9\x8B\x8F"
+"linux"   "@_ZN24CTFProjectile_BallOfFire4BurnEP11CBaseEntity"
+```
 ### Finding It Without a Signature
 
-Search for the string "Weapon_DragonsFury.BonusDamage"
-Click on it then check out the XREF. It's the lone FUN_
-you need to click on. If you arrive 
-at a place with a bunch of CALL PUSH CALL PUSH etc repeating
-then you are at the wrong place.
+1. Search for the string:
+   ```
+   Weapon_DragonsFury.BonusDamage
+   ```
+2. Click on the result once.
+
+3. Look at its cross-references (**XREFs**) in the `Listing` Window.  
+   You should see a single `FUN_` there along with one without `FUN_` in it. Double-Click it (do not click on the one without a `FUN_`).
+
+4. You should now be in the correct function. You can double-check by seeing if code similar to this
+   appears:
+   ~~~
+       local_d4 = "Weapon_DragonsFury.BonusDamage";  
+    if (param_1[6] == 0) {  
+      iVar6 = 0;  
+    }  
+    else {  
+      iVar6 = (int)*(short *)(param_1[6] + 6);  
+    }  
+    FUN_1032bab0(local_60,iVar6,&local_d8);  
+    FUN_1012eab0(local_a8);  
+    if (piVar4 != (int *)0x0) {  
+      FUN_10211f60(&local_d8);  
+      local_b8 = 0;  
+      local_b4 = 0.0;  
+      local_d4 = "Weapon_DragonsFury.BonusDamagePain";  
+      FUN_104496a0(local_114,(int)piVar4);  
+      if (piVar4[6] == 0) {  
+        iVar6 = 0;  
+      }  
+   ~~~
+5. A extra way to doublecheck: These 3 strings should appear in the same function:
+   `Weapon_DragonsFury.BonusDamage`, `Weapon_DragonsFury.BonusDamagePain` and  
+   `Weapon_DragonsFury.BonusDamageHit`
+
+6. Rename the `FUN_` to `CTFProjectile_BallOfFire::Burn`
 
 ## CTFWeaponBaseMelee::OnSwingHit
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x81\xEC\x50\x01\x00\x00\x53\x56\x57"  
+"linux"   "@_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace"
+```
 ### Finding It Without a Signature
 
-Search for the string "speed_buff_ally"
-Click on it then check out the XREF.
-Click on the FUN_
+1. Search for the string:
+   ```
+   speed_buff_ally
+   ```
+2. Click on the result once.
 
-Done.
+3. Look at its cross-references (**XREFs**) in the `Listing` Window.  
+   You should see a single `FUN_`, Double-Click it.
+
+4. You should now be in the function, to doublecheck, you can look in the `Decompiled` Window
+   and look for this code snippet:  
+   ~~~
+      iVar5 = CALL_ATTRIB_HOOK_INT(0,"speed_buff_ally",(int)this,0,'\x01');  
+   if  ((0 < iVar5) && (*(int *)(param_1 + 0x4c) != 0)) {  
+     CTFPlayerShared::AddCond(this_00 + 0x6b8,4.48416e-44,2.0,(int *)0x0);  
+     CTFPlayerShared::AddCond(piVar4 + 0x6b8,4.48416e-44,3.6,(int *)0x0);  
+     FUN_10487ba0((int)this,(int)piVar4,this_00,0x42,1);  
+   }
+   ~~~  
+  See how the first FUN_ call inside the if statement has 2.0
+  and the second has 3.6? Yes that's for The Disciplinary Action.
+
+5. After you have renamed the `FUN_` to `CTFWeaponBaseMelee::OnSwingHit`,
+   you might as well grab `CTFPlayerShared::AddCond` at the same time.
+
+   * Go back to the if statement that had that `2.0` and `3.6` in the `FUN_`'s`parameters.
+   * Double-click either of them (not the third one!).
+   * name the `FUN_` to `CTFPlayerShared::AddCond`.
 
 ## CTFGameRules::PlayerMayCapturePoint
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x53\x56\x57\x8B\x7D\x2A\x8B\xD9\x85\xFF\x74\x2A\x8B\x07\x8B\xCF\x8B\x80"  
+"linux" "@_ZN12CTFGameRules21PlayerMayCapturePointEP11CBasePlayeriPci"
+```
 ### Finding It Without a Signature
 
 Search for the string "#Cant_cap_disguised"
@@ -261,117 +363,176 @@ Click on the FUN_
 
 Done.
 
+1. Search for the string:
+   ```
+   #Cant_cap_disguised
+   ```
+   (And yes, the # is part of the string do not omit it!)
+2. Click on the result once.
+
+3. Look at its cross-references (**XREFs**) in the `Listing` Window.  
+   You should see a single `FUN_`, Double-Click it.
+
+4. Rename the `FUN_` to `CTFGameRules::PlayerMayCapturePoint`
+
 ## CObjectSentrygun::OnWrenchHit
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x83\xEC\x08\x53\x56\x8B\xF1\x57\x80\xBE\x2A\x2A\x2A\x2A\x00\x74"  
+"linux"   "@_ZN16CObjectSentrygun11OnWrenchHitEP9CTFPlayerP9CTFWrench6Vector"
+```
 ### Finding It Without a Signature
 
-First, we need to find `CTFWrench::GetRepairAmount`
-We can do so by searching for the string 
-"mult_repair_value".
-Click on it. Check the XREF, it does not matter which of the two FUN_ you click
-they are the same function (look at the address part of the FUN_ and you will notice it).
+1. First, we need to find `CTFWrench::GetRepairAmount`
+   * Start by searching for the string:
+   ```
+   mult_repair_value
+   ```
+   * Click the result once.
+   * Look at its cross-references (**XREFs**) in the `Listing` Window.
+     you should see two `FUN_`'s, both of them are `CTFWrench::GetRepairAmount`
+   * Double-click either of the two it does not matter.
+   * Rename the `FUN_` to `CTFWrench::GetRepairAmount`
+2. Now while still in the function `CTFWrench::GetRepairAmount`, look at the `Listing` Window.
+IMAGE_HERE
 
-In this function (in the `Listing` window) you will see two FUN_ in the XREF.
-One leads to a shorter function, one leads to a much longer function.
-Click on one of them, if it's the shorter function just go back.
-Try the other one, this should lead to a longer function.
+3. Double-Click on one of the `FUN_`'s, if you arrive at a fairly short function, it's the wrong one.
+   go back and try the other one.
 
-In this longer function, you should see this style of code:
-
-`    if (*(int *)((int)this + 0xb34) == 1) {
+4. Now in the `Decompile` window, click once anywhere inside of it. then press `CTRL+F`
+   to open the `Decompiler find text` dialog.
+   * For `Find:` type
+   ```
+   0.33
+   ```
+   * Ensure that `String` is selected as format.
+   * Press `Next`
+   * Keep pressing `Next` until the dialog says `Reached the bottom, continued from top`
+   * What you want to check: If `0.33` appears 3 times in the decompiled code,
+   and that it's attached to code similar to this:
+   ~~~
+       if (*(int *)((int)this + 0xb34) == 1) {
       fVar8 = (float10)((float)fVar8 * 0.33);
     }
-`
-Click once inside the `Decompile` window.
-Press CTRL+F
-search for "0.33", if you find three of them and all of them have that kind of * math, you are in CObjectSentrygun::OnWrenchHit
+   ~~~
+   * If it does, then you are in the correct function.
 
+5. Rename the `FUN_` to `CObjectSentrygun::OnWrenchHit`
 
 ## CTFLunchBox::ApplyBiteEffects
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x51\x53\x8B\xD9\x56\x57\x6A\x01"  
+"linux" "@_ZN11CTFLunchBox16ApplyBiteEffectsEP9CTFPlayer"
+```
 ### Finding It Without a Signature
 
-Search for the string "lunchbox_healing_scale"
-Click on it then check out the XREF.
-Click on the FUN_
+1. Search for the string:
+   ```
+   lunchbox_healing_scale
+   ```
+2. Click on the result once.
 
-Done.
+3. Look at its cross-references (**XREFs**) in the `Listing` Window.  
+   You should see a single `FUN_` there. Double-Click it.
+
+4. Rename the `FUN_` to `CTFLunchBox::ApplyBiteEffects`
+
 
 ## CTFProjectile_Arrow::BuildingHealingArrow
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x83\xEC\x24\x53\x56\x57\x8B\x7D\x2A\x8B\xD9\x57"  
+"linux"   "@_ZN19CTFProjectile_Arrow20BuildingHealingArrowEP11CBaseEntity"
+```
 ### Finding It Without a Signature
 
-Search for the string "arrow_heals_buildings"
-Click on it then check out the XREF.
-Click on the FUN_
+1. Search for the string:
+   ```
+   arrow_heals_buildings
+   ```
+2. Click on the result once.
 
-Done.
+3. Look at its cross-references (**XREFs**) in the `Listing` Window.  
+   You should see a single `FUN_` there. Double-Click it.
+
+4. Rename the `FUN_` to `CTFProjectile_Arrow::BuildingHealingArrow`
 
 ## CBaseMultiplayerPlayer::AwardAchievement
 
-### Signature (as of 14th June 2025)
-
-*(Exact signature and offset omitted for now. Fill in when finalized.)*
-
+### Signature (last updated 13th May 2025)
+```
+"windows" "\x55\x8B\xEC\x83\xEC\x20\x56\x8B\xF1\x8D\x4D\x2A\xE8\x2A\x2A\x2A\x2A\x56\x8D\x4D\x2A\xC7\x45\x2A\x2A\x2A\x2A\x2A\xE8\x2A\x2A\x2A\x2A\x8D\x45\x2A\x68\x2A\x2A\x2A\x2A\x50\xE8\x2A\x2A\x2A\x2A\xFF\x75"  
+"linux"   "@_ZN22CBaseMultiplayerPlayer16AwardAchievementEii"
+```
 ### Finding It Without a Signature
 
-It's a good idea to first find two additional functions to make
-it easier to identify the AwardAchivement function.
+It's a good idea to first find two additional functions to make  
+it easier to identify the AwardAchivement function.  
+`WRITE_SHORT`  
+and  
+`UserMessageBegin`
 
-Search for the string "WRITE_SHORT called with no active message\n"
-and click it, then click on the FUN_ in the XREF.
-This is the function WRITE_SHORT. Name the function as such
-and click the tiny save disk at the top left of `CodeBrowser`
-window.
+1. WRITE_SHORT
+   * Search for the string:
+   ```
+   WRITE_SHORT called with no active message\n
+   ```
+   * Click on the result once.
+   * Look at its cross-references (**XREFs**) in the `Listing` Window.  
+   You should see a single `FUN_` there. Double-Click it.
+   * Rename the `FUN_` to `WRITE_SHORT`
 
-Then, search for the string "UserMessageBegin:  Unregistered message"
-and click it, then click on the FUN_ in the XREF.
-This is the function UserMessageBegin. Name the function as such
-and click the tiny save disk at the top left of `CodeBrowser`
-window.
+2. UserMessageBegin
+   * Search for the string:
+   ```
+   UserMessageBegin:  Unregistered message
+   ```
+   * Click on the result once.
+   * Look at its cross-references (**XREFs**) in the `Listing` Window.  
+   You should see a single `FUN_` there. Double-Click it.
+   * Rename the `FUN_` to `UserMessageBegin`
 
-Now we can proceed with finding CBaseMultiplayerPlayer::AwardAchievement
+3. Now with these two functions discovered, search for the string:
+  ```
+  AchievementEvent
+  ```
 
-Search for the string "AchievementEvent"
-Click on it then check out the XREF.
-There will be two FUN_ in there.
-One leads to a very long one which in the `Decompile`
-window looks like a gigantic amount of strings with a massive
-amount of FUN_ CALL
-This is the wrong one, so click on the other
-FUN_ which should be much shorter.
-Click on the FUN_
+4. Now you will see two `FUN_`'s, double-click on one of them.
+   look in the `Decompile` Window.
 
-In here, you should see something similar to this:
+   * If you see a bunch of `FUN_`'s like this:
+   ~~~
+   FUN_1043f740(DAT_10a92324,"Geiger",1);  
+   FUN_1043f740(DAT_10a92324,"Train",1);  
+   FUN_1043f740(DAT_10a92324,"HudText",0xffffffff);  
+   FUN_1043f740(DAT_10a92324,"SayText",0xffffffff);  
+   FUN_1043f740(DAT_10a92324,"SayText2",0xffffffff);  
+   ...
+   ~~~
+   that just keep going and going, you got the wrong `FUN_`,
+   go back and double-click the other one.
 
-~~~
-FUN_1030c540(local_24);
-local_24[0] = &PTR_`scalar_deleting_destructor'_1078e4f0;
-FUN_1030c960(local_24,(int)this);
-UserMessageBegin(local_24,0x1079725c);
-WRITE_SHORT(param_1);
-WRITE_SHORT(param_2);
-FUN_1026fce0();
-FUN_1030c6e0(local_24);
-return;
-~~~
+5. Now looking in the `Decompile` Window, you should see something like this:
 
+   ~~~
+   FUN_1030c540(local_24);
+   local_24[0] = &PTR_`scalar_deleting_destructor'_1078e4f0;
+   FUN_1030c960(local_24,(int)this);
+   UserMessageBegin(local_24,0x1079725c);
+   WRITE_SHORT(param_1);
+   WRITE_SHORT(param_2);
+   FUN_1026fce0();
+   FUN_1030c6e0(local_24);
+   return;
+   ~~~
+   If you do, then you are in the correct `FUN_`.
 
-If you do, you have likely found CBaseMultiplayerPlayer::AwardAchievement  
-Name the function as such.  
-Done.
+6. Rename the `FUN_` to `CBaseMultiplayerPlayer::AwardAchievement`
+
 
 # Preparing to make it easier to decode the mess in Decompile Window
 
@@ -384,19 +545,19 @@ Use the function filter and search for it (you did name the function when you fo
 for `CTFMinigun::GetProjectileDamage`, right?).
 
 When the function has been opened in the `Decompile` Window,  
-click somewhere inside of it. Then press `CTRL+´F` to open
+click somewhere inside of it. Then press `CTRL+´F` to open  
 the search window.  
 
-For `Find:`, enter `mult_dmg_disguised`. Make sure 
+For `Find:`, enter `mult_dmg_disguised`. Make sure  
 `String` is selected. Then press `Next`.
 
 You should now have arrived at  
 something that looks something like this:  
 
-`    bVar2 = FUN_1051ff20(piVar3 + 0x6b8,3);
-    if (!bVar2) goto LAB_106385b3;
-    fVar8 = FUN_1044b7d0((float)fVar8,"mult_dmg_disguised",(int)param_1,0,'\x01');
-    local_8 = (float)fVar8;`
+`    bVar2 = FUN_1051ff20(piVar3 + 0x6b8,3);  
+    if (!bVar2) goto LAB_106385b3;  
+    fVar8 = FUN_1044b7d0((float)fVar8,"mult_dmg_disguised",(int)param_1,0,'\x01');  
+    local_8 = (float)fVar8;`  
 
 Look at the first line, what's interesting is the last parameter, which is 3.  
 Keep this in mind.  
@@ -407,14 +568,14 @@ Search for `mult_dmg_disguised` in the file
 
 You ought to arrive at something like this:
 
-` // Some weapons mod dmg when not disguised
-  bool bDisguised = pPlayer && pPlayer->m_Shared.InCond( TF_COND_DISGUISED );
-  if ( bDisguised )
-  {
-    CALL_ATTRIB_HOOK_FLOAT( flDamage, mult_dmg_disguised );
-  }`
+` // Some weapons mod dmg when not disguised  
+  bool bDisguised = pPlayer && pPlayer->m_Shared.InCond( TF_COND_DISGUISED );  
+  if ( bDisguised )  
+  {  
+    CALL_ATTRIB_HOOK_FLOAT( flDamage, mult_dmg_disguised );   
+  }`  
 
-If you also check the file `src/game/shared/tf/tf_shareddefs.h`.   
+If you also check the file `src/game/shared/tf/tf_shareddefs.h`.  
 The Value of `TF_COND_DISGUISED``is 3.  
 
 Besides as the final verify: We know that `mult_dmg_disguised`  
@@ -606,7 +767,7 @@ After just a few seconds, you should see output at the bottom of `CodeBrowser` W
 
 If you are using my modified one from the wiki, you will see this:  
 
-`Signature for CTFWeaponBaseGun::GetProjectileDamage
+`Signature for CTFWeaponBaseGun::GetProjectileDamage  
 Shortest Unique:  
 Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D  
 Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D  
