@@ -36,6 +36,7 @@
 | Enforcer (Variant 2)         |              | 2          | Reverted to release, +20% damage bonus overall, random crits, no piercing, +0.5 s cloak time increase penalty |
 | Equalizer & Escape Plan      | equalizer    | 1          | Reverted to pre-Pyromania, merged back together, blocks healing, no mark-for-death                                 |
 | Eviction Notice              | eviction     | 1          | Reverted to pre-inferno, no health drain, +20% damage taken                                                        |
+| Eviction Notice              |              | 2          | Reverted to gunmettle, +50% faster firing speed, no 20% dmg vuln, no health drain, no move speed bonus |
 | Fists of Steel               | fiststeel    | 1          | Reverted to pre-inferno, no healing penalties                                                                     |
 | Flying Guillotine            | guillotine   | 1          | Reverted to pre-inferno, stun crits, distance mini-crits, no recharge                                              |
 | Gloves of Running Urgently   | glovesru     | 1          | Reverted to pre-toughbreak, no health drain or holster penalty, marks for death, -25% damage                       |
