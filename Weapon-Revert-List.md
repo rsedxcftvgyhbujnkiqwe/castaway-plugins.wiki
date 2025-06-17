@@ -53,6 +53,8 @@
 | Pomson 6000                  | pomson       | 1          | Increased hitbox size (same as Bison), passes through team, no uber & cloak drain fall-off at any range            |
 | Pomson 6000 (Variant 1)      |              | 2          | Reverted to release, same dmg as Bison, bigger hitbox size, passes thru players, no uber & cloak drain fall-off at any range            |
 | Powerjack                    | powerjack    | 1          | Reverted to pre-gunmettle, kills restore 75 health with overheal                                                   |
+| Powerjack (Variant 1)        | | 2          | Reverted to release, no faster move speed while active, kills restore 75 health with overheal, +25% dmg bonus, no random crits |                                                 
+| Powerjack (Variant 2)        | | 3          | Reverted to Hatless Update, no faster move speed while active, kills restore 75 health with overheal, 20% melee vuln while active |                                                  
 | Pretty Boy's Pocket Pistol   | pocket       | 1          | Reverted to release, +15 max health, fall damage immunity, 25% slower fire rate, 50% fire vuln                     |
 | Pretty Boy's Pocket Pistol (Variant 1) |      | 2          | Reverted to pre-2018, gain up to +7 health on hit                                                                  |
 | Quick-Fix                    | quickfix     | 1          | Reverted to pre-toughbreak, +25% uber build rate, can capture objectives when ubered                               |
