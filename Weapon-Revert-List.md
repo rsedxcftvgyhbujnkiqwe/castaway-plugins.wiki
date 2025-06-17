@@ -11,7 +11,8 @@
 | Backburner                   | backburner   | 1          | Reverted to Hatless update, 10% damage bonus                                                                       |
 | Backburner (Variant 1)       |              | 2          | Reverted to 119th update, 20% damage bonus, no airblast                                                            |
 | B.A.S.E. Jumper              | basejump     | 1          | Reverted to pre-toughbreak, can redeploy, more air control, while deployed float mid-air when on fire               |
-| Baby Face's Blaster          | babyface     | 1          | Reverted to pre-gunmettle, no boost loss on damage, only -25% on jump                                              |
+| Baby Face's Blaster          | babyface     | 1          | Reverted to pre-gunmettle, no boost loss on damage, only -25% on air jump                                              |
+| Baby Face's Blaster (Variant 1) | | 2          | Reverted to release, +40% accuracy, no clip penalty or boost loss on hit, -35% movespeed, -30% damage, -100% on any jump |                                             
 | Beggar's Bazooka             | beggars      | 1          | Reverted to pre-2013, no radius penalty, misfires don't remove ammo clip                                           |
 | Black Box                    | blackbox     | 1          | Reverted to pre-gunmettle, flat +15 per hit at any range, uncapped                                                 |
 | Bonk! Atomic Punch           | bonk         | 1          | Reverted to pre-inferno, no longer slows after the effect wears off                                                 |
