@@ -125,7 +125,7 @@ ring_of_fire_while_aiming
 
 3. Ignore the `FUN_` and double-click the other XREF instead.
 
-4. If you're in the right spot, the disassembly (listing view) should resemble this:
+4. Look for this in the `Listing`:
 ```
         1061c675 68 1c 5f    PUSH    s_ring_of_fire_while_aiming_108d5f1c = "ring_of_fire_while_aiming"
                  8d 10
