@@ -77,6 +77,7 @@
 | Sydney Sleeper               | sleeper      | 1          | Reverted to pre-2018, headshots and fully charged shots splash jarate, no cooldown reduction                       |
 | Tide Turner                  | turner       | 1          | Reverted to pre-toughbreak, can deal full crits, 25% blast and fire resist, crit after bash, no debuff removal     |
 | Tomislav                     | tomislav     | 1          | Reverted to pre-pyromania, 40% faster spinup, no accuracy bonus, no barrel spin sound, 20% slower firing speed     |
+| Tomislav (Variant 2)         |              | 2          | Reverted to release, 75% faster spinup, no accuracy bonus, no barrel spin sound, 20% slower firing speed     |
 | Tribalman's Shiv             | tribalshiv   | 1          | Reverted to release, 8 second bleed, 35% damage penalty                                                           |
 | Ullapool Caber               | caber        | 1          | Reverted to pre-gunmettle, always deals 175+ damage on melee explosion                                             |
 | Vita-Saw                     | vitasaw      | 1          | Reverted to pre-inferno, always preserves up to 20% uber on death                                                  |
