@@ -32,7 +32,8 @@
 | Disciplinary Action          | disciplinary | 1          | Reverted to pre-matchmaking, give allies 3 seconds of speed buff on hit                                            |
 | Dragon's Fury                | dragonfury   | 1          | Reverted to release, increased projectile size and no center-hit requirement for bonus damage                      |
 | Dragon's Fury (Patchless)    |              | 1          | Partially reverted to release, increased projectile size                                                           |
-| Enforcer                     | enforcer     | 1          | Reverted to pre-gunmettle, damage bonus while undisguised, no piercing                                             |
+| Enforcer                     | enforcer     | 1          | Reverted to pre-gunmettle, damage bonus while undisguised, no piercing |                                      
+| Enforcer (Variant 2)         |              | 2          | Reverted to release, +20% damage bonus overall, random crits, no piercing, +0.5 s cloak time increase penalty |
 | Equalizer & Escape Plan      | equalizer    | 1          | Reverted to pre-Pyromania, merged back together, blocks healing, no mark-for-death                                 |
 | Eviction Notice              | eviction     | 1          | Reverted to pre-inferno, no health drain, +20% damage taken                                                        |
 | Fists of Steel               | fiststeel    | 1          | Reverted to pre-inferno, no healing penalties                                                                     |
