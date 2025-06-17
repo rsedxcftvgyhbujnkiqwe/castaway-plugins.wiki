@@ -43,6 +43,7 @@
 | Flying Guillotine            | guillotine   | 1          | Reverted to pre-inferno, stun crits, distance mini-crits, no recharge                                              |
 | Gloves of Running Urgently   | glovesru     | 1          | Reverted to pre-toughbreak, no health drain or holster penalty, marks for death, -25% damage                       |
 | Gloves of Running Urgently (Variant 1)  | | 2          | Reverted to pre-pyromania, no health drain, no mark-for-death, 50% dmg penalty, -6hp/s while active, jump a bit higher every -6hp/s                       |
+| Gunboats   | gunboats | 1          | Reverted to release, -75% blast damage from rocket jumps |                       |
 | Half-Zatoichi                | zatoichi     | 1          | Reverted to pre-toughbreak, fast switch, less range, cannot switch until kill, full heal, has random crits         |
 | Liberty Launcher             | liberty      | 1          | Reverted to release, +40% projectile speed, -25% clip size                                                         |
 | Loch-n-Load                  | lochload     | 1          | Reverted to pre-gunmettle, +20% damage against everything                                                          |
@@ -61,6 +62,7 @@
 | Pretty Boy's Pocket Pistol (Variant 1) |      | 2          | Reverted to pre-2018, gain up to +7 health on hit                                                                  |
 | Quick-Fix                    | quickfix     | 1          | Reverted to pre-toughbreak, +25% uber build rate, can capture objectives when ubered                               |
 | Quick-Fix (Patchless)        |              | 1          | Reverted to pre-matchmaking, +25% uber build rate                                                                  |
+| Quickiebomb Launcher | quickiebomb | 1          | Reverted to toughbreak, max charge time decreased by 50%, up to +25% damage based on charge, -25% clip size, stickies fizzle 4 seconds after landing |                              
 | Razorback                    | razorback    | 1          | Reverted to pre-inferno, can be overhealed, shield does not regenerate                                             |
 | Rescue Ranger                | rescueranger | 1          | Reverted to pre-gunmettle, heals +75 flat, no metal cost, 130 cost long ranged pickups                             |
 | Reserve Shooter              | reserve      | 1          | Reverted to pre-toughbreak, minicrits all airborne targets for 5 sec after deploying, 15% faster switch for all weapons |
