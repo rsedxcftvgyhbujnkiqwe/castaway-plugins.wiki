@@ -34,7 +34,9 @@
 | Dragon's Fury (Patchless)    |              | 1          | Partially reverted to release, increased projectile size                                                           |
 | Enforcer                     | enforcer     | 1          | Reverted to pre-gunmettle, damage bonus while undisguised, no piercing |                                      
 | Enforcer (Variant 1)         |              | 2          | Reverted to release, +20% damage bonus overall, random crits, no piercing, +0.5 s cloak time increase penalty |
-| Equalizer & Escape Plan      | equalizer    | 1          | Reverted to pre-Pyromania, merged back together, blocks healing, no mark-for-death                                 |
+| Equalizer & Escape Plan      | equalizer    | 1          | Merged back to pre-Pyromania; while active: blocks Medic healing, can't call for Medics, no mark-for-death, 107 dmg at 1 hp                                 |
+| Equalizer & Escape Plan (Variant 1)      | | 2          | Merged back to pre-Hatless Update; while active: blocks Medic healing, can't call for Medics, no mark-for-death, 113 dmg at 1 hp |
+| Equalizer & Escape Plan (Variant 2)      | | 3          | Merged back to release; while active: blocks Medic healing, can't call for Medics, no mark-for-death; if 200 max hp: 125 dmg at 58 hp, 150 dmg at 20 hp, 162 dmg at 1 hp |                         
 | Eviction Notice              | eviction     | 1          | Reverted to pre-inferno, no health drain, +20% damage taken                                                        |
 | Eviction Notice (Variant 1)  |              | 2          | Reverted to gunmettle, +50% faster firing speed, no 20% dmg vuln, no health drain, no move speed bonus |
 | Fists of Steel               | fiststeel    | 1          | Reverted to pre-inferno, no healing penalties                                                                     |
