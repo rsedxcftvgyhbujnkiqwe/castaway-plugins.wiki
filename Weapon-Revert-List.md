@@ -40,6 +40,7 @@
 | Fists of Steel               | fiststeel    | 1          | Reverted to pre-inferno, no healing penalties                                                                     |
 | Flying Guillotine            | guillotine   | 1          | Reverted to pre-inferno, stun crits, distance mini-crits, no recharge                                              |
 | Gloves of Running Urgently   | glovesru     | 1          | Reverted to pre-toughbreak, no health drain or holster penalty, marks for death, -25% damage                       |
+| Gloves of Running Urgently (Variant 1)  | | 2          | Reverted to pre-pyromania, no health drain, no mark-for-death, 50% dmg penalty, -6hp/s while active, jump a bit higher every -6hp/s                       |
 | Half-Zatoichi                | zatoichi     | 1          | Reverted to pre-toughbreak, fast switch, less range, cannot switch until kill, full heal, has random crits         |
 | Liberty Launcher             | liberty      | 1          | Reverted to release, +40% projectile speed, -25% clip size                                                         |
 | Loch-n-Load                  | lochload     | 1          | Reverted to pre-gunmettle, +20% damage against everything                                                          |
