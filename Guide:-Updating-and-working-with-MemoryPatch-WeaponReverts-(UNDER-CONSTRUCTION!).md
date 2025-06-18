@@ -525,112 +525,78 @@ It's the `DAT_`
 
 # makesig.py - the wonder tool that builds signatures for you.
 
-makesig.py is a script that helps you build the shortest unique signatures for the Windows Binary.
-(It can also be used for Linux in those rare 0.01% of cases where the mangled name does not work)
+makesig.py can be used for both Windows and Linux Binaries.
 
 Original script: 
 https://github.com/nosoop/ghidra_scripts
+Modified version:
+https://github.com/BringBackQuickPlay/ghidra_scripts
 
-You can find my minor edit of the script here: LINK HERE.
+1. Setup folder (first time usage of Script Manager)
 
-After you have copied the script, Look at the top of your `CodeBrowser`.  
-Find `Window`, click it. Then click at `Script Manager`.
-Alternatively click on the Green Play Button in the toolbar.
-
-With the Script Manager open, it ought to ask you the first time around where you want your scripts.  
-If it did not, click this button.
-
+* Copy the script from one of the given repos.
+* In `CodeBrowser`, click either the Green Play Button or `Window>Script Manager`
+  * If Ghidra at this point asks you to create a folder, do so and jump directly to *2*
+    otherwise keep reading.
+* Click on the following button in `Script Manager`
 ![scriptmanager_toolbar](https://github.com/user-attachments/assets/4dcb7671-d26a-493f-907f-d875e569132f)
+* In `Bundle Manager` Window, click the *+* sign.   
+* In the `Select Bundles` dialog. Create a folder named `ghidra_scripts` (Case-Sensitive!),
+  this is where your custom Ghidra Scripts will be stored.
+* With the folder selected, press `OK`.
+* Close down `Bundle Manager`
 
-Then, in the `Bundle Manager` Window, click the red + sign.   
-A dialog option should open asking you to choose a folder,  
-jar or bnd files.  
+2. Installing the Script
 
-You want to create a new folder in whatever location is appropriate for you.
-
-If Linux:
-`/home/YOUR_USER_NAME/ghidra_scripts`
-
-If Windows:
-`C:\Users\YOUR_USER_NAME\Mina dokument\ghidra_scripts`
-
-The folder MUST be named `ghidra_scripts` or Ghidra  
-will not accept it.  
-Once you are done, make sure it's ticked in the square checkbox  
-in the Bundle Manager, Ghidra should have done this automatically but best to check.    
-
-Now close down `Bundle Manager` and press the button next to the `Refresh Button`.  
-
+* In `Script Manager`, press this button:
 ![scriptmanager_toolbar_createnew](https://github.com/user-attachments/assets/e13ecda9-076c-41eb-9372-e888b9e162c7)
 
-Ghidra will ask you what type of script you are planning to make.  
-Choose `Jython` if it's not already selected, and press OK.  
+* Jython, then click `OK`
+* Select the `ghidra_scripts` folder you made. 
+* Name it `makesig.py`, click `OK`.
+  * If you see this dialog:
+  ![dialog directory activate automatically scriptmanager](https://github.com/user-attachments/assets/50c7ea9a-4ea4-47e9-808f-28e47becccc8)
+  Then just press OK.
 
-It will then ask you to select a directory, you should
-now see the earlier `ghidra_scripts` folder that you created.  
-Select it, and for `Enter script file name:`  
-write in `makesig.py` and press `OK`.
-
-If you see this dialog:
-
-![dialog directory activate automatically scriptmanager](https://github.com/user-attachments/assets/50c7ea9a-4ea4-47e9-808f-28e47becccc8)
-
-Then just press OK.
-
-It should now open a editor, it should look kinda like this:
-
+* In the editor:
 ![script editor scriptmanager](https://github.com/user-attachments/assets/8e9aeb7c-94cf-46a4-a188-f7f72f0d3e94)
 
-Just remove everything inside of makesig.py, then paste in
-the makesig.py code you either got from this wiki or nosoops original.
-
+* Remove everything that was pre-generated. Paste in the script you got from Step *1*.
+* It should look like this:
 ![finished makesig scriptmanager](https://github.com/user-attachments/assets/914b375b-60f6-4598-99b3-0cd4b2b7a0a9)
+* Click the tiny Save Disk in the editor.
 
-Press the tiny Save Disk, and you are done.
+## Speeding up makesig.py usage (optional)
 
-
-## Speeding up makesig.py usage
-
-Instead of having to constantly open the script manager, you can assign a hotkey to  
-the makesig.py script.
-
+1. you can assign a hotkey to `makesig.py` script.
 ![hotkeying makesig - scriptmanager](https://github.com/user-attachments/assets/fc63b3e2-6cc3-4664-8ec1-68b13acf6db1)
 
-If you have issues finding the makesig.py script, just type `makesig` 
-into the `Filter:` field at the bottom of `Script Manager`.
+* If you have issues finding the makesig.py script, just type `makesig` 
+  into the `Filter:` field at the bottom of `Script Manager`.
+* Right-click `makesig.py` script and select `Assign Key Binding`.
+* Press your Hotkey (or Hotkey-Combo), then click OK.
+  * (I use CTRL+NUMPAD0 if you are wondering).
 
-Then, rightclick the makesig script and select `Assign Key Binding`.
-Now, just press your Hotkey, then click OK.
-(I use CTRL+NUMPAD0 if you are wondering).
+## Using makesig.py
 
-
-## Finally using makesig.py
-
-Now we are setup to start generating signatures.
 We will use `CTFWeaponBaseGun::GetProjectileDamage` for this exercise.  
 
-Begin by opening the function in the `CodeBrowser`.
-Once you have it open, look in the `Listing`.
-Click on either the function name in the `Decompiled`
-OR the start address of the function (you do not need to select it as if selecting text, just click once).
-
+1.
+* Begin by opening the function in the `CodeBrowser`.
+* Look in `Listing`.
+* Click once on either function address or `FUN_` in `Decompile`. 
 ![click here or here for makesig - signature_generation](https://github.com/user-attachments/assets/a95c64b8-8cc2-4889-8fae-1ebe68482dd5)
 
-After you have clicked one of the two (which one does not matter).  
-Press your hotkey or open `Script Manager` and double-click on `makesig.py`  
-
-You will see a dragon logo that looks like it's chewing on bits of data (lmfao).  
-after it's done loading, you should see this:  
-
+* Press Hotkey Combo (if you made one) or open `Script Manager`
+  and double-click `makesig.py`.  
+* A dragon logo will appear chewing bits, after a couple of seconds you should see this:
 ![running makesig - generating signature](https://github.com/user-attachments/assets/d8c8d943-970d-4ef1-89a5-b5fd32aad619)
 
-You want to have `start of function`  
-selected, then press `OK`.
+* With `start of function` selected, click `OK`.
 
-After just a few seconds, you should see output at the bottom of `CodeBrowser`.  
 
-If you are using my modified one from the wiki, you will see this:  
-
+2. Example output
+* Using modified makesig.py:  
 ```
 Signature for CTFWeaponBaseGun::GetProjectileDamage  
 Shortest Unique:  
@@ -643,21 +609,12 @@ Optional 32-Byte Signature:
 Ghidra:   55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D ? E8 ? ? ? ? 8B F8 85 FF 74 ? 8B 17 8B CF 8B 92 ?  
 Gamedata: \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D\x2A\xE8\x2A\x2A\x2A\x2A\x8B\xF8\x85\xFF\x74\x2A\x8B\x17\x8B\xCF\x8B\x92\x2A
 ```  
-
-If you are using the original one nosoop made, you will see this:
+* Using original makesig.py:
 ```
 Signature for CTFWeaponBaseGun::GetProjectileDamage  
 55 8B EC 83 EC 1C 53 56 8B D9 57 89 5D  
 \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D
 ```
-
-The one without \x is used to search in the binary for that sequence of bytes
-which can be handy (`Search>Memory...`. While the \x one is 
-for the gamedata folder.  
-
-There's not much more to it really. The next section will 
-take all we have learned so far, and show how
-to update signatures and offsets.
 
 # How to update signatures and offsets
 
