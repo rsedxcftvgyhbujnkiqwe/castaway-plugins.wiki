@@ -584,7 +584,7 @@ We will use `CTFWeaponBaseGun::GetProjectileDamage` for this exercise.
 1.
 * Begin by opening the function in the `CodeBrowser`.
 * Look in `Listing`.
-* Click once on either function address or `FUN_` in `Decompile`. 
+* Click once on either function address or function name in `Decompile`. 
 ![click here or here for makesig - signature_generation](https://github.com/user-attachments/assets/a95c64b8-8cc2-4889-8fae-1ebe68482dd5)
 
 * Press Hotkey Combo (if you made one) or open `Script Manager`
