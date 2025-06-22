@@ -10,7 +10,7 @@ For simplicity, only notable cvars or ones different from the default are mentio
 
 `sv_allowdownload 1` - Allows clients to download custom content from the server, such as sprays, materials, or maps
 
-`sv_downloadurl "http://yourfdlwebsite.com/tf"` - FDL site where clients can download custom content from instead of the server (faster). Custom maps should be stored in an fdl site
+`sv_downloadurl "http://yourfdlwebsite.com/tf"` - Your FDL site where clients can download custom content from instead of the server (faster). Custom maps should be stored in an fdl site
 
 #### Server Ruleset
 `mp_autoteambalance 1` - Turns on autobalance
