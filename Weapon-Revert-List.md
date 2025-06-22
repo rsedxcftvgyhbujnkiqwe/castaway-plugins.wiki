@@ -20,6 +20,8 @@
 | Brass Beast                  | brassbeast   | 1          | Reverted to pre-matchmaking, 20% damage resistance (6.7% against crits) when spun up at any health                 |
 | Bushwacka                    | bushwacka    | 1          | Reverted to pre-love&war, 20% fire vuln at all times, random crits enabled                                         |
 | Buffalo Steak Sandvich       | buffalosteak | 1          | Reverted to pre-matchmaking, immediately gain +35% faster move speed and 10% dmg vuln while buffed                  |
+| Buffalo Steak Sandvich (Variant 1) | | 2          | Reverted to release, +35% faster move speed on use, mini-crits on dmg taken by wearer, speed stacks with GRU (run a bit faster than Scout) |
+| Buffalo Steak Sandvich (Variant 2) | | 3          | Reverted to pre-Summer 2013, +35% faster move speed on use, mini-crits on dmg taken by wearer, speed does not stack with GRU |
 | Chargin' Targe               | targe        | 1          | Reverted to pre-toughbreak, 40% blast resistance, afterburn immunity, crit after bash, no debuff removal           |
 | Claidheamh Mòr               | claidheamh   | 1          | Reverted to pre-toughbreak, -15 health, no damage vuln, longer charge is passive                                   |
 | Cleaner's Carbine            | carbine      | 1          | Reverted to release, crits for 3 seconds on kill                                                                  |
