@@ -76,8 +76,8 @@
 | Scottish Resistance          | scottish     | 1          | Reverted to release, 0.4 arm time penalty (from 0.8), no fire rate bonus                                           |
 | Short Circuit                | circuit      | 1          | Reverted to pre-matchmaking, alt-fire destroys projectiles in front, costs 15 metal per shot                       |
 | Short Circuit (Variant 1)    |              | 2          | Reverted to pre-gunmettle, primary fire destroys projectiles, no metal from dispensers when active, no alt-fire    |
-| Shortstop                    | shortstop    | 1          | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo, no shove                     |
-| Shortstop (Variant 1)        |              | 2          | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo; modern shove is kept         |
+| Shortstop                    | shortstop    | 1          | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo; modern shove is kept                    |
+| Shortstop (Variant 1)        |              | 2          | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo, no shove          |
 | Soda Popper                  | sodapop      | 1          | Reverted to pre-Smissmas 2013, run to build hype and auto gain minicrits                                           |
 | Soda Popper (Variant 1)      |              | 2          | Reverted to pre-matchmaking, run to build hype                                                                     |
 | Solemn Vow                   | solemn       | 1          | Reverted to pre-gunmettle, firing speed penalty removed                                                            |
