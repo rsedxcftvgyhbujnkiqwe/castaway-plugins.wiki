@@ -1,7 +1,5 @@
 # Castaway.tf Weapon Reverts Changelog
 
-[Go back to Castaway.tf Home](https://castaway.tf)
-
 ### June 9, 2025
 - **Enabled the revert for pre-Pyromania Equalizer and Escape Plan, which merges the two back to one weapon.**
  - *The Equalizer and Escape Plan*
