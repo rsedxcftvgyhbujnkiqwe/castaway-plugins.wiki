@@ -25,7 +25,7 @@ For simplicity, only notable cvars or ones different from the default are mentio
 
 `mp_stalemate_enable 1` - Enables sudden death
 
-`mp_match_end_at_timelimit 0` - Doesn't seem to do anything?
+`mp_match_end_at_timelimit 0` - Doesn't seem to do anything? Related to sudden death potentially.
 
 `mp_stalemate_timelimit 300` - Sets the sudden death time limit to 5 minutes
 
