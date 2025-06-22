@@ -80,8 +80,8 @@
 | Short Circuit (Variant 1)    |              | 2          | Reverted to pre-gunmettle, primary fire destroys projectiles, no metal from dispensers when active, no alt-fire    |
 | Shortstop                    | shortstop    | 1          | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo; modern shove is kept                    |
 | Shortstop (Variant 1)        |              | 2          | Reverted to pre-Manniversary, fast reload, no push force penalty, shares pistol ammo, no shove          |
-| Shortstop (Variant 2)        |              | 3          | Reverted to pre-gunmettle, +20%% bonus healing from health packs while active, 40%% more knockback vuln at all times, shares pistol ammo; modern shove is kept          |
-| Shortstop (Variant 3)        |              | 4          | Reverted to pre-gunmettle, +20%% bonus healing from health packs while active, 40%% more knockback vuln at all times, shares pistol ammo, no shove          |
+| Shortstop (Variant 2)        |              | 3          | Reverted to pre-gunmettle, +20% bonus healing from health packs while active, 40% more knockback vuln at all times, shares pistol ammo; modern shove is kept          |
+| Shortstop (Variant 3)        |              | 4          | Reverted to pre-gunmettle, +20% bonus healing from health packs while active, 40% more knockback vuln at all times, shares pistol ammo, no shove          |
 | Soda Popper                  | sodapop      | 1          | Reverted to pre-Smissmas 2013, run to build hype and auto gain minicrits                                           |
 | Soda Popper (Variant 1)      |              | 2          | Reverted to pre-matchmaking, run to build hype                                                                     |
 | Solemn Vow                   | solemn       | 1          | Reverted to pre-gunmettle, firing speed penalty removed                                                            |
