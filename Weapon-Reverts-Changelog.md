@@ -1,15 +1,117 @@
 # Castaway.tf Weapon Reverts Changelog
 
+### June 23, 2025
+- **Added Finnish language support**
+
+### June 22, 2025
+- **Added multilingual support for the weapon reverts plugin.**
+- **Added initial Simplified Chinese support**
+- **Added pre-Gun Mettle Shortstop variant**
+  - *Shortstop (Pre-Gun Mettle)*
+    - +20% bonus healing from health packs while active
+    - 40% Increase in push force taken from damage and airblast at all times
+    - Shares reserve ammo with pistol
+    - 50% slower reload speed (same as modern version)
+    - Shove can be toggled via cvar
+- **Added release Buffalo Steak Sandvich variants**
+  - *Buffalo Steak Sandvich (Release)*
+    - When under effects:
+      - Move speed increased to 310.5 HU/s
+      - No damage vulnerability modifier
+      - Instead, damage taken are mini-crits to the user (+35% damage vulnerability)
+      - When combined with the GRU, move speed stacks and increases to 403.50 HU/s (run as fast as the Scout, just a tiny bit faster)
+         - Speed should exactly be 403.65 HU/s historically, but due to rounding, it gets rounded down to 403.50 HU/s (according to cl_showpos 1)
+  - Buffalo Steak Sandvich (Pre-Summer 2013)
+    - Same stats as the release Steak, but without the speed stacking effect with the GRU
+
+### June 14, 2025
+- **Fixed reverted shields to have the historically correct shield bash sounds**
+
+### June 11, 2025
+- **Added the following revert variants (can be toggled via server cvar):**
+  - *Tomislav (Release)*
+    - +75% faster spin-up time, no accuracy bonus
+  - *Enforcer (Release)*
+    - No firing speed penalty
+    - +20% damage bonus regardless if disguised or not
+    - Random crits enabled
+    - +0.5 s increased time to fully cloak penalty
+    - No piercing
+  - *Eviction Notice (Gun Mettle)*
+    - +50% faster firing speed
+    - Gain a speed boost on hit
+    - -60% damage penalty
+    - No increased move speed bonus
+    - No damage vulnerability penalty
+  - *Pomson 6000 (Release)*
+    - Projectile goes through enemies
+    - Projectile can hit enemies multiple times
+    - Acts like Righteous Bison projectile
+    - Note: does not ignore Vaccinator resistances yet (need to find out how to turn into Untyped damage)
+  - *Gloves of Running Urgently (Release)*
+    - No health drain penalty
+    - No mark-for-death
+    - 50% dmg penalty
+    - -6hp/s while active, can jump a bit higher for every -6 hp lost per second
+  - *Powerjack (Release)*
+      - No faster move speed while active
+      - Kills restore 75 health with overheal
+      - +25% damage bonus
+      - No random crits
+  - *Powerjack (Hatless Update)*
+      - No faster move speed while active
+      - Kills restore 75 health with overheal
+      - 25% melee vuln while active
+  - *Equalizer (Release and Pre-Hatless Update)*
+     - **For reference, this is the pre-Pyromania Equalizer currently used in the server** 
+        - 107 dmg at 1 hp
+           - https://wiki.teamfortress.com/w/index.php?title=Equalizer&oldid=1048826
+     - **Pre-Hatless Update Equalizer (pre-April 14, 2010)** 
+        - 113 dmg at 1 hp (does not one shot light classes since RDS is turned off by default)
+           - IF -+15% RANDOM DAMAGE SPREAD IS TURNED ON: 
+              - MAX 129 DMG (one-shots 125HP classes)
+              - MIN 96 DMG
+           - https://wiki.teamfortress.com/w/index.php?title=Equalizer&oldid=456483
+     - **Release Equalizer (damage numbers shown assume 200 max HP)**
+        - 125 dmg at 58 hp (one-shots unbuffed Scout, Spy, stock Engineer, and Sniper)
+        - 150 dmg at 20 hp (one-shots unbuffed Medics)
+        - 162 dmg at 1 hp (two-shots unbuffed Heavies)
+           - This and the pre-Hatless Update versions of the Equalizer (and with random damage spread on by default back then) are what got stuck inside the collective consciousness of the TF2 community, and it didn't help _that certain popular figures who never experienced them and did not do enough research_ just regurgitated the old memories of these versions of the Equalizer. Remember to not trust anyone, and always do your own research.
+           - https://web.archive.org/web/20100328111803/http://www.tf2wiki.net:80/wiki/Equalizer
+- **Added the following reverts (disabled on Castaway as of the time of this writing):**
+  - *Gunboats (Release)*
+    - -75% blast self-damage
+  - *Quickiebomb Launcher (Tough Break)*
+    - -0.2 sec faster bomb arm time
+    - Max charge time decreased by 50%
+    - Up to +25% damage based on charge
+    - Able to destroy enemy stickybombs
+    - -25% clip size
+    - -15% damage penalty
+    - Stickybombs fizzle 4 seconds after landing
+  - *Baby Face's Blaster (Release)*
+    - 40% more accurate
+    - On Hit: Builds Boost
+    - Run at up to double speed at maximum Boost
+    - -30% damage penalty
+    - 35% slower move speed on wearer
+    - Boost resets on jump
+
+
 ### June 9, 2025
 - **Enabled the revert for pre-Pyromania Equalizer and Escape Plan, which merges the two back to one weapon.**
- - *The Equalizer and Escape Plan*
-   - Damage and move speed increase as the user becomes injured
-   - No mark-for-death when active
-   - Blocks healing (from Medics) when in use
+  - *The Equalizer and Escape Plan*
+    - Damage and move speed increase as the user becomes injured
+    - No mark-for-death when active
+    - Blocks healing (from Medics) when in use
 - **Re-enabled the alt-fire shove on the Shortstop due to issues with reloading the weapon.**
 
 ### June 7, 2025
 - **Removed the alt-fire shove from the Shortstop, which makes it fully historically accurate to the pre-Manniversary version.**
+- **Added revert variant for pre-Gun Mettle Short Circuit**
+ - *The Short Circuit (Pre-Gun Mettle)*
+   - *Primary fire destroys projectiles, costs 5 metal*
+   - *No metal from dispensers when active, no alt-fire*
 
 ### June 3, 2025
 - **Reverted the Gloves of Running Urgently to pre-Tough Break**
