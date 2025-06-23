@@ -31,7 +31,7 @@ For simplicity, only notable cvars or ones different from the default are mentio
 
 `sv_alltalk 1` - Voice chat can be heard by both teams
 
-`tf_damage_disablespread 1` - Random damage spread on
+`tf_damage_disablespread 1` - Random damage spread off
 
 `tf_weapon_criticals 1` - Random crits on
 
