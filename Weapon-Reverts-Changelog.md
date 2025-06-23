@@ -110,7 +110,7 @@
 - **Removed the alt-fire shove from the Shortstop, which makes it fully historically accurate to the pre-Manniversary version.**
 - **Added revert variant for pre-Gun Mettle Short Circuit**
  - *The Short Circuit (Pre-Gun Mettle)*
-   - *Primary fire destroys projectiles, costs 5 metal*
+   - *Primary fire destroys projectiles, costs 5 metal per shot, 15 metal per projectile destroyed*
    - *No metal from dispensers when active, no alt-fire*
 
 ### June 3, 2025
