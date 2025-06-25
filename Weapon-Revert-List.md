@@ -52,6 +52,8 @@
 | Gunboats   | gunboats | 1          | Reverted to release, -75% blast damage from rocket jumps |                       |
 | Half-Zatoichi                | zatoichi     | 1          | Reverted to pre-toughbreak, fast switch, less range, cannot switch until kill, full heal, has random crits         |
 | Hibernating Bear                | hibernate | 1          | Restored release item set bonus, +5%% crit resist. Equip the Brass Beast, Buffalo Steak Sandvich and Warrior's Spirit to gain the bonus, the hat is not required         |
+| Jag                | jag | 1          | Reverted to pre-toughbreak, no damage penalty against buildings (destroy Sappers in 2 hits)         |
+| Jag (Variant 1)    | | 2          | Reverted to pre-gunmettle, no damage penalty against buildings (destroy Sappers in 2 hits), no repair rate penalty, no faster firing speed bonus         |
 | Liberty Launcher             | liberty      | 1          | Reverted to release, +40% projectile speed, -25% clip size                                                         |
 | Loch-n-Load                  | lochload     | 1          | Reverted to pre-gunmettle, +20% damage against everything                                                          |
 | Loch-n-Load (Variant 1)      |              | 2          | Reverted to pre-2014, +20% damage (15% variance), -50% clip, +25% self dmg, no radius penalty, grenades tumble     |
