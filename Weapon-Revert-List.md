@@ -43,15 +43,15 @@
 | Equalizer & Escape Plan (Variant 2)      | | 3          | Merged back to release; while active: blocks Medic healing, can't call for Medics, no mark-for-death; if 200 max hp: 125 dmg at 58 hp, 150 dmg at 20 hp, 162 dmg at 1 hp |                         
 | Eviction Notice              | eviction     | 1          | Reverted to pre-inferno, no health drain, +20% damage taken                                                        |
 | Eviction Notice (Variant 1)  |              | 2          | Reverted to gunmettle, +50% faster firing speed, no 20% dmg vuln, no health drain, no move speed bonus |
-| Expert's Ordnance               | expert | 1          | Restored release item set bonus. +10%% fire resist. Equip the Loch-n-Load and Ullapool Caber to gain the bonus, the hat is not required                                                                     |
+| Expert's Ordnance               | expert | 1          | Restored release item set bonus. +10% fire resist. Equip the Loch-n-Load and Ullapool Caber to gain the bonus, the hat is not required                                                                     |
 | Fists of Steel               | fiststeel    | 1          | Reverted to pre-inferno, no healing penalties                                                                     |
 | Flying Guillotine            | guillotine   | 1          | Reverted to pre-inferno, stun crits, distance mini-crits, no recharge                                              |
-| Gas Jockey's Gear   | gasjockey | 1          | Restored release item set bonus, +10%% movespeed and bullet vuln. Equip the Degreaser and Powerjack to gain the bonus, the hat is not required                       |
+| Gas Jockey's Gear   | gasjockey | 1          | Restored release item set bonus, +10% movespeed and bullet vuln. Equip the Degreaser and Powerjack to gain the bonus, the hat is not required                       |
 | Gloves of Running Urgently   | glovesru     | 1          | Reverted to pre-toughbreak, no health drain or holster penalty, marks for death, -25% damage                       |
 | Gloves of Running Urgently (Variant 1)  | | 2          | Reverted to pre-pyromania, no health drain, no mark-for-death, 50% dmg penalty, -6hp/s while active, jump a bit higher every -6hp/s                       |
 | Gunboats   | gunboats | 1          | Reverted to release, -75% blast damage from rocket jumps |                       |
 | Half-Zatoichi                | zatoichi     | 1          | Reverted to pre-toughbreak, fast switch, less range, cannot switch until kill, full heal, has random crits         |
-| Hibernating Bear                | hibernate | 1          | Restored release item set bonus, +5%% crit resist. Equip the Brass Beast, Buffalo Steak Sandvich and Warrior's Spirit to gain the bonus, the hat is not required         |
+| Hibernating Bear                | hibernate | 1          | Restored release item set bonus, +5% crit resist. Equip the Brass Beast, Buffalo Steak Sandvich and Warrior's Spirit to gain the bonus, the hat is not required         |
 | Jag                | jag | 1          | Reverted to pre-toughbreak, no damage penalty against buildings (destroy Sappers in 2 hits)         |
 | Jag (Variant 1)    | | 2          | Reverted to pre-gunmettle, no damage penalty against buildings (destroy Sappers in 2 hits), no repair rate penalty, no faster firing speed bonus         |
 | Liberty Launcher             | liberty      | 1          | Reverted to release, +40% projectile speed, -25% clip size                                                         |
