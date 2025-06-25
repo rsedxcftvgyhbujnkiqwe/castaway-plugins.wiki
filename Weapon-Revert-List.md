@@ -27,9 +27,10 @@
 | Cleaner's Carbine            | carbine      | 1          | Reverted to release, crits for 3 seconds on kill                                                                  |
 | Cozy Camper                  | cozycamper   | 1          | Reverted to pre-matchmaking, flinch resist at any charge level                                                     |
 | Crit-a-Cola                  | critcola     | 1          | Reverted to pre-matchmaking, +25% movespeed, +10% damage taken, no mark-for-death on attack                        |
+| Croc-o-Style Kit             | crocostyle | 1          | Restored release item set bonus, no death from headshots when above 1 HP. Equip the Sydney Sleeper, DDS and Bushwacka to gain the bonus, the hat is not required |
 | Dalokohs Bar                 | dalokohsbar  | 1          | Reverted to Gun Mettle update, can now overheal to 400 hp again                                                    |
-| Darwin's Danger Shield       | darwin       | 1          | Reverted to pre-inferno, +25 max hp, 15% bullet resist (4.7% against crit bullets), 20% blast vuln, no fire resists |
-| Darwin's Danger Shield (Variant 1)|          | 2          | Reverted to pre-2013, +25 max health, no damage modifiers or afterburn immunity                                    |
+| Darwin's Danger Shield | darwin         | 1          | Reverted to pre-2013, +25 max health, no damage modifiers or afterburn immunity                                    |
+| Darwin's Danger Shield (Variant 1)| | 2          | Reverted to pre-inferno, +25 max hp, 15% bullet resist (4.7% against crit bullets), 20% blast vuln, no fire resists |
 | Dead Ringer                  | ringer       | 1          | Reverted to pre-gunmettle, can pick up ammo, 90% dmg resist for up to 6.5s (reduced by dmg taken)                  |
 | Degreaser                    | degreaser    | 1          | Reverted to pre-toughbreak, 65% faster weapon switch, -10% dmg & -25% afterburn dmg penalties                      |
 | Disciplinary Action          | disciplinary | 1          | Reverted to pre-matchmaking, give allies 3 seconds of speed buff on hit                                            |
@@ -42,12 +43,15 @@
 | Equalizer & Escape Plan (Variant 2)      | | 3          | Merged back to release; while active: blocks Medic healing, can't call for Medics, no mark-for-death; if 200 max hp: 125 dmg at 58 hp, 150 dmg at 20 hp, 162 dmg at 1 hp |                         
 | Eviction Notice              | eviction     | 1          | Reverted to pre-inferno, no health drain, +20% damage taken                                                        |
 | Eviction Notice (Variant 1)  |              | 2          | Reverted to gunmettle, +50% faster firing speed, no 20% dmg vuln, no health drain, no move speed bonus |
+| Expert's Ordnance               | expert | 1          | Restored release item set bonus. +10%% fire resist. Equip the Loch-n-Load and Ullapool Caber to gain the bonus, the hat is not required                                                                     |
 | Fists of Steel               | fiststeel    | 1          | Reverted to pre-inferno, no healing penalties                                                                     |
 | Flying Guillotine            | guillotine   | 1          | Reverted to pre-inferno, stun crits, distance mini-crits, no recharge                                              |
+| Gas Jockey's Gear   | gasjockey | 1          | Restored release item set bonus, +10%% movespeed and bullet vuln. Equip the Degreaser and Powerjack to gain the bonus, the hat is not required                       |
 | Gloves of Running Urgently   | glovesru     | 1          | Reverted to pre-toughbreak, no health drain or holster penalty, marks for death, -25% damage                       |
 | Gloves of Running Urgently (Variant 1)  | | 2          | Reverted to pre-pyromania, no health drain, no mark-for-death, 50% dmg penalty, -6hp/s while active, jump a bit higher every -6hp/s                       |
 | Gunboats   | gunboats | 1          | Reverted to release, -75% blast damage from rocket jumps |                       |
 | Half-Zatoichi                | zatoichi     | 1          | Reverted to pre-toughbreak, fast switch, less range, cannot switch until kill, full heal, has random crits         |
+| Hibernating Bear                | hibernate | 1          | Restored release item set bonus, +5%% crit resist. Equip the Brass Beast, Buffalo Steak Sandvich and Warrior's Spirit to gain the bonus, the hat is not required         |
 | Liberty Launcher             | liberty      | 1          | Reverted to release, +40% projectile speed, -25% clip size                                                         |
 | Loch-n-Load                  | lochload     | 1          | Reverted to pre-gunmettle, +20% damage against everything                                                          |
 | Loch-n-Load (Variant 1)      |              | 2          | Reverted to pre-2014, +20% damage (15% variance), -50% clip, +25% self dmg, no radius penalty, grenades tumble     |
@@ -85,6 +89,7 @@
 | Soda Popper                  | sodapop      | 1          | Reverted to pre-Smissmas 2013, run to build hype and auto gain minicrits                                           |
 | Soda Popper (Variant 1)      |              | 2          | Reverted to pre-matchmaking, run to build hype                                                                     |
 | Solemn Vow                   | solemn       | 1          | Reverted to pre-gunmettle, firing speed penalty removed                                                            |
+| Special Delivery (set)              | spdelivery | 1          | Restored release item set bonus, +25 max health. Equip the Shortstop, Mad Milk and Holy Mackerel to gain the bonus, the hat is not required |
 | Splendid Screen              | splendid     | 1          | Reverted to pre-toughbreak, 15% blast resist, no faster recharge, crit after bash, no debuff removal, bash dmg at any range |
 | Spy-cicle                    | spycicle     | 1          | Reverted to pre-gunmettle, fire immunity for 2s, silent killer, cannot regenerate from ammo sources                |
 | Sticky Jumper                | stkjumper    | 1          | Reverted to Pyromania update, can have 8 stickybombs out at once again                                             |
