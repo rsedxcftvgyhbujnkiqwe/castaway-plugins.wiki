@@ -75,7 +75,7 @@ Certain reverts require memory patches to function. These are more involved reve
 
 As such, these reverts are prone to breaking if there are any TF2 updates that have code updates. Not all updates will result in breakage, but if they do, memory patches can be disabled by commenting out the following line at the top of the `reverts.sp` file:
 ```
-#define VERDIUS_PATCHES
+#define MEMORY_PATCHES
 ```
 Alternatively, you can simply pass `NO_MEMPATCHES=` as a command line argument when compiling the plugin.
 ### Reverts that use memory patches
