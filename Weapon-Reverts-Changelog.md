@@ -1,5 +1,24 @@
 # Castaway.tf Weapon Reverts Changelog
 
+### June 26, 2025
+- **Fixed another bug where reverted Dead Ringer would lose 70% cloak on hit by the Pomson at close ranges**
+- **Added preset weapon revert configs for use by server owners, as well as starting templates for their use**
+
+### June 25, 2025
+- **Added pre-Tough Break and pre-Gun Mettle Jag reverts**
+- **Added more revert variants for Crit-a-Cola**
+- **Fixed reverted Dead Ringer cloak drain bug on feign with Pomson 6000 whenever the Spy is far away from the Engineer**
+
+### June 24, 2025
+- **Updated Chinese (Simplified) language support to be more full**
+- **Optimized Dragon's Fury memory patch. Gamedata folder must be updated to ensure the plugin works correctly.**
+- **Restored Polycount item set bonuses for 
+    - Scout (Special Delivery)
+    - Pyro (Gas Jockey's Gear)
+    - Demoman (Expert's Ordnance)
+    - Heavy (Hibernating Bear)
+    - Sniper (Croc-o-Style Kit)
+
 ### June 23, 2025
 - **Added Finnish language support**
 
