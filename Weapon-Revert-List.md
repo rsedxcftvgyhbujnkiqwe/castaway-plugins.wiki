@@ -27,6 +27,10 @@
 | Cleaner's Carbine            | carbine      | 1          | Reverted to release, crits for 3 seconds on kill                                                                  |
 | Cozy Camper                  | cozycamper   | 1          | Reverted to pre-matchmaking, flinch resist at any charge level                                                     |
 | Crit-a-Cola                  | critcola     | 1          | Reverted to pre-matchmaking, +25% movespeed, +10% damage taken, no mark-for-death on attack                        |
+| Crit-a-Cola (Variant 1)                  | | 2          | Reverted to pre-inferno, +25% movespeed, +10% damage taken, 2 sec mark-for-death after buff expires                        |
+| Crit-a-Cola (Variant 2)                  | | 3          | Reverted to pre-Smissmas 2013, +25% movespeed, +25% damage taken, no mark-for-death on attack                        |
+| Crit-a-Cola (Variant 3)                  | | 4          | Reverted to pre-Summer 2013, +25% movespeed, damage taken mini-crits                        |
+| Crit-a-Cola (Variant 4)                  | | 5          | Reverted to release, damage taken mini-crits, buff lasts 6 seconds                        |
 | Croc-o-Style Kit             | crocostyle | 1          | Restored release item set bonus, no death from headshots when above 1 HP. Equip the Sydney Sleeper, DDS and Bushwacka to gain the bonus, the hat is not required |
 | Dalokohs Bar                 | dalokohsbar  | 1          | Reverted to Gun Mettle update, can now overheal to 400 hp again                                                    |
 | Darwin's Danger Shield | darwin         | 1          | Reverted to pre-2013, +25 max health, no damage modifiers or afterburn immunity                                    |
