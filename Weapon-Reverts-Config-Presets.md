@@ -1,8 +1,14 @@
+## Intro
+
 In the repository, there is a directory (https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/tree/master/cfg) containing premade configuration file presets. 
 
 These preset configs are there to help server owners set up what kind of weapon reverts they would like to have toggled in their own servers, also take note of the comments in the config files which might be important to you. 
 
+## Usage
+
 To use these weapon revert config files, simply copy these files to your server's tf/config folder, then choose a config file by typing `exec <config file name here>` (e.g. `exec reverts_bakugo_original.cfg`) in the console. Alternatively, you can copy the contents of your chosen config file into the `reverts.cfg` config folder which should automatically execute every time the server runs.
+
+## List of pre-made weapon revert configuration files
 
 The directory contains premade cfgs that Castaway.tf uses, as well as other premade cfgs such as:
 
