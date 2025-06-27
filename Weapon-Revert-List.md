@@ -8,8 +8,9 @@
 | Atomizer                     | atomizer     | 1          | Reverted to pre-inferno, can always triple jump, taking 10 damage each time                                         |
 | Axtinguisher                 | axtinguish   | 1          | Reverted to pre-love&war, always deals 195 damage crits to burning targets, no speedboost on kill                   |
 | Axtinguisher (Variant 1)     |              | 2          | Reverted to pre-toughbreak, crits from behind, minicrits from front, no speedboost on kill                          |
-| Backburner                   | backburner   | 1          | Reverted to Hatless update, 10% damage bonus                                                                       |
-| Backburner (Variant 1)       |              | 2          | Reverted to 119th update, 20% damage bonus, no airblast                                                            |
+| Backburner                   | backburner   | 1          | Reverted to Hatless update, +10% damage bonus                                                                       |
+| Backburner (Variant 1)       |              | 2          | Reverted to 119th update, +20% damage bonus, no airblast                                                            |
+| Backburner (Variant 2)       |              | 3          | Reverted to release, +50 max hp on wearer, no airblast                                                       |
 | B.A.S.E. Jumper              | basejump     | 1          | Reverted to pre-toughbreak, can redeploy, more air control, while deployed float mid-air when on fire               |
 | Baby Face's Blaster          | babyface     | 1          | Reverted to pre-gunmettle, no boost loss on damage, only -25% on air jump                                              |
 | Baby Face's Blaster (Variant 1) | | 2          | Reverted to release, +40% accuracy, no clip penalty or boost loss on hit, -35% movespeed, -30% damage, -100% on any jump |                                             
