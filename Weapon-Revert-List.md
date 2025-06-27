@@ -49,7 +49,9 @@
 | Eviction Notice              | eviction     | 1          | Reverted to pre-inferno, no health drain, +20% damage taken                                                        |
 | Eviction Notice (Variant 1)  |              | 2          | Reverted to gunmettle, +50% faster firing speed, no 20% dmg vuln, no health drain, no move speed bonus |
 | Expert's Ordnance               | expert | 1          | Restored release item set bonus. +10% fire resist. Equip the Loch-n-Load and Ullapool Caber to gain the bonus, the hat is not required                                                                     |
-| Fists of Steel               | fiststeel    | 1          | Reverted to pre-inferno, no healing penalties                                                                     |
+| Fists of Steel               | fiststeel    | 1          | Reverted to pre-inferno, no healing penalties, while active: -40% ranged damage, 100% melee damage vuln |
+| Fists of Steel (Variant 1) | | 2          | Reverted to pre-tough break, 20% longer weapon switch, no healing and holster penalties, while active: -40% ranged damage, 100% melee damage vuln |
+| Fists of Steel (Variant 2) | | 3          | Reverted to release, no healing and holster penalties, while active: -60% ranged damage, 100% melee damage vuln |
 | Flying Guillotine            | guillotine   | 1          | Reverted to pre-inferno, stun crits, distance mini-crits, no recharge                                              |
 | Gas Jockey's Gear   | gasjockey | 1          | Restored release item set bonus, +10% movespeed and bullet vuln. Equip the Degreaser and Powerjack to gain the bonus, the hat is not required                       |
 | Gloves of Running Urgently   | glovesru     | 1          | Reverted to pre-toughbreak, no health drain or holster penalty, marks for death, -25% damage                       |
@@ -69,6 +71,7 @@
 | Persian Persuader            | persuader    | 1          | Reverted to pre-toughbreak, picks up ammo as health, +100% charge recharge rate, no max ammo penalty               |
 | Pomson 6000                  | pomson       | 1          | Increased hitbox size (same as Bison), passes through team, no uber & cloak drain fall-off at any range            |
 | Pomson 6000 (Variant 1)      |              | 2          | Reverted to release, same dmg as Bison, bigger hitbox size, passes thru players, no uber & cloak drain fall-off at any range            |
+| Pomson 6000 (Variant 2)      |              | 3          | Reverted to pre-gunmettle, increased hitbox size (same as Bison), does not pass through team, no uber & cloak drain fall-off at any range |
 | Powerjack                    | powerjack    | 1          | Reverted to pre-gunmettle, kills restore 75 health with overheal                                                   |
 | Powerjack (Variant 1)        | | 2          | Reverted to release, no faster move speed while active, kills restore 75 health with overheal, +25% dmg bonus, no random crits |                                                 
 | Powerjack (Variant 2)        | | 3          | Reverted to Hatless Update, no faster move speed while active, kills restore 75 health with overheal, 20% melee vuln while active |                                                  
