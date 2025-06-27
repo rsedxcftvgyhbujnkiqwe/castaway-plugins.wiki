@@ -67,10 +67,7 @@
   - Buffalo Steak Sandvich (Pre-Summer 2013)
     - Same stats as the release Steak, but without the speed stacking effect with the GRU
 
-### June 14, 2025
-- **Fixed reverted shields to have the historically correct shield bash sounds**
-
-### June 11, 2025
+### June 17, 2025
 - **Added the following revert variants (can be toggled via server cvar):**
   - *Tomislav (Release)*
     - +75% faster spin-up time, no accuracy bonus
@@ -140,6 +137,8 @@
     - 35% slower move speed on wearer
     - Boost resets on jump
 
+### June 14, 2025
+- **Fixed reverted shields to have the historically correct shield bash sounds**
 
 ### June 9, 2025
 - **Enabled the revert for pre-Pyromania Equalizer and Escape Plan, which merges the two back to one weapon.**
@@ -149,12 +148,34 @@
     - Blocks healing (from Medics) when in use
 - **Re-enabled the alt-fire shove on the Shortstop due to issues with reloading the weapon.**
 
-### June 7, 2025
-- **Removed the alt-fire shove from the Shortstop, which makes it fully historically accurate to the pre-Manniversary version.**
+### June 8, 2025
 - **Added revert variant for pre-Gun Mettle Short Circuit**
  - *The Short Circuit (Pre-Gun Mettle)*
    - *Primary fire destroys projectiles, costs 5 metal per shot, 15 metal per projectile destroyed*
    - *No metal from dispensers when active, no alt-fire*
+
+### June 7, 2025
+- **Removed the alt-fire shove from the Shortstop, which makes it fully historically accurate to the pre-Manniversary version.**
+- **Added revert variants for the following:**
+  - *Axtinguisher (pre-Tough Break)*
+  - *Backburner (119th Update)*
+  - *Darwin's Danger Shield (release/pre-2013)*
+  - *Loch-n-Load (pre-Smissmas 2014)*
+  - *Pretty Boy's Pocket Pistol (pre-Blue Moon)*
+  - *Reserve Shooter (pre-Jungle Inferno)*
+
+
+### June 6,  2025
+- **Added support for revert variants.**
+- **Added a Soda Popper variant (pre-MyM)**
+  - *The Soda Popper (pre-MyM)*
+    - +50% faster firing speed
+    - 25% faster reload time
+    - -66% clip size
+    - Builds Hype as you run.
+    - When full, Alt-Fire to activate Hype mode for
+    - multiple air jumps.
+    - This weapon reloads its entire clip at once
 
 ### June 3, 2025
 - **Reverted the Gloves of Running Urgently to pre-Tough Break**
