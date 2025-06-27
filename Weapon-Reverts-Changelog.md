@@ -1,5 +1,29 @@
 # Castaway.tf Weapon Reverts Changelog
 
+### June 27, 2025
+- **Added release Backburner weapon revert variant**
+    - **Release Backburner**
+        - +50 max hp on wearer (225 hp, max overheal of 335 hp)
+        - No airblast
+- **Added two (2) Fists of Steel revert variants**
+	- **Fists of Steel (Pre-Tough Break)**
+		- https://wiki.teamfortress.com/w/index.php?title=Fists_of_Steel&oldid=1931106
+		- -40% damage from ranged sources while active
+		- 20% longer weapon switch
+		- +100% damage from melee sources while active
+		- No healing and holster penalties
+	- **Fists of Steel (Release/Pre-Hatless Update)**
+		- https://wiki.teamfortress.com/w/index.php?title=Fists_of_Steel&oldid=457190
+		- -60% damage from ranged sources while active
+		- +100% damage from melee sources while active
+		- No healing and holster penalties
+- **Added more historically accurate Pomson 6000 revert variant**
+	- **Pomson 6000 (Pre-Gun Mettle, more historically accurate)**
+		- Increased hitbox size (same as Bison)
+		- ***Projectile does not pass through teammates***
+		- No uber & cloak drain fall-off at any range
+		- *Note: damage type isn't yet untyped damage.*
+
 ### June 26, 2025
 - **Fixed another bug where reverted Dead Ringer would lose 70% cloak on hit by the Pomson at close ranges**
 - **Added preset weapon revert configs for use by server owners, as well as starting templates for their use**
