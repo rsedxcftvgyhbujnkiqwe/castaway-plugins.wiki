@@ -10,7 +10,7 @@ For simplicity, only notable cvars or ones different from the default are mentio
 > * [SourceTV](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#sourcetv)
 > * [Miscellaneous](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#miscellaneous)
 
-#### Custom Content
+## Custom Content
 `sv_pure 0` - Allows users to use clientside mods to replace materials/sounds
 
 `sv_allowupload 1` - Allows sprays to be uploaded to the server, so they can be distributed to other users for viewing
@@ -19,7 +19,7 @@ For simplicity, only notable cvars or ones different from the default are mentio
 
 `sv_downloadurl "http://yourfdlwebsite.com/tf"` - Your FDL site where clients can download custom content from instead of the server (faster). Custom maps should be stored in an fdl site
 
-#### Server Ruleset
+## Server Ruleset
 `mp_autoteambalance 1` - Turns on autobalance
 
 `mp_teams_unbalance_limit 1` - Teams can have at most one more player than the other team. Above this, autobalance kicks in, and players cannot swap to the larger sized team
@@ -54,7 +54,7 @@ For simplicity, only notable cvars or ones different from the default are mentio
 
 `tf_arena_override_team_size 16` - Does nothing, would allow teams of 16 if use_queue was set to 1
 
-#### Voting
+## Voting
 `sv_allow_votes 1` - Allows players to vote
 
 `sv_vote_issue_kick_allowed 1` - Allows players to call kick votes
@@ -73,14 +73,14 @@ For simplicity, only notable cvars or ones different from the default are mentio
 
 `sv_vote_allow_spectators 0` - Spectators cannot vote
 
-#### SourceTV
+## SourceTV
 `tv_enable 1` - Enables SourceTV
 
 `tv_autorecord 1` - Automatically records demos of all matches
 
 `tv_maxclients 0` - Prevents players from watching the server using SourceTV, since a single server usually can't handle multiple viewers and would require `tv_relay` to work properly
 
-#### Miscellaneous
+## Miscellaneous
 `mp_idledealmethod 2` - Causes idle players to be kicked from the game immediately
 
 `mp_idlemaxtime 5` - Players can idle for 5 minutes before being kicked. If they are tabbed out, this time is much shorter, closer to 2 minutes, and is not configurable.
