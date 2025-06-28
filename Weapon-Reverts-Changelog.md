@@ -1,6 +1,9 @@
 # Castaway.tf Weapon Reverts Changelog
 
 > ## Contents
+> **Clicking on a month will jump to the earliest change log of that month.**
+>
+> **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2025**
 > * [June 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#june-2-2025)
