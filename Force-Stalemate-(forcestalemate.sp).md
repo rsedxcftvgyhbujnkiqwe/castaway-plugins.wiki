@@ -1,11 +1,11 @@
-> ### Contents
-> * [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#purpose)
-> * [Exceptions](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#exceptions)
-
 ## Purpose
 [File can be found here](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/forcestalemate.sp)
 
 This plugin is a simple memory patch that serves one function - to force the stalemate condition upon map time limit end on maps that end immediately when the time runs out, in order to facilitate sudden death.
+
+> ### Contents
+> * [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#purpose)
+> * [Exceptions](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#exceptions)
 
 Gamemodes such as 5cp and ctf will end immediately when mp_timelimit runs out, either in a stalemate if the two teams are tied for rounds won, or a win if one team has more wins.
 
