@@ -118,6 +118,13 @@
         - 162 dmg at 1 hp (two-shots unbuffed Heavies)
            - This and the pre-Hatless Update versions of the Equalizer (and with random damage spread on by default back then) are what got stuck inside the collective consciousness of the TF2 community, and it didn't help _that certain popular figures who never experienced them and did not do enough research_ just regurgitated the old memories of these versions of the Equalizer. Remember to not trust anyone, and always do your own research.
            - https://web.archive.org/web/20100328111803/http://www.tf2wiki.net:80/wiki/Equalizer
+  - *Baby Face's Blaster (Release)*
+    - 40% more accurate
+    - On Hit: Builds Boost
+    - Run at up to double speed at maximum Boost
+    - -30% damage penalty
+    - 35% slower move speed on wearer
+    - Boost resets on jump
 - **Added the following reverts (disabled on Castaway as of the time of this writing):**
   - *Gunboats (Release)*
     - -75% blast self-damage
@@ -129,13 +136,6 @@
     - -25% clip size
     - -15% damage penalty
     - Stickybombs fizzle 4 seconds after landing
-  - *Baby Face's Blaster (Release)*
-    - 40% more accurate
-    - On Hit: Builds Boost
-    - Run at up to double speed at maximum Boost
-    - -30% damage penalty
-    - 35% slower move speed on wearer
-    - Boost resets on jump
 
 ### June 14, 2025
 - **Fixed reverted shields to have the historically correct shield bash sounds**
