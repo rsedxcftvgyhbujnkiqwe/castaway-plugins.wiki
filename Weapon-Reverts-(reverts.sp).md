@@ -7,9 +7,17 @@ By default all reverts are on, but they can be toggled off using cvars (see belo
 
 Additionally, certain weapons have different variants for reverting to different time periods. This is also controlled with cvars.
 
-### Further information
- - [Revert List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List)
- - [Changelog](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
+> ### Contents
+> * [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#purpose)
+> 	* [Further information](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#further-information)
+> * [CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#cvars)
+> 	* [Variants](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#variants)
+> * [Compiling](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#compiling)
+> 	* [Dependencies](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#dependencies)
+> * [Memory Patches](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#memory-patches)
+> 	* [Reverts that use memory patches](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#reverts-that-use-memory-patches)
+> * [Contributing/Modding](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#contributingmodding)
+> 	* [Reverts requiring special code](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#reverts-requiring-special-code)
 
 ## CVars
 To start off with, create the file `tf/cfg/sourcemod/reverts.cfg` on your server. 
