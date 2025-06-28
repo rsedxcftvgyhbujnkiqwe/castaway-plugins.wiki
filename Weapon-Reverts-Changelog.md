@@ -36,7 +36,7 @@
 ### June 24, 2025
 - **Updated Chinese (Simplified) language support to be more full**
 - **Optimized Dragon's Fury memory patch. Gamedata folder must be updated to ensure the plugin works correctly.**
-- **Restored Polycount item set bonuses for 
+- **Restored the following item set bonuses:**
     - Scout (Special Delivery)
     - Pyro (Gas Jockey's Gear)
     - Demoman (Expert's Ordnance)
