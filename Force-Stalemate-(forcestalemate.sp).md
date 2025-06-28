@@ -1,3 +1,7 @@
+> ### Content
+> * [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#purpose)
+> * [Exceptions](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#exceptions)
+
 ## Purpose
 [File can be found here](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/forcestalemate.sp)
 
