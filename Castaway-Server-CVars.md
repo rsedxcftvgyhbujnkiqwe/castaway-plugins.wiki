@@ -3,6 +3,13 @@ This page aims to provide a list of useful cvars implemented by castaway.tf, in 
 
 For simplicity, only notable cvars or ones different from the default are mentioned.
 
+> ### Contents
+> * [Custom Content](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#custom-content)
+> * [Server Ruleset](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#server-ruleset)
+> * [Voting](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#voting)
+> * [SourceTV](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#sourcetv)
+> * [Miscellaneous](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#miscellaneous)
+
 #### Custom Content
 `sv_pure 0` - Allows users to use clientside mods to replace materials/sounds
 
