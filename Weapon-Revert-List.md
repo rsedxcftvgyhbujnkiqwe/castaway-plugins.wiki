@@ -69,9 +69,9 @@
 | Natascha                     | natascha     | 1          | Reverted to pre-matchmaking, 20% damage resistance (6.7% against crits) when spun up at any health                 |
 | Panic Attack                 | panic        | 1          | Reverted to pre-inferno, hold fire to load, let go to release, fire faster with bigger spread on lower health      |
 | Persian Persuader            | persuader    | 1          | Reverted to pre-toughbreak, picks up ammo as health, +100% charge recharge rate, no max ammo penalty               |
-| Pomson 6000                  | pomson       | 1          | Increased hitbox size (same as Bison), passes through team, no uber & cloak drain fall-off at any range            |
-| Pomson 6000 (Variant 1)      |              | 2          | Reverted to release, same dmg as Bison, bigger hitbox size, passes thru players, no uber & cloak drain fall-off at any range            |
-| Pomson 6000 (Variant 2)      |              | 3          | Reverted to pre-gunmettle, increased hitbox size (same as Bison), does not pass through team, no uber & cloak drain fall-off at any range |
+| Pomson 6000                  | pomson       | 1          | Increased hitbox size (same as Bison), passes through team, no uber & cloak drain fall-off at any range, lights up friendly Huntsman arrows            |
+| Pomson 6000 (Variant 1)      |              | 2          | Reverted to release, same dmg as Bison, bigger hitbox size, passes thru players, no uber & cloak drain fall-off at any range, lights up friendly Huntsman arrows            |
+| Pomson 6000 (Variant 2)      |              | 3          | Reverted to pre-gunmettle, increased hitbox size (same as Bison), does not pass through team, no uber & cloak drain fall-off at any range, lights up friendly Huntsman arrows |
 | Powerjack                    | powerjack    | 1          | Reverted to pre-gunmettle, kills restore 75 health with overheal                                                   |
 | Powerjack (Variant 1)        | | 2          | Reverted to release, no faster move speed while active, kills restore 75 health with overheal, +25% dmg bonus, no random crits |                                                 
 | Powerjack (Variant 2)        | | 3          | Reverted to Hatless Update, no faster move speed while active, kills restore 75 health with overheal, 20% melee vuln while active |                                                  
@@ -84,10 +84,11 @@
 | Rescue Ranger                | rescueranger | 1          | Reverted to pre-gunmettle, heals +75 flat, no metal cost, 130 cost long ranged pickups                             |
 | Reserve Shooter              | reserve      | 1          | Reverted to pre-toughbreak, minicrits all airborne targets for 5 sec after deploying, 15% faster switch for all weapons |
 | Reserve Shooter (Variant 1)  |              | 2          | Reverted to pre-inferno, deals minicrits to airblasted targets again                                               |
-| Righteous Bison              | bison        | 1          | Reverted to pre-matchmaking, increased hitbox size, can hit the same player more times                             |
+| Righteous Bison              | bison        | 1          | Reverted to pre-matchmaking, increased hitbox size, can hit the same player more times, lights up friendly Huntsman arrows                             |
 | Rocket Jumper                | rocketjmp    | 1          | Reverted to pre-2013, grants immunity to self-damage from Equalizer/Escape Plan taunt                              |
 | Rocket Jumper (Variant 1)    |              | 2          | Reverted to pre-2013, grants immunity to self-damage from Equalizer/Escape Plan taunt, wearer can pick up intel    |
-| Saharan Spy                  | saharan      | 1          | Restored release item set bonus, quiet decloak, 0.5s longer cloak blink time. Equip the L'Etranger and YER to gain the bonus, Familiar Fez not required |
+| Saharan Spy                  | saharan      | 1          | Restored release item set bonus, quiet decloak, 0.5s longer cloak blink time. Equip the L'Etranger (removes +40%% cloak) and YER to gain the bonus, the hat is not required. |
+| Saharan Spy (Variant 1)      | | 2          | Restored release item set bonus, quiet decloak, 0.5s longer cloak blink time. Equip the L'Etranger and YER (or Wanga Prick) to gain the bonus, the hat is not required |
 | Sandman                      | sandman      | 1          | Reverted to pre-inferno, stuns players on hit again, 15 sec ball recharge time                                     |
 | Scottish Resistance          | scottish     | 1          | Reverted to release, 0.4 arm time penalty (from 0.8), no fire rate bonus                                           |
 | Short Circuit                | circuit      | 1          | Reverted to pre-matchmaking, alt-fire destroys projectiles in front, costs 15 metal per shot                       |
