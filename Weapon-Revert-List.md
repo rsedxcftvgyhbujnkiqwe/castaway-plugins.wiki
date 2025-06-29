@@ -87,7 +87,7 @@
 | Righteous Bison              | bison        | 1          | Reverted to pre-matchmaking, increased hitbox size, can hit the same player more times, lights up friendly Huntsman arrows                             |
 | Rocket Jumper                | rocketjmp    | 1          | Reverted to pre-2013, grants immunity to self-damage from Equalizer/Escape Plan taunt                              |
 | Rocket Jumper (Variant 1)    |              | 2          | Reverted to pre-2013, grants immunity to self-damage from Equalizer/Escape Plan taunt, wearer can pick up intel    |
-| Saharan Spy                  | saharan      | 1          | Restored release item set bonus, quiet decloak, 0.5s longer cloak blink time. Equip the L'Etranger (removes +40%% cloak) and YER to gain the bonus, the hat is not required. |
+| Saharan Spy                  | saharan      | 1          | Restored release item set bonus, quiet decloak, 0.5s longer cloak blink time. Equip the L'Etranger (removes +40% cloak) and YER to gain the bonus, the hat is not required. |
 | Saharan Spy (Variant 1)      | | 2          | Restored release item set bonus, quiet decloak, 0.5s longer cloak blink time. Equip the L'Etranger and YER (or Wanga Prick) to gain the bonus, the hat is not required |
 | Sandman                      | sandman      | 1          | Reverted to pre-inferno, stuns players on hit again, 15 sec ball recharge time                                     |
 | Scottish Resistance          | scottish     | 1          | Reverted to release, 0.4 arm time penalty (from 0.8), no fire rate bonus                                           |
