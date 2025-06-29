@@ -20,6 +20,12 @@
 
 ## Changelog
 
+### June 28, 2025
+- **Reverted Righteous Bison and Pomson 6000 variants now lights up the Huntsman arrows of friendly Snipers.**
+- **Added Saharan Spy variant that removes the +40% cloak from L'Etranger if the set is equipped (L'Etranger & YER)**
+	- Set bonus and +40% cloak removal from L'Etranger does not activate if the Spy uses L'Etranger and Wanga Prick.
+- **Updated pre-Gun Mettle server config file.**
+
 ### June 27, 2025
 - **Added release Backburner weapon revert variant**
     - **Release Backburner**
