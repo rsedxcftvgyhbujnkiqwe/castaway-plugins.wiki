@@ -4,6 +4,13 @@ This is a port from my [Steam Guide](https://steamcommunity.com/sharedfiles/file
 
 Starting your own quickplay community server is a great way to get people back in playing on community servers instead of Casual. During the Quickplay era, there used to be a lot more servers and a lot more choices (compared to today) and was one of the reasons why people kept playing TF2 for so long. However, there's some stuff that you need to know when starting your brand new community server.
 
+> ### Contents
+> * [Intro](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#intro)
+> * [General Tips](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#general-tips)
+> * [Community Server Storytime](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#community-server-storytime)
+> * [THINGS THAT KILL SERVERS](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#things-that-kill-servers)
+> * [End Notes](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#end-notes)
+
 ## Intro
 
 Jokes aside, here's a small little guide on how to start a new community in your community server
