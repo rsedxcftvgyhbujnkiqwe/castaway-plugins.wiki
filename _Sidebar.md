@@ -15,6 +15,7 @@
 ## Guides
 * [Beginner's Guide to Run Your Own Server & Useful Links](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Useful-Links-on-How-to-Run-TF2-Weapon-Reverts-in-Your-Own-Server)
 * [Memory Patching Guide for Weapon Reverts](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!))
+* [Tips for Starting a New Community Server](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server)
 
 ## Miscellaneous
 * n/a
