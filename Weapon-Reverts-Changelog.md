@@ -6,6 +6,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2025**
+> * [July 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#july-1-2025)
 > * [June 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#june-2-2025)
 > * [May 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#may-1-2025)
 > * [April 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#april-4-2025)
@@ -19,6 +20,24 @@
 > * [October 2024](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#october-10-2024)
 
 ## Changelog
+
+### July 1, 2025
+- **Fixed reverted Pomson 6000 not giving correct cloak drain amounts with vanilla DR, pre-JI and pre-TB Dead Ringer variants from medium to long ranges.**
+- **Added Pre-Jungle Inferno and Pre-Tough Break Dead Ringer variants**
+    - **Dead Ringer (Pre-Jungle Inferno)**
+    - https://wiki.teamfortress.com/w/index.php?title=Dead_Ringer&oldid=2026559
+		- Same stats as modern Dead Ringer
+		- Has 3 second speedboost on Feign
+		- Can regenerate cloak with ammo packs only if uncloaked
+		- 35% less cloak from ammo packs
+	- **Dead Ringer (Pre-Tough Break)**
+    - https://wiki.teamfortress.com/w/index.php?title=Dead_Ringer&oldid=1948244
+		- Same stats as modern Dead Ringer
+		- Has 3 second speedboost on Feign
+        - Can regenerate cloak with ammo packs only if uncloaked
+        - 35% less cloak from ammo packs
+        - 50% initial damage resistance on feign (instead of 75%)
+
 
 ### June 28, 2025
 - **Reverted Righteous Bison and Pomson 6000 variants now lights up the Huntsman arrows of friendly Snipers.**
