@@ -8,7 +8,7 @@
 
 ## Weapon Reverts Plugin
 * [CHANGELOG](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
-* [Weapon Reverts List](Weapon-Revert-List)
+* [Weapon Reverts List & Other Cvars](Weapon-Revert-List)
 * [Plugin File (reverts.sp)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp))
 * [Server Config Presets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets)
 
