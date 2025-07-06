@@ -21,6 +21,15 @@
 
 ## Changelog
 
+### July 5, 2025
+- **Fixed revert Shortstop w/ no shove having issues when reloading**
+	- Not totally fixed. There are some client prediction issues and weapon sounds breaking when secondary attack is held.
+- **Added pre-Tough Break weapon switch time cvar. This gives 34% longer weapon switch to all weapons.**
+	- Set sm_reverts__pre_toughbreak_switch to 1 to enable this feature.
+- **Another attempt in fixing the revert Sydney Sleeper's headshot kill icon.**
+- **Updated reverts cfgs.**
+- **Updated item loadout descriptions and its Finnish translation.**
+
 ### July 1, 2025
 - **Fixed reverted Pomson 6000 not giving correct cloak drain amounts with vanilla DR, pre-JI and pre-TB Dead Ringer variants from medium to long ranges.**
 - **Added Pre-Jungle Inferno and Pre-Tough Break Dead Ringer variants**
