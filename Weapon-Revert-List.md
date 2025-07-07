@@ -2,7 +2,7 @@
 >
 > - [General & Miscellaneous Console Variables](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List#general--miscellaneous-console-variables)
 > - [Weapon Reverts List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List#weapon-reverts-list)
-> - [Item Sets Reverts List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List#item-sets-reverts-list)
+> - [Item Set Reverts List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List#item-set-reverts-list)
 
 ## General & Miscellaneous Console Variables
 
@@ -130,7 +130,7 @@
 | Wrangler                               | wrangler                                     | 1              | Reverted to pre-gunmettle, fully repair and refill while shield is up, sentry active in 1 second dying                                                                        | [Wiki](https://web.archive.org/web/20250701064943/https://wiki.teamfortress.com/w/index.php?title=Wrangler&oldid=1922216), [Shield duration](https://www.youtube.com/watch?v=aGKTtS2zajw)                                                                                |
 | Your Eternal Reward                    | eternal                                      | 1              | Reverted to pre-inferno, cannot disguise, no cloak drain penalty                                                                                                              |                                                                                                                                                                                                                                                                          |
 
-## Item Sets Reverts List
+## Item Set Reverts List
 
 **_Note: All reverted Item Sets DO NOT REQUIRE their corresponding cosmetic hats, because hat crafting is locked behind a paywall for F2P players. Players only need to equip the set weapons._**
 
