@@ -34,7 +34,7 @@
 	- Not totally fixed. There are some client prediction issues and weapon sounds breaking when secondary attack is held.
 - **Added pre-Tough Break weapon switch time cvar. This gives 34% longer weapon switch to all weapons.**
 	- Set sm_reverts__pre_toughbreak_switch to 1 to enable this feature.
-- **Fixed the Sydney Sleeper gaining headshot kills when not crit-boosted.**
+- **Fixed the reverted Sydney Sleeper gaining headshot kills when not crit-boosted.**
 - **Updated reverts cfgs.**
 - **Updated item loadout descriptions and its Finnish translation.**
 
