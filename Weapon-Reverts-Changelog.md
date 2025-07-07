@@ -21,6 +21,14 @@
 
 ## Changelog
 
+### July 6, 2025
+- **Reverted Righteous Bison and Pomson 6000 now ignores damage resistances for historical accuracy.**
+	- Both weapons used to have the "Untyped" damage type before Tough Break. Weapons with the Untyped damage type are not considered bullet/fire/explosive/melee damage.
+	- An example of a vanilla weapon with Untyped damage is the Flying Guillotine on its first hit. Bleed damage is also an example of Untyped damage.
+	- This means that the Bison and Pomson can now pierce through Vaccinator bullet resistance. Previously, both weapons had the Bullet damage type. Now, it should act like Untyped damage type.
+		- Technically, both weapons still use "Bullet" damage types since the piercing attribute that ignores resistances is used instead. The piercing attribute mostly mimics the mechanics of Untyped damage.
+- **Added Polish language support**
+
 ### July 5, 2025
 - **Fixed revert Shortstop w/ no shove having issues when reloading**
 	- Not totally fixed. There are some client prediction issues and weapon sounds breaking when secondary attack is held.
