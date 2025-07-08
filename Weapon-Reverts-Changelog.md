@@ -23,6 +23,7 @@
 
 ### July 7, 2025
 - **Fixed reverted Equalizer, Loose Cannon and Ullapool Caber not applying correct damage to buildings.**
+- **Fixed a bug where reverted Ambassador long-range headshots apply incorrect damage vs spun up revert Brass Beast/Natascha Heavies**
 - **Updated Simplified Chinese translation.**
 
 ### July 6, 2025
