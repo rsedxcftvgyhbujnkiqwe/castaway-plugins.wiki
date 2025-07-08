@@ -21,6 +21,10 @@
 
 ## Changelog
 
+### July 7, 2025
+- **Fixed reverted Equalizer, Loose Cannon and Ullapool Caber not applying correct damage to buildings.**
+- **Updated Simplified Chinese translation.**
+
 ### July 6, 2025
 - **Reverted Righteous Bison and Pomson 6000 now ignores damage resistances for historical accuracy.**
 	- Both weapons used to have the "Untyped" damage type before Tough Break. Weapons with the Untyped damage type are not considered bullet/fire/explosive/melee damage.
