@@ -25,9 +25,9 @@
 - **Reverted Righteous Bison and Pomson 6000 now use proper untyped damage rather than piercing damage resistances.**
 	- No longer ignores general damage resistances from e.g. Battalion's Backup and Spy's cloak.
 	- Bullet and ranged resistances are still ignored.
-- **Pomson 6000 now applies Cloak/ÜberCharge drain after damage is applied.**
+- **Reverted Pomson 6000 now applies Cloak/ÜberCharge drain after damage is applied.**
 	- Should fix any and all cases where Dead Ringer does not trigger feign upon being hit by the Pomson 6000 projectile.
-- Fixed reverted Dead Ringer not being able to tank 5 backstabs from max health.
+- **Fixed reverted Dead Ringer not being able to tank 5 backstabs from max health.**
 
 ### July 7, 2025
 - **Fixed reverted Equalizer, Loose Cannon and Ullapool Caber not applying correct damage to buildings.**
