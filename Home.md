@@ -22,4 +22,4 @@ All plugins within this repository are free to use and modify as you wish. Contr
 * [Memory Patching Guide for Weapon Reverts](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!))
 
 ## Miscellaneous
-* n/a
+* [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
