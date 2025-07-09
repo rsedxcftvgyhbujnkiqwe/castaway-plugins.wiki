@@ -22,6 +22,8 @@ Additionally, certain weapons have different variants for reverting to different
 ## CVars
 To start off with, create the file `tf/cfg/sourcemod/reverts.cfg` on your server. 
 
+You may also use [preset weapon reverts config files](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets) which also contain templates for selecting what weapon reverts you wish to use.
+
 Each revert can be modified using a cvar like so:
 ```cfg
 sm_reverts__item_<name> 0/1/2/etc.
