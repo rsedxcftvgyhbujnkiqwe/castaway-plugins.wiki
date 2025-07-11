@@ -21,6 +21,12 @@
 
 ## Changelog
 
+### July 10, 2025
+- **Release Pomson 6000 variant no longer drains more than intended at mid/long range.**
+- **Pre-Gun Mettle Dead Ringer now correctly compensates for Pomson drain on initial hit.**
+  - This only matters when pre-Gun Mettle Dead Ringer and vanilla Pomson are used.
+- **Updated Finnish and French translation.**
+
 ### July 8, 2025
 - **Reverted Righteous Bison and Pomson 6000 now use proper untyped damage rather than piercing damage resistances.**
 	- No longer ignores general damage resistances from e.g. Battalion's Backup and Spy's cloak.
