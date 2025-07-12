@@ -26,6 +26,7 @@
 - **Pre-Gun Mettle Dead Ringer now correctly compensates for Pomson drain on initial hit.**
   - This only matters when pre-Gun Mettle Dead Ringer and vanilla Pomson are used.
 - **Updated Finnish and French translation.**
+- **Enabled the Jag (pre-Tough Break), Pomson 6000 (release) and Quickiebomb Launcher (pre-MyM) reverts on the Castaway.tf servers for a trial period.**
 
 ### July 8, 2025
 - **Reverted Righteous Bison and Pomson 6000 now use proper untyped damage rather than piercing damage resistances.**
