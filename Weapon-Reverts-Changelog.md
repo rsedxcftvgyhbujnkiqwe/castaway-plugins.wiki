@@ -21,12 +21,16 @@
 
 ## Changelog
 
+### July 13, 2025
+- **Enabled the pre-Gun Mettle Short Circuit revert on the Castaway.tf servers for a trial period.**
+- **Updated Polish translation.**
+
 ### July 10, 2025
 - **Release Pomson 6000 variant no longer drains more than intended at mid/long range.**
 - **Pre-Gun Mettle Dead Ringer now correctly compensates for Pomson drain on initial hit.**
   - This only matters when pre-Gun Mettle Dead Ringer and vanilla Pomson are used.
 - **Updated Finnish and French translation.**
-- **Enabled the Jag (pre-Tough Break), Pomson 6000 (release) and Quickiebomb Launcher (pre-MyM) reverts on the Castaway.tf servers for a trial period.**
+- **Enabled the pre-Tough Break Jag, release Pomson 6000 and pre-MyM Quickiebomb Launcher reverts on the Castaway.tf servers for a trial period.**
 
 ### July 8, 2025
 - **Reverted Righteous Bison and Pomson 6000 now use proper untyped damage rather than piercing damage resistances.**
