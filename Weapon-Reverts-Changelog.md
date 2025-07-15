@@ -21,6 +21,13 @@
 
 ## Changelog
 
+### July 14, 2025
+- **Changed pre-Gun Mettle Short Circuit alt-fire behavior and fixed not being switched when run out of metal (however, it causes client prediction issues with alt-fire).**
+- **Fixed Pre-Gun Mettle Pomson 6000 projectiles not passing through friendly buildings. Its projectiles should now pass through friendly buildings as it was historically.**
+- **Updated localization files**
+	- Added initial support for Japanese and Traditional Chinese. Both are unfinished, especially Japanese.
+	- Corrected !toggleinfo typo in the Polish translation.
+
 ### July 13, 2025
 - **Enabled the pre-Gun Mettle Short Circuit revert on the Castaway.tf servers for a trial period.**
 - **Updated Polish translation.**
