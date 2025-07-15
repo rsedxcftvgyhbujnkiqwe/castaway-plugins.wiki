@@ -8,6 +8,10 @@ The base language for all translations is the [English reverts.phrases.txt file]
 * Simplified Chinese (chi)
 	* Eric Zhang
 		* https://steamcommunity.com/id/ericzhang456/
+* Traditional Chinese (zho)
+	* Villy
+		* https://steamcommunity.com/id/villyvilly/
+		* https://www.youtube.com/@VillyVilly
 * Finnish (fi)
 	* huutti
 		* https://steamcommunity.com/id/reactos/
