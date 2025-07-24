@@ -12,6 +12,7 @@ Sudden Death rounds can end in stalemates themselves, but this plugin does not t
 > ### Contents
 > * [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#purpose)
 > * [Exceptions](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#exceptions)
+> * [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#see-also)
 
 ## Exceptions
 Certain maps and gamemodes may not play nice with this plugin and will bug out. 
