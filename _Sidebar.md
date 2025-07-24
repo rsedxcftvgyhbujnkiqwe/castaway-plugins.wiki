@@ -1,4 +1,4 @@
-# Table of Contents (WIP)
+# Table of Contents
 
 * [Home](Home)
 
@@ -19,3 +19,4 @@
 
 ## Miscellaneous
 * [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
+* [Old Quickplay Public Server Console Commands](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Old-Quickplay-Public-Server-Console-Commands)
