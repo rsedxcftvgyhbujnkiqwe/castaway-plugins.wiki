@@ -9,6 +9,7 @@ For simplicity, only notable cvars or ones different from the default are mentio
 > * [Voting](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#voting)
 > * [SourceTV](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#sourcetv)
 > * [Miscellaneous](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#miscellaneous)
+> * [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars#see-also)
 
 ## Custom Content
 `sv_pure 0` - Allows users to use clientside mods to replace materials/sounds
@@ -96,3 +97,7 @@ For simplicity, only notable cvars or ones different from the default are mentio
 `net_chan_limit_msec 250` - Useful for StAC, mostly prevents players with bad connections from being dropped
 
 `sm_cvar tf_max_voice_speak_delay 0.30` - Sourcemod only, lowers the voice command delay to the built in limit
+
+## See also
+* [Force Stalemate (forcestalemate.sp)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp))
+* [Introduction to Weapon Reverts Plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp))
