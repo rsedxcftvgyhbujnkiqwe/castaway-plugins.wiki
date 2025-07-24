@@ -6,23 +6,21 @@ This page contains a list of console commands and variables that were once used 
 ```
 // Quickplay Pubs Console Commands:
 
-// +Enable/-Disable/~Change Value
-
 // [Server level commands]
-+mp_maxrounds 0 							// Removes round limits that ends the match once reached.
-+mp_timelimit 45 							// Enables a 45-minute server time.
-+sv_vote_issue_changelevel_allowed 1 		// Should enable classic map voting system that takes place near the end of the server timer's expiration.
-+sv_vote_issue_extendlevel_allowed 1 		// Allows vote to be called to extend the server’s timer.
+mp_maxrounds 0 								// Removes round limits that ends the match once reached.
+mp_timelimit 45 							// Enables a 45-minute server time.
+sv_vote_issue_changelevel_allowed 1 		// Should enable classic map voting system that takes place near the end of the server timer's expiration.
+sv_vote_issue_extendlevel_allowed 1 		// Allows vote to be called to extend the server’s timer.
 
 // [Team scrambling commands]
-+mp_scrambleteams_auto 1 					// Enables auto teamscramble.
-+mp_scrambleteams_auto_windifference 2 		// Automatically scramble the team if one team wins twice in a row.
-+sv_vote_issue_scramble_teams_allowed 1 	// Allows player's to call for a vote to scramble.
-+sv_vote_issue_scramble_teams_cooldown 1200 // Vote to scramble has a 20 minute (1200 seconds) cooldown to mitigate abuse.
+mp_scrambleteams_auto 1 					// Enables auto teamscramble.
+mp_scrambleteams_auto_windifference 2 		// Automatically scramble the team if one team wins twice in a row.
+sv_vote_issue_scramble_teams_allowed 1 		// Allows player's to call for a vote to scramble.
+sv_vote_issue_scramble_teams_cooldown 1200	// Vote to scramble has a 20 minute (1200 seconds) cooldown to mitigate abuse.
 
 // [Team selection commands]
-+mp_forceautoteam 0 						// Disables automatically assigning players to a team, allowing player's to freely choose their team.
-+mp_allowspectators 1 						// Allow player's to join team spectators.
+mp_forceautoteam 0 						// Disables automatically assigning players to a team, allowing player's to freely choose their team.
+mp_allowspectators 1 						// Allow player's to join team spectators.
 
 // [Ad-hoc connections]
 tf_mm_strict 0 								// Change "tf_mm_strict" value from 1 to 0, this will allow players to join Valve official servers via ad-hoc connections without having to force players to queue for games, and will also show Valve official servers on the community server browser list again.
