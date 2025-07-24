@@ -18,6 +18,7 @@ Additionally, certain weapons have different variants for reverting to different
 > 	* [Reverts that use memory patches](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#reverts-that-use-memory-patches)
 > * [Contributing/Modding](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#contributingmodding)
 > 	* [Reverts requiring special code](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#reverts-requiring-special-code)
+> * [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#see-also)
 
 ## CVars
 To start off with, create the file `tf/cfg/sourcemod/reverts.cfg` on your server. 
@@ -176,3 +177,7 @@ if (
 	players[client].is_under_hype
 ) {
 ```
+
+## See also
+* [Server Config Presets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets) - A guide on using preset weapon revert config files for toggling which weapon reverts you want on your own server as well as a template for creating your weapon reverts config
+* [Weapon Reverts List & Other Cvars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List) - Full detailed list of all weapon reverts available in the plugin, as well as linked historical references for each weapon.
