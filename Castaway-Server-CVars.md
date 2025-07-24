@@ -103,5 +103,5 @@ For simplicity, only notable cvars or ones different from the default are mentio
 * [Introduction to Weapon Reverts Plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp))
 * [Beginner's Guide to Run Your Own Server & Useful Links](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Useful-Links-on-How-to-Run-TF2-Weapon-Reverts-in-Your-Own-Server)
 * [Tips for Starting a New Community Server](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server)
-* _[List of Team Fortress 2 console commands and variables (Valve Developer Wiki, external link)](https://developer.valvesoftware.com/wiki/List_of_Team_Fortress_2_console_commands_and_variables)_
 * [Old Quickplay Public Server Console Commands](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Old-Quickplay-Public-Server-Console-Commands)
+* _[List of Team Fortress 2 console commands and variables (Valve Developer Wiki, external link)](https://developer.valvesoftware.com/wiki/List_of_Team_Fortress_2_console_commands_and_variables)_
