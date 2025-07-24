@@ -1,3 +1,0 @@
-## See also
-* [Server Config Presets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets) - A guide on using preset weapon revert config files for toggling which weapon reverts you want on your own server as well as a template for creating your weapon reverts config
-* [Weapon Reverts List & Other Cvars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List) - Full detailed list of all weapon reverts available in the plugin, as well as linked historical references for each weapon.
