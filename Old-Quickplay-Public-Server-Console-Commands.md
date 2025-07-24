@@ -19,7 +19,7 @@ sv_vote_issue_scramble_teams_allowed 1 		// Allows player's to call for a vote t
 sv_vote_issue_scramble_teams_cooldown 1200	// Vote to scramble has a 20 minute (1200 seconds) cooldown to mitigate abuse.
 
 // [Team selection commands]
-mp_forceautoteam 0 						// Disables automatically assigning players to a team, allowing player's to freely choose their team.
+mp_forceautoteam 0 							// Disables automatically assigning players to a team, allowing player's to freely choose their team.
 mp_allowspectators 1 						// Allow player's to join team spectators.
 
 // [Ad-hoc connections]
