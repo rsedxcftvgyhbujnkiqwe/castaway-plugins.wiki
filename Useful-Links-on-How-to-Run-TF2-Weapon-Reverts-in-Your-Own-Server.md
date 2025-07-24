@@ -42,3 +42,8 @@ DO YOU MISS THE SANDMAN AND CLEAVER COMBO? DO YOU MISS OLD AMBASSADOR? HERE'S HO
       * Source Scramble: https://github.com/nosoop/SMExt-SourceScramble
 
 * NOTE: Check the Github readme.md file for more information if you use the Castaway plugin!!
+
+## See also
+* [Memory Patching Guide for Weapon Reverts](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!))
+* [Tips for Starting a New Community Server](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server)
+* [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
