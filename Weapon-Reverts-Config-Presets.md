@@ -6,7 +6,9 @@ These preset configs are there to help server owners set up what kind of weapon 
 
 ## Usage
 
-To use these weapon revert config files, simply copy these files to your server's tf/config folder, then choose a config file by typing `exec <config file name here>` (e.g. `exec reverts_bakugo_original.cfg`) in the console. Alternatively, you can copy the contents of your chosen config file into the `reverts.cfg` config folder which should automatically execute every time the server runs.
+To use these weapon revert config files, simply copy these files to your server's tf/config folder, then choose a config file by typing `exec <config file name here>` (e.g. `exec reverts_bakugo_original.cfg`) in the console. If you do this method, do take note that the plugin will always reset and use the default reverts.cfg file. If you want the server to keep the config settings after every map change, copy the contents of your chosen config file into the `reverts.cfg` config folder so it automatically executes every time the server runs or changes maps.
+
+Make sure that whenever you toggle a weapon revert, it is good practice to run `changelevel <map>` to make sure the reverted weapons work properly, as well as prevent any potential bugs like the item descriptions not showing up properly. Some involved reverts might not work properly and might lag the server when changed.
 
 ## List of pre-made weapon revert configuration files
 
@@ -45,3 +47,13 @@ The directory contains premade cfgs that Castaway.tf uses, as well as other prem
 	- If there is no pre-Gun Mettle weapon revert available, the weapon revert is turned off unless noted.
 	- For reverted weapons released after Jungle Inferno, they are left enabled (currently only 1 reverted weapon from Jungle Inferno).
 	- There are a lot more weapons that aren't reverted to pre-Gun Mettle in this plugin. Use this config at your own discretion. If you would like to help contribute to the plugin by adding more weapon reverts, please do contribute.
+
+## Recommendation on usage
+
+Personally (MindfulProtons), I would suggest starting out with the reverts_castaway.cfg then editing out which weapons you would like to have reverted on your server, since the Castaway servers have used this cfg for a while. Do take note that the playerbase for Castaway servers tend to be players from early 2010s (around 2012), so the preferences may be skewed. Lots of experimentation and reception from your own playerbase is key to making sure the playerbase on your server is likes the weapon reverts in use.
+
+## See also
+* [Weapon Reverts Plugin Changelog](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
+* [Introduction to Weapon Reverts Plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp))
+* [Weapon Reverts List & Other Cvars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List) - Full detailed list of all weapon reverts available in the plugin, as well as linked historical references for each weapon.
+* [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
