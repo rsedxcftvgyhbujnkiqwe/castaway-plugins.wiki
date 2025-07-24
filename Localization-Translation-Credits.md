@@ -21,3 +21,6 @@ The base language for all translations is the [English reverts.phrases.txt file]
 * French (fr)
 	* Brolunite
 		* https://steamcommunity.com/id/brolunite/
+
+## See also
+* [Weapon Reverts plugin changelog](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
