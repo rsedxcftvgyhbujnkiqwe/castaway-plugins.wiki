@@ -105,3 +105,8 @@ This is all based from what I've observed since the quickplay era. I think it's 
 ## End Notes
 
 This is all based from what I've observed since the quickplay era. I think it's usually money and lack of motivation that kills servers. This isn't really an in-depth guide, but more of stuff that was immediately in my head that I think people should know about. 
+
+## See also
+* [Castaway Server CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars)
+* [Introduction to Weapon Reverts Plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp))
+* [Beginner's Guide to Run Your Own Server & Useful Links](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Useful-Links-on-How-to-Run-TF2-Weapon-Reverts-in-Your-Own-Server)
