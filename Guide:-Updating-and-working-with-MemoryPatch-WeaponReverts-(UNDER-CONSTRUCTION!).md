@@ -647,3 +647,7 @@ Signature for CTFWeaponBaseGun::GetProjectileDamage
 # How to update signatures and offsets
 
 UNDER CONSTRUCTION
+
+## See also
+* [CHANGELOG](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
+* [Weapon Reverts List & Other Cvars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List)
