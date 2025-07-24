@@ -10,6 +10,7 @@ Starting your own quickplay community server is a great way to get people back i
 > * [Community Server Storytime](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#community-server-storytime)
 > * [THINGS THAT KILL SERVERS](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#things-that-kill-servers)
 > * [End Notes](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#end-notes)
+> * [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server#see-also)
 
 ## Intro
 
