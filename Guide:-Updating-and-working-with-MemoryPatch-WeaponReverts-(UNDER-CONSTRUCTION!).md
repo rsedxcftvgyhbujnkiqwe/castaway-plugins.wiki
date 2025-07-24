@@ -28,6 +28,7 @@ Feedback: Eric Zhang, random
 > 	* [Speeding up makesig.py usage (optional)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#speeding-up-makesigpy-usage-optional)
 > 	* [Using makesig.py](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#using-makesigpy)
 > * [How to update signatures and offsets (UNDER CONSTRUCTION)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#how-to-update-signatures-and-offsets)
+> * [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#See-also)
 
 
 # How to Find Function signatures (Windows) using Ghidra
