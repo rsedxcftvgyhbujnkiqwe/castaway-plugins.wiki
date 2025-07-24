@@ -17,3 +17,7 @@ Sudden Death rounds can end in stalemates themselves, but this plugin does not t
 Certain maps and gamemodes may not play nice with this plugin and will bug out. 
 
 The plugin creates a file `forcestalemate_map_blacklist.txt` inside the `addons/sourcemod/configs` directory when it runs. To make a map exempt from this memory patch, simply add the full name of the map on a line in this file.
+
+## See also
+* [Castaway Server CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars)
+* [Introduction to Weapon Reverts Plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp))
