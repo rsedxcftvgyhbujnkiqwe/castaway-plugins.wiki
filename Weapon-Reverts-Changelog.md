@@ -28,11 +28,11 @@
     - Can be used to extinguish fires. (does not reduce cooldown)
 - **Added reverts for Cow Mangler 5000**
   - *Release Cow Mangler 5000*
-    - 5 shots in clip
+    - 5 shots in clip (Full reload time average: ~4.93 seconds)
     - Cannot be crit-boosted
     - No random critical hits
   - *Pre-Summer Event 2013 Cow Mangler 5000*
-    - 5 shots
+    - 5 shots in clip (Full reload time average: ~5.14 seconds)
     - Cannot be crit-boosted
     - -10% dmg penalty
     - 5% slower reload time
@@ -66,8 +66,11 @@
     - This weapon deploys 50% slower
 - **Reverted Short Circuit now has particle effects for destroying projectiles.**
 - **Reverted Short Circuit now destroys Crusader's Crossbow bolts and Dragon's Fury fireballs.**
-- **Reverted Pomson 6000 and Righteous Bison no longer ignore the Fists of Steel ranged damage resistance.**
-- **Reverted Pomson 6000 and Righteous Bison no longer collide with projectiles.**
+- **Reverted Pomson 6000 and Righteous Bison changes:** 
+	- No longer ignores the Fists of Steel ranged damage resistance and also now deals knock-back on hit to enemies.
+	- Both weapons' projectiles no longer collides with other projectiles.
+- **Updated Traditional Chinese localization file.**
+- **Renamed `sm_reverts__extras` to `sm_reverts__show_moonshot` and added a toggle for it in the reverts menu.**
 
 ### July 14, 2025
 - **Changed pre-Gun Mettle Short Circuit alt-fire behavior and fixed not being switched when run out of metal (however, it causes client prediction issues with alt-fire).**
