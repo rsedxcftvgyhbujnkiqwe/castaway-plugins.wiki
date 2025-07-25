@@ -1,6 +1,8 @@
 ## Intro
 This page is under construction.
 
+votescramble - This is a heavily modded version of the votescramble from the [uncletopia plugin repo](https://github.com/leighmacdonald/uncletopia). Their version simply calls the game's autoscrambler, while my version reimplements the scramble logic from the ground up.
+
 ## Contents
 
 ## Body
