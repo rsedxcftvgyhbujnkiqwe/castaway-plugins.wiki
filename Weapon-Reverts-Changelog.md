@@ -23,7 +23,7 @@
 
 ### July 24, 2025
 - **Added release Mad Milk revert**
-  - *The Mad Milk*
+  - *Release Mad Milk*
     - Players heal 75% of the damage done to an enemy covered with milk.
     - Can be used to extinguish fires. (does not reduce cooldown)
 - **Added reverts for Cow Mangler 5000**
@@ -64,11 +64,14 @@
     - Melee attacks mini-crit while airborne.
     - -15% damage vs players
     - This weapon deploys 50% slower
-- **Reverted Short Circuit now has particle effects for destroying projectiles.**
-- **Reverted Short Circuit now destroys Crusader's Crossbow bolts and Dragon's Fury fireballs.**
+- **Reverted Short Circuit changes:**
+  - Now destroys Crusader's Crossbow bolts and Dragon's Fury fireballs.
+  - Now has particle effects for destroying projectiles.
 - **Reverted Pomson 6000 and Righteous Bison changes:** 
 	- No longer ignores the Fists of Steel ranged damage resistance and also now deals knock-back on hit to enemies.
 	- Both weapons' projectiles no longer collides with other projectiles.
+- **Enabled the reverted Special Delivery item set bonus on the Castaway.tf servers for a trial period.**
+- **Disabled the Quickiebomb Launcher revert and release Pomson 6000 revert (now using the regular variant) on the Castaway.tf servers.**
 - **Updated Traditional Chinese localization file.**
 - **Renamed `sm_reverts__extras` to `sm_reverts__show_moonshot` and added a toggle for it in the reverts menu.**
 
