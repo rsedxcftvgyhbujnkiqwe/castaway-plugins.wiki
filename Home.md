@@ -11,11 +11,12 @@ All plugins within this repository are free to use and modify as you wish. Contr
 ## Server Settings and Plugins
 
 - [Castaway Server CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars)
+- [Old Quickplay Public Server Console Commands](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Old-Quickplay-Public-Server-Console-Commands)
+- [Castaway Server Mapcycle (external link)](https://castaway.tf/tf/mapcycle.txt)
 - [Force Stalemate (forcestalemate.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)>)
 - [Votescramble (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Votescramble-Plugin)
 - [Nativevotes (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Nativevotes-Plugin)
 - [Miscellaneous Plugins (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins)
-- [Old Quickplay Public Server Console Commands](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Old-Quickplay-Public-Server-Console-Commands)
 
 ## Weapon Reverts Plugin
 
@@ -33,3 +34,5 @@ All plugins within this repository are free to use and modify as you wish. Contr
 ## Miscellaneous
 
 - [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
+- [Castaway.tf Website](https://castaway.tf/)
+- [Castaway.tf Steam Group](https://steamcommunity.com/groups/castawaytf)
