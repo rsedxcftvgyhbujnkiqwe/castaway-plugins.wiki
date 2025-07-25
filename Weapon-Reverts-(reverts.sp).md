@@ -21,13 +21,13 @@ Additionally, certain weapons have different variants for reverting to different
 > * [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)#see-also)
 
 ## Installation and Set-up
-Before installing the Weapon Reverts plug-in, first make sure the following dependencies are installed beforehand in your server:
+Before installing the Weapon Reverts plug-in, first make sure the following dependencies are installed first in your server:
 ### Dependencies
 - 32 bit server/sourcemod - 64 bit not currently supported
 - [TF2Items](https://github.com/nosoop/SMExt-TF2Items)
 - [TF2Attributes](https://github.com/FlaminSarge/tf2attributes)
 - [TF2Utils](https://github.com/nosoop/SM-TFUtils)
-- [TF2 Condition Hooks](https://github.com/Scags/TF2-Condition-Hooks) ([modified source file](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/tf2condhooks.sp), [gamedata](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/gamedata/tf2.condmgr.txt))
+- [TF2 Condition Hooks](https://github.com/Scags/TF2-Condition-Hooks) ([modified source file](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/tf2condhooks.sp), [gamedata](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/gamedata/tf2.condmgr.txt)) - Make sure to use the modified source file and gamedata, as these are the updated versions that should work with the plugin.
 - [Source Scramble](https://github.com/nosoop/SMExt-SourceScramble) - Only required if using the memory patches (see [below](#Memory-Patches) for more info)
 
 ### CVars
