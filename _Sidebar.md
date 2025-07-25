@@ -5,6 +5,8 @@
 ## Server Settings and Plugins
 * [Castaway Server CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars)
 * [Force Stalemate (forcestalemate.sp)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp))
+* [Votescramble (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Votescramble-Plugin)
+* [Nativevotes (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Nativevotes-Plugin)
 
 ## Weapon Reverts Plugin
 * [CHANGELOG](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
