@@ -21,7 +21,7 @@ All plugins within this repository are free to use and modify as you wish. Contr
 ## Weapon Reverts Plugin
 
 - [CHANGELOG](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
-- [Weapon Reverts List](Weapon-Revert-List)
+- **[Weapon Reverts List](Weapon-Revert-List)**
 - [Plugin File (reverts.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)>)
 - [Server Config Presets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets)
 - _[Castaway Weapon Reverts Info (external link)](https://castaway.tf/reverts.html)_
