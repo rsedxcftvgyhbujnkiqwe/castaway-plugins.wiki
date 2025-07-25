@@ -105,3 +105,4 @@ For simplicity, only notable cvars or ones different from the default are mentio
 * [Tips for Starting a New Community Server](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Tips-for-Starting-a-New-TF2-Community-Server)
 * [Old Quickplay Public Server Console Commands](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Old-Quickplay-Public-Server-Console-Commands)
 * _[List of Team Fortress 2 console commands and variables (Valve Developer Wiki, external link)](https://developer.valvesoftware.com/wiki/List_of_Team_Fortress_2_console_commands_and_variables)_
+* _[Castaway Server Mapcycle (external link)](https://castaway.tf/tf/mapcycle.txt)_
