@@ -1,6 +1,4 @@
-**CTRL+F IS YOUR FRIEND!**
-
-**Use it!**
+**CTRL+F IS YOUR FRIEND! Use it!**
 
 > ### Contents
 >
