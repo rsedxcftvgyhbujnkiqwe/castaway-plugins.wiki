@@ -31,7 +31,7 @@ On Windows, you need to first download and install [Python](https://www.python.o
 
 After you installed Python, you then need to copy (clone) the repository. If you are a newbie, using GitHub Desktop would do, but if you just wanted to quickly check if there are any problems, you can just download it by pressing `<> Code` then `Download ZIP`. Extract it somewhere on your computer.
 
-Once you have the repository stored on your computer, go to the repository's folder then press `SHIFT` and `right click` to open the context menu, then click on `Open command window here`. Alternatively, you can use CTRL+R, cmd, then navigate to that folder, or click on the address bar in the Explorer and type cmd to open up the Command Prompt.
+Once you have the repository stored on your computer, go to the repository's folder then press `SHIFT` and `right click` to open the context menu, then click on `Open command window here`. Alternatively, you can use `CTRL+R`, `cmd`, then navigate to that folder, or click on the address bar in the Explorer and type `cmd` to open up the Command Prompt.
 
 Regardless of how you opened the Command Prompt, you then need to type the following:
 1. Check if you have Python installed correctly by typing `py --version`. The output should be something like `Python 3.13.5`.
