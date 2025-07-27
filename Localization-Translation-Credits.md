@@ -1,6 +1,10 @@
+> ## Contents
+> - [List of Translators for the Weapon Reverts Plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits#list-of-translators-for-the-weapon-reverts-plugin)
+> - [Checking for Localization Errors and Problems](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits#checking-for-localization-errors-and-problems)
+> - [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits#see-also)
+
 ## List of Translators for the Weapon Reverts Plugin
 See [this folder](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/tree/master/translations) for the localization files. You may also see the names of translators in each localization file (reverts.phrases.txt)
-
 
 The base language for all translations is the [English reverts.phrases.txt file](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/translations/reverts.phrases.txt)
 
@@ -23,7 +27,7 @@ The base language for all translations is the [English reverts.phrases.txt file]
 		* https://steamcommunity.com/id/brolunite/
 
 ## Checking for Localization Errors and Problems
-In the repository, there is a Python script called [check-translations.py](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/check-translations.py). This script automatically checks for any problems with the localization files when compared to the base English `reverts.phrases.txt`.
+In the repository, there is a Python script called [check-translations.py](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/check-translations.py) which was created by [Eric Zhang](https://github.com/EricZhang456). This script automatically checks for any problems with the localization files when compared to the base English `reverts.phrases.txt`.
 
 This Python script is useful, but it requires some set-up to get working first.
 
