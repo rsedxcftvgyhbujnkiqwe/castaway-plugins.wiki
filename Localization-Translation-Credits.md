@@ -10,20 +10,20 @@ The base language for all translations is the [English reverts.phrases.txt file]
 
 ### Translators
 * Simplified Chinese (chi)
-	* Eric Zhang
+	* [Eric Zhang](https://github.com/EricZhang456)
 		* https://steamcommunity.com/id/ericzhang456/
 * Traditional Chinese (zho)
-	* Villy
+	* [Villy](https://github.com/villyvilly)
 		* https://steamcommunity.com/id/villyvilly/
 		* https://www.youtube.com/@VillyVilly
 * Finnish (fi)
-	* huutti
+	* [huutti](https://github.com/haaksirikko)
 		* https://steamcommunity.com/id/reactos/
 * Polish (pl)
-	* Employedcamel
+	* [Employedcamel](https://github.com/employedcamel)
 		* https://steamcommunity.com/id/djhazel/
 * French (fr)
-	* Brolunite
+	* [Brolunite](https://github.com/Brolunite)
 		* https://steamcommunity.com/id/brolunite/
 
 ## Checking for Localization Errors and Problems
