@@ -22,7 +22,7 @@ The base language for all translations is the [English reverts.phrases.txt file]
 	* Brolunite
 		* https://steamcommunity.com/id/brolunite/
 
-### Checking for Localization Errors and Problems
+## Checking for Localization Errors and Problems
 In the repository, there is a Python script called [check-translations.py](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/check-translations.py). This script automatically checks for any problems with the localization files when compared to the base English `reverts.phrases.txt`.
 
 This Python script is useful, but it requires some set-up to get working first.
