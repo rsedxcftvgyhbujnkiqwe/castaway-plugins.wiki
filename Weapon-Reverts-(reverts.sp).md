@@ -1,3 +1,5 @@
+![Weapon Reverts Plugin](https://castaway.tf/images/revert_titlecard.png)
+
 ## Purpose
 
 [Weapon Reverts Plugin File (reverts.sp) can be found here](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/reverts.sp)
