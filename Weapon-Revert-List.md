@@ -1,3 +1,5 @@
+![Weapon Reverts Plugin](https://castaway.tf/images/revert_titlecard.png)
+
 **CTRL+F IS YOUR FRIEND! Use it!**
 
 > ### Contents
