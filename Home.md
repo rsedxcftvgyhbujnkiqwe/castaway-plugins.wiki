@@ -1,4 +1,4 @@
-<img src="https://castaway.tf/gallery/a7bf8e3fc96fb4c7455826ca780a4723ba8b848740c4606bfdf72e355611126a.png" height="300">
+<p align="center"><img src="https://castaway.tf/gallery/a7bf8e3fc96fb4c7455826ca780a4723ba8b848740c4606bfdf72e355611126a.png" height="300"></p>
 
 # Introduction
 
