@@ -1,3 +1,5 @@
+![](https://wiki.teamfortress.com/w/images/3/34/Votekick_%25voteissue%25_bug.png)
+
 ## Intro
 This page is under construction.
 
