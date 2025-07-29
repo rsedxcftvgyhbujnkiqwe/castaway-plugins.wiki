@@ -1,3 +1,5 @@
+![VotescrambleTF2Wiki](https://wiki.teamfortress.com/w/images/5/55/HUD_Vote.png)
+
 ## Intro
 This page is under construction.
 
