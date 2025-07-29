@@ -1,3 +1,5 @@
+<img src="https://wiki.teamfortress.com/w/images/b/b6/Suddendeath.png" height="500">
+
 ## Purpose
 [File can be found here](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/forcestalemate.sp)
 
