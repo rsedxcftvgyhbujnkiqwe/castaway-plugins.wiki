@@ -26,6 +26,7 @@ All plugins within this repository are free to use and modify as you wish. Contr
 - [Introduction to Weapon Reverts Plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp))
 - **[Weapon Reverts List & Other Cvars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List)**
 - [Server Config Presets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets)
+- [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
 - _[Castaway Weapon Reverts Info (external link)](https://castaway.tf/reverts.html)_
 
 ## Guides
@@ -36,6 +37,5 @@ All plugins within this repository are free to use and modify as you wish. Contr
 
 ## Miscellaneous
 
-- [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
 - _[Castaway.tf Website](https://castaway.tf/)_
 - _[Castaway.tf Steam Group](https://steamcommunity.com/groups/castawaytf)_
