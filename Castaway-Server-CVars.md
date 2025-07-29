@@ -1,3 +1,5 @@
+<p align="center"><img src="https://wiki.teamfortress.com/w/images/archive/0/01/20160521200613%21Developer_Console.png" height="256"></p>
+
 ## Purpose
 This page aims to provide a list of useful cvars implemented by castaway.tf, in hopes of providing a jump start to those interested in running their own servers.
 
