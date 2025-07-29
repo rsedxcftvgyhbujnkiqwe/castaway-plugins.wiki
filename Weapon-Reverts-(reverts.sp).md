@@ -1,4 +1,5 @@
-![Weapon Reverts Plugin](https://castaway.tf/images/revert_titlecard.png)
+[![Weapon Reverts Plugin](https://castaway.tf/images/revert_titlecard.png)](https://www.youtube.com/watch?v=HWenueVOXZ0)
+(Clicking on the image leads to the Weapon Reverts YouTube video)
 
 ## Purpose
 
