@@ -1,3 +1,6 @@
+[![Weapon Reverts Plugin](https://castaway.tf/images/revert_titlecard.png)](https://www.youtube.com/watch?v=HWenueVOXZ0)
+(Clicking on the image leads to the Weapon Reverts YouTube Video)
+
 > ## Contents
 > - [List of Translators for the Weapon Reverts Plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits#list-of-translators-for-the-weapon-reverts-plugin)
 > - [Checking for Localization Errors and Problems](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits#checking-for-localization-errors-and-problems)
