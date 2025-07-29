@@ -1,3 +1,5 @@
+<p align="center"><img src="https://wiki.teamfortress.com/w/images/b/bb/Quickplay.png" height="300"></p>
+
 ## Introduction
 This page contains a list of console commands and variables that were once used by old Valve and community Quickplay servers. Note that this is compiled based from historical information available on the internet.
 
