@@ -1,3 +1,5 @@
+<img src="https://castaway.tf/gallery/a7bf8e3fc96fb4c7455826ca780a4723ba8b848740c4606bfdf72e355611126a.png" height="300">
+
 # Introduction
 
 The purpose of this wiki is to provide information regarding the various plugins stored within this repo.
