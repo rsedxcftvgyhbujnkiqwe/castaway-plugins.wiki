@@ -1,4 +1,4 @@
-<p align="center"><img alt="Castaway-TitleCard-Transparent" src="https://github.com/user-attachments/assets/e44a482d-116e-47b5-902f-24180e321727"/></p>
+<p align="center"><img alt="Castaway-TitleCard-Transparent" height="200" src="https://github.com/user-attachments/assets/e44a482d-116e-47b5-902f-24180e321727"/></p>
 
 # Introduction
 
