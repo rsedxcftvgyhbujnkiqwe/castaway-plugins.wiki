@@ -16,6 +16,24 @@ Sudden Death rounds can end in stalemates themselves, but this plugin does not t
 > * [Exceptions](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#exceptions)
 > * [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)#see-also)
 
+## Why This Plugin is Used
+Normally, to activate Sudden Death in a server, the following commands are used:
+
+* `mp_stalemate_enable 1` - This command activates sudden death, is on 0 by default. (default: 0)
+
+* `mp_match_end_at_timelimit 1` - This command makes the map to end at the timelimit causing a normal stalemate or sudden death (depends on the previous command), is on 0 by default. This command does not seem to do anything. (default: 0)
+
+* `mp_stalemate_timelimit [seconds]` - Sets the sudden death time limit in seconds (default: 240)
+
+
+However, an issue pops up where Sudden Death only activates when the map timer runs out only if both teams have the same win scores, which is likely caused by `mp_match_end_at_timelimit` not working as intended.
+
+This creates an anti-climatic result where Sudden Death does not activate if the team win scores are not tied resulting in the team with the bigger win score automatically winning. 
+
+Because of this anti-climatic result and by `mp_match_end_at_timelimit` not doing anything, this plug-in essentially forces Sudden Death mode regardless if the teams' win scores are tied or not, making maps have a more engaging conclusion. 
+
+Sudden Death is present in Control Point (Attack/Defense, 5CP, 3CP), Capture the Flag, and Territorial Control maps. Payload and Payload Race maps does not have Sudden Death mode.
+
 ## Exceptions
 Certain maps and gamemodes may not play nice with this plugin and will bug out. 
 
