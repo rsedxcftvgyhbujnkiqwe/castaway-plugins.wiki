@@ -29,9 +29,9 @@ Normally, to activate Sudden Death in a server, the following commands are used:
 
 However, an issue pops up where Sudden Death only activates when the map timer runs out only if both teams have the same win scores, which is likely caused by `mp_match_end_at_timelimit` not working as intended.
 
-This creates an anti-climatic result where Sudden Death does not activate if the team win scores are not tied resulting in the team with the bigger win score automatically winning. 
+This creates an anti-climactic result where Sudden Death does not activate if the team win scores are not tied resulting in the team with the bigger win score automatically winning. 
 
-Because of this anti-climatic result and by `mp_match_end_at_timelimit` not doing anything, this plug-in essentially forces Sudden Death mode regardless if the teams' win scores are tied or not, making maps have a more engaging conclusion. 
+Because of this anti-climactic result and by `mp_match_end_at_timelimit` not doing anything, this plug-in essentially forces Sudden Death mode regardless if the teams' win scores are tied or not, making maps have a more engaging conclusion. 
 
 Sudden Death is present in Control Point (Attack/Defense, 5CP, 3CP), Capture the Flag, and Territorial Control maps. Payload and Payload Race maps does not have Sudden Death mode.
 
