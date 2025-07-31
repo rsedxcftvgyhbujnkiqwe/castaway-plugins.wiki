@@ -9,7 +9,7 @@
 - [Force Stalemate (forcestalemate.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)>)
 - [Votescramble (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Votescramble-Plugin)
 - [Nativevotes (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Nativevotes-Plugin)
-- [Miscellaneous Plugins (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins)
+- [Miscellaneous Plugins](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins)
 
 ## Weapon Reverts Plugin
 
