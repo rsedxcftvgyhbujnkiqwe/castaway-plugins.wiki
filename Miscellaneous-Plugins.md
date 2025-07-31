@@ -1,7 +1,7 @@
 ## Purpose
 This page are for simple plugins that do not really need their own dedicated Wiki page.
 
-> ## Contents
+> ### Contents
 > - [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#purpose)
 > - [Miscellaneous Plugins](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins)
 >     - [changelevel.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#changelevelsp)
