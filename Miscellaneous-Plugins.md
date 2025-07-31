@@ -1,14 +1,14 @@
 ## Purpose
-This page are for plugins that do not really need their own Wiki page and are simple enough to understand.
+This page are for simple plugins that do not really need their own dedicated Wiki page.
 
-## Contents
-- [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#purpose)
-- [Miscellaneous Plugins](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins)
-    - [changelevel.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#changelevelsp)
-    - [chat-adverts.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#chat-advertssp)
-    - [disablesoul.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#disablesoulsp)
-    - [teamcatch.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#teamcatchsp)
-- [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#see-also)
+> ## Contents
+> - [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#purpose)
+> - [Miscellaneous Plugins](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins)
+>     - [changelevel.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#changelevelsp)
+>     - [chat-adverts.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#chat-advertssp)
+>     - [disablesoul.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#disablesoulsp)
+>     - [teamcatch.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#teamcatchsp)
+> - [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#see-also)
 
 ## Miscellaneous Plugins
 ### [changelevel.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/changelevel.sp)
