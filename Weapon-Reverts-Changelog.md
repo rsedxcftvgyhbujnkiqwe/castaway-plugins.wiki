@@ -24,6 +24,13 @@
 
 ## Changelog
 
+### July 29, 2025
+- **Updated reverted Short Circuit to use a destruction blacklist.**
+  - Now it destroys all projectiles except syringes, Righteous Bison/Pomson 6000 energy beams, grappling hooks and spell projectiles. In a nutshell, anything that Pyro can reflect should also be destroyed by the Short Circuit.
+- **Fixed a plugin startup issue when using the plugin with memory patches disabled.**
+- **Reverted Special Delivery item set now allows the Unarmed Combat and Festive Holy Mackerel melee weapons.**
+- **Updated Polish translation.**
+
 ### July 25, 2025
 - **Added Rocket Jumper revert variants.**
 	- *Release Rocket Jumper*
