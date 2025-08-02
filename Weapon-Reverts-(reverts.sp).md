@@ -7,6 +7,8 @@
 
 This plugin is the main feature of this repo. It features weapon reverts to various eras, in hopes of getting weapons in their most fun state.
 
+The reverts.sp SourceMod plugin is a heavily modified version of Bakugo's [weapon reverts plugin](https://github.com/bakugo/sourcemod-plugins) [(Original AlliedModders thread)](https://forums.alliedmods.net/showthread.php?t=327281), featuring lots of new reverts and different core plugin functionality. In order to add onto it, random had occasionally taken some code from [NotnHeavy's Pre-Gun Mettle Reverts plugin](https://web.archive.org/web/20220327044252/https://old.reddit.com/r/tf2/comments/tordss/notnheavys_pregun_mettle_weapon_reverts_before/) [(Archived AlliedModders Thread)](https://web.archive.org/web/20240616023807/https://forums.alliedmods.net/showthread.php?p=2775250). It has since been [deleted from Github (Archived GitHub page)](https://web.archive.org/web/20241224145643/https://github.com/NotnHeavy/TF2-Pre-Gun-Mettle-Reverts), however a copy of the code can be found unmodified in the scripting/legacy directory, and the gamedata in gamedata/legacy. Members of the castaway.tf community have also made various contributions to the plugin in it's current state.
+
 By default all reverts are on, but they can be toggled off using cvars (see below).
 
 Additionally, certain weapons have different variants for reverting to different time periods. This is also controlled with cvars.
@@ -270,3 +272,12 @@ if (
 - [Weapon Reverts Plugin Changelog](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
 - [Server Config Presets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets) - A guide on using preset weapon revert config files for toggling which weapon reverts you want on your own server as well as a template for creating your weapon reverts config
 - [Weapon Reverts List & Other Cvars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List) - Full detailed list of all weapon reverts available in the plugin, as well as linked historical references for each weapon.
+
+### External links
+#### Bakugo's Weapon Reverts Plugin Links
+- [GitHub Page](https://github.com/bakugo/sourcemod-plugins)
+- [AlliedModders Forum Thread](https://forums.alliedmods.net/showthread.php?t=327281)
+#### NotnHeavy's Pre-Gun Mettle Reverts Plugin Links
+- [Archived GitHub page](https://web.archive.org/web/20241224145643/https://github.com/NotnHeavy/TF2-Pre-Gun-Mettle-Reverts)
+- [Archived AlliedModders Thread](https://web.archive.org/web/20240616023807/https://forums.alliedmods.net/showthread.php?p=2775250)
+- [Archived Reddit info page](https://web.archive.org/web/20220327044252/https://old.reddit.com/r/tf2/comments/tordss/notnheavys_pregun_mettle_weapon_reverts_before/)
