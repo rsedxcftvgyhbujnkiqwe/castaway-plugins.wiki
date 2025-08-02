@@ -7,6 +7,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2025**
+> * [August 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#august-1-2025)
 > * [July 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#july-1-2025)
 > * [June 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#june-2-2025)
 > * [May 2025](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#may-1-2025)
@@ -23,6 +24,16 @@
 > **[See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#see-also)**
 
 ## Changelog
+
+### August 1, 2025
+- **Fixed a bug with the reverted Air Strike where the rocket blast radius became 0.**
+- **Added pre-Love & War Wrangler variant**
+	- *Pre-Love & War Wrangler*
+		- Fully repair and refill while shield is up
+		- Sentry active in 1 second on death
+		- No damage falloff beyond scan range
+		- Damage based on the Engineer's position, not the Sentry Gun.
+- **Updated localization files**
 
 ### July 29, 2025
 - **Updated reverted Short Circuit to use a destruction blacklist.**
