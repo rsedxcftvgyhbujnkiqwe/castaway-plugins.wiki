@@ -681,7 +681,7 @@ The game would crash as soon as any heavy started firing, due to issues with sig
 First, we need to update the signature.
 Let's go into memorypatch_reverts.txt and have a look at the `OnSwingHit` function:
 
-```json
+```
 "CTFWeaponBaseMelee::OnSwingHit"
       {
         "library" "server"
@@ -710,7 +710,7 @@ Notice how a small `b` was added to the end, this stands for "Boolean" (remember
 you might see something else entirely).
 Update the "linux" signature accordingly, so we have this now:
 
-```json
+```
 "CTFWeaponBaseMelee::OnSwingHit"
       {
         "library" "server"
@@ -726,7 +726,7 @@ having used makesig.py, you got this new signature (fictional scenario by ChatGP
 
 Update the "windows" signature accordingly, so we have this now:
 
-```json
+```
 "CTFWeaponBaseMelee::OnSwingHit"
       {
         "library" "server"
@@ -740,11 +740,161 @@ You have now updated the signatures for the `OnSwingHit` function. Good job!
 
 ### Finding and updating the offset.
 
-Image here ("hover to see offset") to be used in guide:
+Now that we have done the first of making sure Sourcescramble can find `OnSwingHit`,
+we now need to update the offsets for all our patches.
+We are now going to continue on our fictional scenario.
+
+Since `OnSwingHit` has had code added to it, the offsets for everything will shift.
+But most importantly, the bytes of our `verify` and `patch` fields are likely
+to stay the same as long no significant changes were made.
+It's important to know that a compiler can decide (depending on arch and optimization flags, i.e Linux or Windows)
+on several different ways to accomplish the same task as written by the programmer in the higher level language
+(Yes, even c++ is a higher level language compared to machine code).
+
+This means something like `if (a == true) {b = 10;}` can express itself in different ways.
+It will often be very consistent (which is a reason why often you only need to update the signature, and sometimes also the offset and
+you can be fine with that).
+
+A random fictional scenario of c++ code:
+
+#### Before code change
+```cpp
+void MyFunction(bool doDebug, int* b)
+{
+    *b = 10;
+}
+```
+#### After code change
+```cpp
+void MyFunction(bool doDebug, int* b)
+{
+    if (doDebug == true)
+    {
+        *b = 10;
+        print("b is now 10");
+    }
+    else
+    {
+        *b = 10;
+    }
+}
+```
+
+The compiler could perhaps turn it into this (random unrelated hexadecimal added for padding):
+
+#### Before code change (in machine code).
+```asm
+00401000  8B 44 24 04           mov     eax, [esp+4]         
+00401004  8B 4C 24 08           mov     ecx, [esp+8]      
+00401008  90                    nop                          
+00401009  C7 01 0A 00 00 00     mov     dword ptr [ecx], 0Ah
+0040100F  90                    nop
+00401010  C3                    ret
+00401011  8D 64 24 00           lea     esp, [esp]          
+```
+#### After code change (in machine code).
+```asm
+00401000  8B 44 24 04           mov     eax, [esp+4]         
+00401004  8B 4C 24 08           mov     ecx, [esp+8]         
+00401008  85 D2                 test    edx, edx             
+0040100A  74 0A                 je      00401016             
+0040100C  68 2A 2A 2A 2A        push    offset aBIsNow10     
+00401011  E8 2A 2A 2A 2A        call    print
+00401016  83 C4 04              add     esp, 4               
+00401019  C7 01 0A 00 00 00     mov     dword ptr [ecx], 0Ah 
+0040101F  90                    nop
+00401020  C3                    ret
+00401021  8D 64 24 00           lea     esp, [esp]          
+```
+
+Our goal, is to find the part where 10 is used and patch it so it uses 15 instead.
+
+Looking at the machine code, we need to look at the context of the OPcodes to understand
+what are values.
+
+That `mov    dword ptr [ecx], 0Ah` looks interesting, it's copying a hex into 
+the register ecx.
+Examing the hex, we find out it represents the value 10.
+
+Case closed, simply get the offset of 00401019, and 
+change `C7 01 0A 00 00 00` to `C7 01 0F 00 00 00`.
+
+How do you get the offset in ghidra then?
 
 ![Hover mouse over a address in Ghidra's "Listing" view to see Function Offset](https://github.com/user-attachments/assets/d7d11685-c9c9-48b5-9ecb-edf0b8c2e725)
 
-### Updating the 
+It's that easy. 
+
+But if you are unlucky, the compiler might also have decided to change the way it was compiled.
+Like mentioned earlier, this can be due to a flag change, optimization or whatever or merely changing a tiny piece of code.
+
+#### After code change (in machine code) and optimizer used a different method.
+```
+00401000  8B 44 24 04           mov     eax, [esp+4]         
+00401004  8B 4C 24 08           mov     ecx, [esp+8]         
+00401008  85 D2                 test    edx, edx             
+0040100A  74 0A                 je      00401016             
+0040100C  68 2A 2A 2A 2A        push    offset aBIsNow10     
+00401011  E8 2A 2A 2A 2A        call    print
+00401016  83 C4 04              add     esp, 4               
+00401019  B8 0A 00 00 00        mov     eax, 0Ah             
+0040101E  89 01                 mov     [ecx], eax
+00401020  C3                    ret
+00401021  8D 64 24 00           lea     esp, [esp]           
+```
+
+This time, the b = 10 thing is turned into something that is stored for later usage.
+It's up to you to do detective work (ChatGPT and other AI is great to get started besides conventional learning of assembly,
+as a sidenote, lots of this memorypatch work and guide is done with AI)
+to learn to understand stuff.
+
+Since we know that we are looking for the value 10, you can examine the
+machine code again, and again notice that 0Ah shows up, but now it's a 5 byte
+operation instead of a 6 byte operation.
+
+These were very simple examples constructed by AI and does not represent the full reality.
+But it should be enough to get you into the mindset.
+
+### Now it's getting real.
+
+
+Now let's observe The Disciplinary Action revert in `memorypatch_reverts.txt`:
+
+```
+        // ╔══════════════════════════════════════════════╗
+        // ║                   Soldier                    ║
+        // ╚══════════════════════════════════════════════╝
+
+        // ================================================
+        //  Disciplinary Action speed buff to allies 
+        //  for 3 seconds instead of 2 seconds.
+
+        "CTFWeaponBaseMelee::OnSwingHit_2fTO3fOnAllySpeedBuff"
+        {
+          "signature" "CTFWeaponBaseMelee::OnSwingHit"
+          "linux"
+          {
+            "offset"    "941"
+            "verify"    "\x68\x00\x00\x00\x40" // PUSH 2.0f
+            "patch"     "\x68\x00\x00\x40\x40" // PUSH 3.0f
+          }
+          "windows"
+          {
+            "offset"    "1049"
+            "verify"    "\xD9\x05\x2A\x2A\x2A\x2A" // FLD instruction, address wildcarded.
+            "patch"     "\xD9\x05\x00\x00\x00\x00" // FLD instruction, 00 x4 to prep for setup later in reverts.sp
+          }
+        }
+```
+
+This is a real memorypatch that also uses something called "Address-of-natives" from
+sourcescramble. This is neccesary because it's impossible to know beforehand what
+the addresses of different things are, we need to get them dynamically.
+
+Start by searching close to the already mentioned offsets in the gamedata file, and look for
+those bytes in the `verify` section.
+
+
 
 ## See also
 * [Weapon Reverts Plugin Changelog](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
