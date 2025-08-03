@@ -6,27 +6,27 @@ Feedback: Eric Zhang, random
 
 > ## Contents
 > * [How to Find Function signatures (Windows) using Ghidra](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#how-to-find-function-signatures-windows-using-ghidra>)
-> 	* [Setting up](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#setting-up)
-> 	* [A quick look at CodeBrowser](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#a-quick-look-at-codebrowser)
-> 	* [How to find a function](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#how-to-find-a-function)
-> 	* [What to do when you find a function](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#what-to-do-when-you-find-a-function)
+>   * [Setting up](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#setting-up)
+>   * [A quick look at CodeBrowser](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#a-quick-look-at-codebrowser)
+>   * [How to find a function](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#how-to-find-a-function)
+>   * [What to do when you find a function](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#what-to-do-when-you-find-a-function)
 > * [Functions involved in MemoryPatch Weapon Reverts for Castaway.tf .](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#functions-involved-in-memorypatch-weapon-reverts-for-castawaytf-)
-> 	* [CTFMinigun::GetProjectileDamage](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfminigungetprojectiledamage)
-> 	* [CTFMinigun::GetWeaponSpread](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfminigungetweaponspread)
-> 	* [CTFPlayer::ApplyPunchImpulseX](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfplayerapplypunchimpulsex)
-> 	* [CTFProjectile_BallOfFire::Burn](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfprojectile_balloffireburn)
-> 	* [CTFWeaponBaseMelee::OnSwingHit](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfweaponbasemeleeonswinghit)
-> 	* [CTFGameRules::PlayerMayCapturePoint](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfgamerulesplayermaycapturepoint)
-> 	* [CObjectSentrygun::OnWrenchHit](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#cobjectsentrygunonwrenchhit)
-> 	* [CTFLunchBox::ApplyBiteEffects](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctflunchboxapplybiteeffects)
-> 	* [CTFProjectile_Arrow::BuildingHealingArrow](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfprojectile_arrowbuildinghealingarrow)
-> 	* [CBaseMultiplayerPlayer::AwardAchievement](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#cbasemultiplayerplayerawardachievement)
+>   * [CTFMinigun::GetProjectileDamage](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfminigungetprojectiledamage)
+>   * [CTFMinigun::GetWeaponSpread](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfminigungetweaponspread)
+>   * [CTFPlayer::ApplyPunchImpulseX](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfplayerapplypunchimpulsex)
+>   * [CTFProjectile_BallOfFire::Burn](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfprojectile_balloffireburn)
+>   * [CTFWeaponBaseMelee::OnSwingHit](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfweaponbasemeleeonswinghit)
+>   * [CTFGameRules::PlayerMayCapturePoint](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfgamerulesplayermaycapturepoint)
+>   * [CObjectSentrygun::OnWrenchHit](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#cobjectsentrygunonwrenchhit)
+>   * [CTFLunchBox::ApplyBiteEffects](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctflunchboxapplybiteeffects)
+>   * [CTFProjectile_Arrow::BuildingHealingArrow](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#ctfprojectile_arrowbuildinghealingarrow)
+>   * [CBaseMultiplayerPlayer::AwardAchievement](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#cbasemultiplayerplayerawardachievement)
 > * [Preparing to make it easier to decode the mess in Decompile Window](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#preparing-to-make-it-easier-to-decode-the-mess-in-decompile-window)
-> 	* [Functions that are good to have to make it easier to read the Decompile Window](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#functions-that-are-good-to-have-to-make-it-easier-to-read-the-decompile-window)
-> 	* [Vars that are good to have to make it easier to read the Decompile Window](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#vars-that-are-good-to-have-to-make-it-easier-to-read-the-decompile-window)
+>   * [Functions that are good to have to make it easier to read the Decompile Window](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#functions-that-are-good-to-have-to-make-it-easier-to-read-the-decompile-window)
+>   * [Vars that are good to have to make it easier to read the Decompile Window](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#vars-that-are-good-to-have-to-make-it-easier-to-read-the-decompile-window)
 > * [makesig.py - the wonder tool that builds signatures for you.](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#makesigpy---the-wonder-tool-that-builds-signatures-for-you)
-> 	* [Speeding up makesig.py usage (optional)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#speeding-up-makesigpy-usage-optional)
-> 	* [Using makesig.py](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#using-makesigpy)
+>   * [Speeding up makesig.py usage (optional)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#speeding-up-makesigpy-usage-optional)
+>   * [Using makesig.py](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#using-makesigpy)
 > * [How to update signatures and offsets (UNDER CONSTRUCTION)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#how-to-update-signatures-and-offsets)
 > * [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Guide:-Updating-and-working-with-MemoryPatch-WeaponReverts-(UNDER-CONSTRUCTION!)#See-also)
 
@@ -645,9 +645,106 @@ Signature for CTFWeaponBaseGun::GetProjectileDamage
 \x55\x8B\xEC\x83\xEC\x1C\x53\x56\x8B\xD9\x57\x89\x5D
 ```
 
-# How to update signatures and offsets
+# How to update signatures and offsets (UNDER CONSTRUCTION AND WILL CHANGE OFTEN)
 
-UNDER CONSTRUCTION
+You have learned how to find functions, you have learned to find their signatures.
+But now it's time to actually start using this knowledge!
+
+## How to update the gamedata files.
+
+We will need to consider two files in `tf/addons/sourcemod/gamedata/`:
+
+* reverts.txt - This is the primary gamedata file for the Castaway.tf Weapon Reverts Plugin
+  it should NOT be added to for the purposes of memorypatching, you may only add to/update the signatures in there
+  for the purposes of Dhooks etc, which is outside of the scope of this guide. But of course if you notice that shit breaks,
+  you should try to find the new signatures and update it.
+* memorypatch_reverts.txt - This is the primary gamedata file for all memorypatches in the Castaway.tf Weapon Reverts plugin.
+  This is where you want to add to or update signatures when working with memorypatching. 
+  This is also where you update offsets for the patches.
+
+### Updating the signatures
+
+In order to have something to work with, we will work with a fictional scenario:
+
+Valve has added a boolean parameter to the OnSwingHit function.
+This will absolutely cause a neccesity for a signature update (sometimes simply changing code early enough inside of a function or a different compiler flag is enough).
+Signatures have likely changed.
+This has also changed the offsets for a couple of things related to the memorypatch reverts.
+
+Now normally, sourcemod should throw a absolute fit and refuse to load reverts.sp and
+you should get a message from the offending patch thanks to `ValidateAndNullCheck` (which uses sourcescramble's `validate` function combined with a nullcheck).
+But very very rarely things might slip trough and neither sourcemod or sourcescramble will complain, but you will get
+strange bugs or a crash later on. 
+Some random trivia that supports this: When the author was developing the minigun nerf revert (to remove the 1 second penalty to accuracy and damage).
+The game would crash as soon as any heavy started firing, due to issues with signatures and offsets.
+
+First, we need to update the signature.
+Let's go into memorypatch_reverts.txt and have a look at the `OnSwingHit` function:
+
+```json
+"CTFWeaponBaseMelee::OnSwingHit"
+      {
+        "library" "server"
+        "windows" "\x55\x8B\xEC\x81\xEC\x50\x01\x00\x00\x53\x56\x57"
+        "linux"   "@_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTrace"
+      }
+```
+
+In 99.99.....∞ % of cases, you never need to update the symbol for Linux, once found, the
+only three (known) times it needs to update are:
+
+* If the name of the function is changed.
+* If a parameter is added or removed from the function.
+* If (however unlikely) the symbol stops working and you need to input a hexadecimal signature
+  like is needed on Windows. This is extremly rare, but still possible so keep it in mind.
+
+In our fictional scenario, a simple boolean parameter was added to the function, so you will
+need to update both Linux and Windows signatures.
+
+Start by filtering for functions (something you should have learned in the earlier section)
+and try inputting "OnSwingHit".
+After some time, you should now see 
+`_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTraceb`
+
+Notice how a small `b` was added to the end, this stands for "Boolean" (remember this is a fictional scenario,
+you might see something else entirely).
+Update the "linux" signature accordingly, so we have this now:
+
+```json
+"CTFWeaponBaseMelee::OnSwingHit"
+      {
+        "library" "server"
+        "windows" "\x55\x8B\xEC\x81\xEC\x50\x01\x00\x00\x53\x56\x57"
+        "linux"   "@_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTraceb"
+      }
+```
+
+Now, let's deal with Windows.
+After you having found the OnSwingHit in Windows on the new .dll and
+having used makesig.py, you got this new signature (fictional scenario by ChatGPT where the bool is used somewhere in the function):
+`\x55\x8B\xEC\x81\xEC\x50\x01\x00\x00\x53\x56\x57\x0F\xB6\x45\x0C\x85\xC0\x74\x2A`
+
+Update the "windows" signature accordingly, so we have this now:
+
+```json
+"CTFWeaponBaseMelee::OnSwingHit"
+      {
+        "library" "server"
+        "windows" "\x55\x8B\xEC\x81\xEC\x50\x01\x00\x00\x53\x56\x57\x0F\xB6\x45\x0C\x85\xC0\x74\x2A"
+        "linux"   "@_ZN18CTFWeaponBaseMelee10OnSwingHitER10CGameTraceb"
+      }
+```
+
+You have now updated the signatures for the `OnSwingHit` function. Good job!
+
+
+### Finding and updating the offset.
+
+Image here ("hover to see offset") to be used in guide:
+
+![Hover mouse over a address in Ghidra's "Listing" view to see Function Offset](https://github.com/user-attachments/assets/d7d11685-c9c9-48b5-9ecb-edf0b8c2e725)
+
+### Updating the 
 
 ## See also
 * [Weapon Reverts Plugin Changelog](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
