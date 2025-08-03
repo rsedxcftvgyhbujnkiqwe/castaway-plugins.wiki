@@ -890,9 +890,34 @@ Now let's observe The Disciplinary Action revert in `memorypatch_reverts.txt`:
 This is a real memorypatch that also uses something called "Address-of-natives" from
 sourcescramble. This is neccesary because it's impossible to know beforehand what
 the addresses of different things are, we need to get them dynamically.
+This is because the Windows compile does not directly PUSH the value needed, instead
+it loads the float from memory.
 
-Start by searching close to the already mentioned offsets in the gamedata file, and look for
-those bytes in the `verify` section.
+Please consult the reverts.sp file to see how a Address of Natives is done.
+
+This is why when the `patch` is made in these situations, we simple patch it to be 4 `00`
+because we will manually patch in the correct address of our own float variable
+in Sourcemod during runtime, as it's only during runtime that addresses of functions, memory etc is "fixed".
+
+Unless destroyed during runtime, which also happens, the compilers tend to put often used floats into one
+memory address to be used several times by many functions and these are unlikely to be destroyed, unfortanly they are also often outside of the +-2gb range limits, which is where address of natives becomes usefull, you can see this happening by doing a memory search in ghidra for a float such as 2.0.
+
+For Linux when it comes to OnSwingHit as of the 13th may 2025 update, the compiler just makes a simple push.
+By taking the bytes from the `verify` in the `linux` section, we can do a memory search:
+
+![Searching for PUSH 2.0f in OnSwingHit](https://github.com/user-attachments/assets/efef1fe3-820c-4134-a161-271849086c3b)
+
+This gives us a single result (there might be more depending on what you are working on, so make
+use of the `Decompiler` view for the context in c++ psuedo code).
+
+Clicking it takes us to this:
+
+```
+        00e0a5fd 68 00 00        PUSH       DAT_40000000
+                 00 40
+```
+
+And now simply hover the mouse over the address, and boom you got your offset.
 
 
 
