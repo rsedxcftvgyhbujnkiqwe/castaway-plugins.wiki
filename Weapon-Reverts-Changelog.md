@@ -25,10 +25,10 @@
 
 ## Changelog
 
-_**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] applied to both.**_
+_**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
 ### August 5, 2025
-- **[Plugin] Historical Pomson 6000 variants should now uses the old historical damage formula/mechanics.**
+- **[Plugin] Historical Pomson 6000 variants now uses the old historical damage formula/mechanics.**
 
 ### August 1, 2025
 - **Fixed a bug with the reverted Air Strike where the rocket blast radius became 0.**
