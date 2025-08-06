@@ -25,7 +25,7 @@ This plugin simply disables Halloween souls. You should probably disable this pl
 This corrects the unassigned/spectate glitch when players join a team simultaneously. Sometimes, players would get stuck in spectator mode even if they try to join a team, which this plugin fixes.
 
 ### [webshortcuts.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/webshortcuts.sp)
-This is an [extremely old plugin from 2009](https://forums.alliedmods.net/showthread.php?t=58668) which somehow still works. Basically, it allows users to open up a web page using the in-game browser whenever `cl_disablehtmlmotd` is set to 0. From the plugin author: "This plugin allows players to access certain websites specified by the server administrator through a keyword or chat trigger. This plugin acts much like Mani's webshortcutlist.txt, with the main difference being the ability to specify a title for the VGUI panel."
+This is an [extremely old plugin from 2007](https://forums.alliedmods.net/showthread.php?t=58668) which somehow still works. Basically, it allows users to open up a web page using the in-game browser whenever `cl_disablehtmlmotd` is set to 0. From the plugin author: "This plugin allows players to access certain websites specified by the server administrator through a keyword or chat trigger. This plugin acts much like Mani's webshortcutlist.txt, with the main difference being the ability to specify a title for the VGUI panel."
 
 ## See also
 - [Castaway Server CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars)
