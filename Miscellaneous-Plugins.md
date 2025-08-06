@@ -8,7 +8,7 @@ This page are for simple plugins that do not really need their own dedicated Wik
 >     - [chat-adverts.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#chat-advertssp)
 >     - [disablesoul.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#disablesoulsp)
 >     - [teamcatch.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#teamcatchsp)
->     - [teamcatch.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#webshortcutssp)
+>     - [webshortcuts.sp](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#webshortcutssp)
 > - [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins#see-also)
 
 ## Miscellaneous Plugins
