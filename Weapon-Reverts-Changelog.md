@@ -30,7 +30,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
 ### August 9, 2025
 - **[Plugin/Server] Reverted Shortstop changes:**
   - Moved shove removal code to DHook, should fix any issues caused by previous method
-  - Alt-fire shove for reverted Shortstop is now toggleable via cvar (disabled by default) instead of revert variants
+  - Alt-fire shove for reverted Shortstop is now toggleable via cvar (`sm_reverts__enable_shortstop_shove`, disabled by default) instead of revert variants
 - **Reverted Chargin' Targe and Tide Turner descriptions now list that they can only deal bash damage at 60% depleted (near end-of-charge).**
 - **[Plugin] Added following revert variants:**
   - Pre-Blue Moon Axtinguisher
