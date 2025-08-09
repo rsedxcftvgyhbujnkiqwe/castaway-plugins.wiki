@@ -4,9 +4,9 @@
 This plugin serves as a generic solution to the problem of wanting to send occasional informational messages in chat based on a timer. It uses a config file which utilized crontab syntax to print messages on custom timers. This prevents needing to make complicated one-off solutions for time-based info messages, as it can all be handled in the config.
 
 > ### Contents
-> * [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat-adverts.sp)#purpose)
-> * [Config Structure](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat-adverts.sp)#config-structure)
-> * [Internal Limits](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat-adverts.sp)#internal-limits)
+> * [Purpose](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat%E2%80%90adverts.sp)#purpose)
+> * [Config Structure](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat%E2%80%90adverts.sp)#config-structure)
+> * [Internal Limits](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat%E2%80%90adverts.sp)#internal-limits)
 
 ## Config Structure
 ### CustomColors
