@@ -9,6 +9,9 @@ This plugin serves as a generic solution to the problem of wanting to send occas
 > * [Internal Limits](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat%E2%80%90adverts.sp)#internal-limits)
 
 ## Config Structure
+A sample configuration file can be found [here](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/configs/chatadverts.cfg), and the configuration file used by Castaway can be found [here](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/configs/castaway_chatadverts.cfg).
+
+You can use the sample configuration file to build your own config. The file should be placed in `addons/sourcemod/configs/chatadverts.cfg`.
 ### CustomColors
 The `CustomColors` block allows you to define colors for morecolors so that you can use them in your messages.
 ```
