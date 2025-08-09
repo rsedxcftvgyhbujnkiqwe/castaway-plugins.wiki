@@ -6,6 +6,7 @@
 - [Castaway Server CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars)
 - [Old Quickplay Public Server Console Commands](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Old-Quickplay-Public-Server-Console-Commands)
 - _[Castaway Server Mapcycle (external link)](https://castaway.tf/tf/mapcycle.txt)_
+- [Chat Adverts (chat-adverts.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat%E2%80%90adverts.sp)>)
 - [Force Stalemate (forcestalemate.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)>)
 - [Votescramble (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Votescramble-Plugin)
 - [Nativevotes (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Nativevotes-Plugin)
