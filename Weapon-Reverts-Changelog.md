@@ -27,6 +27,12 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### August 10, 2025
+- **[Plugin/Server] Reverted pre-Jungle Inferno Atomizer now shows purple smoke on both double and triple jumps for historical accuracy.**
+  - Purple smoke was added to the revert when the pre-Blue Moon Atomizer variant was added.
+- **[Plugin] Reverted Brass Beast/Natascha no longer resist vanilla Enforcer.**
+- **Updated localization files**
+
 ### August 9, 2025
 - **[Plugin/Server] Reverted Shortstop changes:**
   - Moved shove removal code to DHook, should fix any issues caused by previous method
