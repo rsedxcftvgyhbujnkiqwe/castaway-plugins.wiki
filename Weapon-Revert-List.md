@@ -24,7 +24,7 @@
 | Pre-Tough Break weapon switch speeds  | sm_reverts\_\_pre_toughbreak_switch    | 0                 | Use pre-toughbreak weapon switch time (0.67 sec instead of 0.5 sec)                         | [Wiki](https://wiki.teamfortress.com/wiki/Tough_Break_Update#Tweaked_Classes)                                                  |
 | Pre-Jungle Inferno fall damage sounds | sm_reverts\_\_old_falldmg_sfx          | 1                 | Enable old (pre-inferno) fall damage sound (old bone crunch, no hurt voicelines)            | [Wiki Pre-Inferno Rocket Jumper Video, listen to the fall damage sound](https://youtu.be/j5l9oKpan2w?si=21oFJySFJlQdRmYa&t=20) |
 | Disable loadout changes information   | sm_reverts\_\_no_reverts_info_on_spawn | 0                 | Disable loadout change reverts info by default                                              | n/a                                                                                                                            |
-| Enable shove for reverted Shortsop    | sm_reverts\_\_enable_shortstop_shove   | 0                 | Enable alt-fire shove for reverted Shortstop                                                | n/a                                                                                                                            |
+| Enable shove for reverted Shortstop    | sm_reverts\_\_enable_shortstop_shove   | 0                 | Enable alt-fire shove for reverted Shortstop                                                | n/a                                                                                                                            |
 
 ## Weapon Reverts List
 
