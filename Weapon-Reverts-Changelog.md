@@ -27,6 +27,10 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### August 13, 2025
+- **Reverted Dead Ringer ("old-style", pre-GM and post-release variants) no longer plays the speed boost sound or shows the "ubered" visual effect when under feigning buffs (90% damage resistance and no cloak flickering).**
+  - The speed boost sound might still play sometimes but shouldn't in the majority of cases.
+
 ### August 10, 2025
 - **[Plugin/Server] Reverted pre-Jungle Inferno Atomizer now shows purple smoke on both double and triple jumps for historical accuracy.**
   - Purple smoke was first added to the revert when the pre-Blue Moon Atomizer variant was added, and only showed on triple jumps.
