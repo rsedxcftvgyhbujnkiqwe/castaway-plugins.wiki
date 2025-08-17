@@ -29,6 +29,7 @@ All plugins within this repository are free to use and modify as you wish. Contr
 - [Server Config Presets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets)
 - [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
 - _[Castaway Weapon Reverts Info (external link)](https://castaway.tf/reverts.html)_
+- [Mann vs. Machine Weapon Reverts (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-in-Mann-vs.-Machine-(MvM))
 
 ## Guides
 
