@@ -27,6 +27,11 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### August 16, 2025
+- **[Plugin/Server] Added Amputator and Concheror reverts**
+  - Amputator - Reverted to pre-toughbreak, regenerates +3 HP/s flat when active regardless if user recently took damage
+  - Concheror - Reverted to pre-toughbreak, regenerates +2 HP/s flat regardless if user recently took damage
+
 ### August 13, 2025
 - **Reverted Dead Ringer ("old-style", pre-GM and post-release variants) changes:**
   - No longer plays the speed boost sound or shows the "ubered" visual effect when under feigning buffs (90% damage resistance and no cloak flickering).
