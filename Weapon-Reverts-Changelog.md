@@ -27,6 +27,16 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### August 17, 2025
+- **[Plugin] Rescue Ranger revert is now available when using the patchless version of the reverts plugin.**
+- **[Plugin] Added pre-Jungle Inferno Rescue Ranger variant**
+  - Rescue Ranger - Reverted to pre-inferno, no metal cost for healing buildings
+- **Fixed a bug where the healing amount displayed was negative when healing buildings with reverted Rescue Ranger**
+- **Fixed the reverted Rescue Ranger fully healing un-reverted wrangled sentries**
+- **Fixed the vanilla Rescue Ranger not fully healing reverted wrangled sentries**
+- **[Plugin] Fixed vanilla Half-Zatoichi not having increased range when swords revert is enabled**
+- **Updated localization files**
+
 ### August 16, 2025
 - **[Plugin/Server] Added Amputator and Concheror reverts**
   - Amputator - Reverted to pre-toughbreak, regenerates +3 HP/s flat when active regardless if user recently took damage
