@@ -14,6 +14,7 @@
 
 ## Weapon Reverts Plugin
 
+- [Installation (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin)
 - [CHANGELOG](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)
 - [Introduction to Weapon Reverts Plugin](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-(reverts.sp)>)
 - **[Weapon Reverts List & Other Cvars](Weapon-Revert-List)**
