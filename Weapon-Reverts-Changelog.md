@@ -30,6 +30,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
 ### August 22, 2025
 - **[Plugin/Server] Added Eureka Effect revert, which simply resupplies the player when teleporting to spawn.**
   - This is not historically accurate, as it simply reverts a change from the [August 27, 2015 patch](https://wiki.teamfortress.com/wiki/August_27,_2015_Patch), which also removed the resupplying upon teleporting to spawn.
+    - *August 27, 2015 Patch*
     - *Fixed the Engineer losing revenge Crits and picked-up weapons after using the Eureka Effect to teleport back to base.*
     - *[Undocumented] As a result of the revenge Crits fix, the Eureka Effect no longer replenishes health and ammunition. Effects such as fire, Jarate, Mad Milk, etc. are no longer removed.*
 - **[Plugin/Server] Shield bash damage with reverted Demoman shields is now historically accurate.**
