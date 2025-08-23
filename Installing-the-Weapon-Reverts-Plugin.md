@@ -11,6 +11,7 @@ Page under construction
 > - [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#see-also)
 
 ## Needed Files
+- 32 bit server/sourcemod - 64 bit not currently supported
 - TF2Items: https://forums.alliedmods.net/forumdisplay.php?f=146
 - TF2Attributes: https://github.com/FlaminSarge/tf2attributes
 - TFUtils: https://github.com/nosoop/SM-TFUtils
@@ -35,6 +36,10 @@ Page under construction
 https://youtu.be/QF7urRJIgrE
 
 ### Compiling
+#### Pre-compiled
+- See Actions page, click the latest workflow (topmost), go to Artifacts, download either 1.12 or 1.13 depending on what SourceMod version you have.
+
+#### Manual compiling
 - For the Castaway version, you will need to manually compile the reverts.sp file into reverts.smx using the built-in SourceMod compiler program. 
 	- You can compile plugins in Windows by pressing right-click in the Explorer and opening CMD, then typing "spcomp WIN32= reverts.sp". 
 	- For Linux, I am assuming you know how to do this.
