@@ -3,6 +3,12 @@
 Page under construction
 
 > ## Content
+> - [Needed files](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#needed-files)
+> - [Installation](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#installation)
+>	- [Source Dedicated Server](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#source-dedicated-server)
+>	- [MetaMod and SourceMod](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#metamod-and-sourcemod)
+>	- [Compiling](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#compiling)
+> - [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#see-also)
 
 ## Needed Files
 - TF2Items: https://forums.alliedmods.net/forumdisplay.php?f=146
