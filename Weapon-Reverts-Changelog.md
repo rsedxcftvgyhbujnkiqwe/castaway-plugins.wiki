@@ -30,7 +30,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
 
 
 ### September 1, 2025
-- **[Plugin] Added item flags feature where it disable some weapon reverts by default.**
+- **[Plugin] Some weapon reverts are now disabled by default.**
 - **[Plugin] Added Phlogistinator revert variants.**
 	- *Pyromania Phlogistinator (Variant 0)*
 		- Video reference: https://www.youtube.com/watch?v=D5Et9qhxDvQ
