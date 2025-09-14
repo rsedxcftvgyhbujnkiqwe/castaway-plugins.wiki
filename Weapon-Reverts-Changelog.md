@@ -28,6 +28,9 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### September 13, 2025
+- **[Plugin/Server] Short Circuit projectile destruction now ignores spawn room barriers. This makes clearing sticky traps with the reverted Short Circuit more effective.**
+- **[Plugin/Server] Fixed a bug where Heavies spun up with the reverted Brass Beast/Natascha were invulnerable to Sentry Gun fire.**
 
 ### September 1, 2025
 - **[Plugin] Some weapon reverts are now disabled by default.**
