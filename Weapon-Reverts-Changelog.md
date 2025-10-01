@@ -48,7 +48,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
     - Pre-Blue Moon: Now has the Jarate icon when scoped in and proper teammate extinguishing.
     - Release: Now uses proper random-crit rampup and random crits obey the server's setting.
   - Reverted Razorback now has the entity removed when backstabbed. This is basically how the old Razorback functioned.
-  - Persian Persuader revert (pre-Tough Break) no longer can gain ammo from Dispensers.
+  - Persian Persuader revert (pre-Tough Break) can no longer gain ammo from Dispensers.
   - Major code cleanup!
 - **[Plugin] The option for the old (pre-Jungle Inferno) fall damage sound effects is now disabled by default.**
 - **[Plugin] Updated weapon descriptions.**
