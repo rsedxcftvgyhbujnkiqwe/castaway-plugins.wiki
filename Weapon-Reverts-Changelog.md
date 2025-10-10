@@ -29,6 +29,11 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### October 10, 2025
+- **[Plugin] Added reverts for all Grenade Launchers (pre-Smissmas 2014), Iron Bomber (pre-2022) and Gunslinger (pre-Gun Mettle and release).**
+- **[Plugin] Minigun ramp-up and Wrangler reverts are now available patchless.**
+- **[Plugin] Refactored code for Stickybomb, Dead Ringer and Phlogistinator.**
+
 ### October 1, 2025
 - **[Plugin] Added reverts for all Flamethrowers (pre-Blue Moon) and Stickybomb Launchers (pre-Love & War).**
 - **[Server] Enabled reverts for Darwin's Danger Shield (release) and Phlogistinator (pre-Tough Break) on the Castaway.tf servers for a trial period.**
