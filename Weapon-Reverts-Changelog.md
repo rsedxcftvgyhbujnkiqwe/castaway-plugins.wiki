@@ -33,6 +33,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
 - **[Plugin] Added reverts for all Grenade Launchers (pre-Smissmas 2014), Iron Bomber (pre-2022) and Gunslinger (pre-Gun Mettle and release).**
 - **[Plugin] Minigun ramp-up and Wrangler reverts are now available patchless.**
 - **[Plugin] Refactored code for Stickybomb, Dead Ringer and Phlogistinator reverts.**
+- **[Plugin] Reverted Loch-n-Load's (pre-Smissmas 2014) +/- 15% random variance on damage has been moved to the Grenade Launcher revert and only applies when random damage spread is enabled.**
 
 ### October 1, 2025
 - **[Plugin] Added reverts for all Flamethrowers (pre-Blue Moon) and Stickybomb Launchers (pre-Love & War).**
