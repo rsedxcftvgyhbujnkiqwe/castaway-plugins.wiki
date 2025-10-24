@@ -30,9 +30,9 @@
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
 ### October 21, 2025
-- **[Server] Enabled Gunsligner revert for a trial period.**
-- **[Server] Re-enabled Short Circuit revert, kept Phlogistinator revert.**
-- **[Server] Disabled Darwin's Danger Shield revert.**
+- **[Server] Enabled Gunslinger revert (Pre-Gun Mettle) for a trial period.**
+- **[Server] Re-enabled Short Circuit revert (Pre-Gun Mettle), kept Phlogistinator revert (Pre-Tough Break).**
+- **[Server] Disabled Darwin's Danger Shield revert (release).**
 - **[Server] Enabled Sniper Rifle scope jump revert.**
 
 ### October 19, 2025
