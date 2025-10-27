@@ -27,7 +27,14 @@
 
 ## Changelog
 
-_**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
+_**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**
+
+### October 26, 2025
+- **[Plugin] Fixed pre-Gun Mettle Natascha inexplicably having spun-up damage resistance**
+- **[Plugin] Pre-MyM Short Circuit: Slowed firing interval to 0.67 s (from 0.5 s), shows particle effects when alt-fire hits a player**
+- **[Plugin] Grenade Launcher revert has hit location damage variance only on the vertical axis**
+- **[Plugin] Minor code refactoring**
+- **[Plugin] Updated localization files**
 
 ### October 21, 2025
 - **[Server] Enabled Gunslinger revert (Pre-Gun Mettle) for a trial period.**
