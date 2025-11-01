@@ -1,5 +1,5 @@
 # Castaway.tf Weapon Reverts Changelog
-[![Weapon Reverts Plugin](https://castaway.tf/images/revert_titlecard.png)](https://www.youtube.com/watch?v=HWenueVOXZ0)
+[![Weapon Reverts Plugin](https://github.com/user-attachments/assets/e010c79e-ebe2-41fb-838e-6398b9de5a6b)](https://www.youtube.com/watch?v=HWenueVOXZ0)
 
 > ## Contents
 > **Clicking on a month will jump to the earliest change log of that month.**
