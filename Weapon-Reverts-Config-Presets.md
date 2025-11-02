@@ -8,6 +8,8 @@ These preset configs are there to help server owners set up what kind of weapon 
 
 To use these weapon revert config files, simply copy these files to your server's tf/config folder, then choose a config file by typing `exec <config file name here>` (e.g. `exec reverts_bakugo_original.cfg`) in the console. If you do this method, do take note that the plugin will always reset and use the default reverts.cfg file. If you want the server to keep the config settings after every map change, copy the contents of your chosen config file into the `reverts.cfg` config folder so it automatically executes every time the server runs or changes maps.
 
+Note that if you want to change your server's default reverts.cfg, it is a good idea to check `tf/cfg/sourcemod` and delete `reverts.cfg` every time you change your defaults. If you don't do this, the old previous reverts.cfg settings will persist despite your changes.
+
 Make sure that whenever you toggle a weapon revert, it is good practice to run `changelevel <map>` to make sure the reverted weapons work properly, as well as prevent any potential bugs like the item descriptions not showing up properly. Some involved reverts might not work properly and might lag the server when changed.
 
 ## List of pre-made weapon revert configuration files
@@ -35,6 +37,9 @@ The directory contains premade cfgs that Castaway.tf uses, as well as other prem
 * **reverts_medium.cfg**
 	- Weapon reverts preset that 68% of all TF2 players would **likely** agree with (in my opinion, modify this as you wish).
 	- Ambassador and Sandman are reverted in this config. Pre-2017 players are likely to be fine with this config.
+	- See config file for the list of reverted weapons.
+* **reverts_high.cfg**
+	- An in-between of medium and powerful cfgs.
 	- See config file for the list of reverted weapons.
 * **reverts_powerful.cfg**
 	- Weapon reverts preset that 50% of all TF2 players would **likely** agree with (in my opinion, modify this as you wish).
