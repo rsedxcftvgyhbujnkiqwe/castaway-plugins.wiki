@@ -29,6 +29,12 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**
 
+### November 4, 2025
+- **[Plugin] Reworked Persian Persuader ammo conversion to health. Now activates crit boost from crit pumpkins as expected.**
+- **[Plugin] Reverted Beggar's Bazooka (release) cannot gain ammo from Dispensers at all.**
+- **[Plugin] Gunboats revert is now disabled by default.**
+- **[Plugin] Updated localization files**
+
 ### October 26, 2025
 - **[Plugin] Fixed pre-Gun Mettle Natascha inexplicably having spun-up damage resistance**
 - **[Plugin] Pre-MyM Short Circuit: Slowed firing interval to 0.67 s (from 0.5 s), shows particle effects when alt-fire hits a player**
