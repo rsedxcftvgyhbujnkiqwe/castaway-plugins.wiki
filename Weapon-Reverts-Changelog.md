@@ -29,6 +29,9 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**
 
+### November 12, 2025
+- **[Server] Re-enabled the pre-Gun Mettle Short Circuit revert on the servers.**
+
 ### November 10, 2025
 - **[Plugin] Added pre-JI Crusader's Crossbow revert (full uber gain on heal regardless if target recently took damage)**
 - **[Plugin] Added pre-May 2025 Thermal Thruster revert (bunny hop stomping)**
