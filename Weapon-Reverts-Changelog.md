@@ -35,7 +35,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
   - *Reverted to pre-Engineer Update, heal yourself by eating/throwing the Sandvich, can be eaten forever unless thrown which must then be recharged via resupply or health kits*
 - **[Plugin] Reverted Tomislav variants pre-Love&War have higher pitched weapon sounds**
   - Added a pre-Love&War variant
-    - *Reverted to pre-love&war, 10%% faster spinup, no accuracy bonus, 20% higher pitched weapon sounds*
+    - *Reverted to pre-love&war, 10% faster spinup, no accuracy bonus, 20% higher pitched weapon sounds*
   - Added a variant that only reverts the sound while keeping the vanilla stats
     - *Reverted only the firing sounds to pre-love&war, 20% higher pitched weapon sounds*
 - **[Plugin] Added pre-Jungle Inferno Direct Hit variant (now the base version)**
