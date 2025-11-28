@@ -44,7 +44,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
   - *Reverted to pre-toughbreak, sentry is active immediately after being unsapped*
 - **[Plugin] Added a mempatch-only ConVar that reverts cloak behaviour so spy can taunt and cloak (i.e old fence taunt cloak bug)**
 - **[Plugin] Various code improvements!**
-  - Cleaned up Ambassador code for the 2009 variants (no headshot cooldown, penetrates targets)
+  - Cleaned up code for the 2009 Ambassador variants (no headshot cooldown, penetrates targets)
   - Equalizer damage bonus is now applied via attribute, fixes modified damage not being applied against everything and prevents code duplication
   - Rewrote Buffalo Steak Sandvich movespeed modification. Release Steak now functions correctly on speed boosts and with Eviction Notice's speed boost.
   - Phlog revert no longer uses the taunt DHook and all condition-related code is handled in the TF2CondHooks OnAddCond forward.
