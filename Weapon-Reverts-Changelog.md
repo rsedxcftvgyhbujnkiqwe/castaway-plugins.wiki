@@ -53,7 +53,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
   - Phlog revert no longer uses the taunt DHook and all condition-related code is handled in the TF2CondHooks OnAddCond forward.
     - Post-Tough Break Phlogistinator's invuln and knockback immunity has the correct duration now.
   - Cleaned up code for Rescue Ranger revert
-- [Server] Enabled release Backburner revert (+50 HP, no airblast) on the Castaway.tf servers for a trial period.
+- **[Server] Enabled release Backburner revert (+50 HP, no airblast) on the Castaway.tf servers for a trial period.**
 
 ### November 20, 2025
 - **[Plugin/Server] Fixed Quick-Fix uber sound loop bug which was caused by the Phlogistinator revert.**
