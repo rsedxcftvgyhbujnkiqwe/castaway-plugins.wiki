@@ -30,6 +30,12 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### December 3, 2025
+- **[Plugin] Reworked B.A.S.E. Jumper revert**
+
+### December 2, 2025
+- **[Server] Re-enabled Concheror revert and disabled Short Circuit revert on the Castaway.tf servers.**
+
 ### November 27, 2025
 - **[Plugin/Server] Fixed Spy disguises not working properly which causes the disguised Spy to be in the reference pose. See this [issue](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/issues/27) for more information.**
 
