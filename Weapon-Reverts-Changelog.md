@@ -31,8 +31,13 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### December 7, 2025
+- **[Plugin] Added pre-2012 Sandvich revert variant**
+  - *Reverted to pre-2012, can heal self by throwing the Sandvich*
+- **[Plugin] Updated localization files**
+
 ### December 3, 2025
-- **[Plugin] Reworked B.A.S.E. Jumper revert**
+- **[Plugin] Reworked B.A.S.E. Jumper revert, see [this](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/pull/333) for more information**
 
 ### December 2, 2025
 - **[Server] Re-enabled Concheror revert and disabled Short Circuit revert on the Castaway.tf servers.**
