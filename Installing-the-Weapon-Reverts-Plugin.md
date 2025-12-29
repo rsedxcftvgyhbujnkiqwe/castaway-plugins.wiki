@@ -106,12 +106,12 @@ https://youtu.be/QF7urRJIgrE
 		- Mad Milk
 		- Quick-Fix
 		- _This list of memory patch based reverts might not be updated. Check out reverts.sp and look for [reverts that are inside #if and #endif lines](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/64fc6663707a776aa5ebcdb01530c1ee34587ab2/scripting/reverts.sp#L573)._
-- Finally, after confirming everything works as intended, you may now want to set up which weapons you want to be reverted. Check out the [weapon reverts list](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List) and the [available reverted weapon pre-sets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets)
+- Finally, after confirming everything works as intended, you may now want to set up which weapons you want to be reverted. Check out the [weapon reverts list](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List) and the [available reverted weapon server config pre-sets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets)
 
 ### Additional notes
 - The weapon reverts plugin is not fully tested on Mann vs. Machine mode and in Freaky Fair. The plugin technically works in those modes, but there will be bugs.
 - Make sure the specifications of your TF2 server can handle the reverts plugin. The plugin might use _some_ resources, especially when bundled with other plugins. Always check the CPU and RAM usage of your server.
-- Hard-restarting the server is a good practice in case bugs pop up with the reverts plugin.
+- Hard-restarting the server in case bugs pop up with the reverts plugin over time may fix those bugs.
 - If there are any problems that come up, please go to the [Castaway.tf Steam Group Forums and list your problem in this thread](https://steamcommunity.com/groups/castawaytf/discussions/0/601891815092704779/). 
 
 ## See also
