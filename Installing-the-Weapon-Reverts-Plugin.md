@@ -113,6 +113,7 @@ https://youtu.be/QF7urRJIgrE
 - Make sure the specifications of your TF2 server can handle the reverts plugin. The plugin might use _some_ resources, especially when bundled with other plugins. Always check the CPU and RAM usage of your server.
 - Hard-restarting the server in case bugs pop up with the reverts plugin over time may fix those bugs.
 - If there are any problems that come up, please go to the [Castaway.tf Steam Group Forums and list your problem in this thread](https://steamcommunity.com/groups/castawaytf/discussions/0/601891815092704779/). 
+- Running the server on Linux is recommended over running it on Windows with the plugin. Windows servers tend to have issues.
 
 ## See also
 - [Useful Links on Running the Reverts Plugin in Your Own Server](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Useful-Links-on-How-to-Run-TF2-Weapon-Reverts-in-Your-Own-Server)
