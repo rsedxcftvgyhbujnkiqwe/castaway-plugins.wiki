@@ -1,6 +1,6 @@
 ## Intro
 
-<img height="639" alt="image" src="https://github.com/user-attachments/assets/0f5a02c1-a05b-4418-9e70-834048f14fd8" />
+<img alt="image" src="https://github.com/user-attachments/assets/0f5a02c1-a05b-4418-9e70-834048f14fd8" />
 
 An example of a server running the Extended Weapon Reverts plugin
 
