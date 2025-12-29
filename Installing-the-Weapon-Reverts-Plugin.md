@@ -1,6 +1,8 @@
 ## Intro
 
-Put image here
+<img width="1102" height="639" alt="image" src="https://github.com/user-attachments/assets/0f5a02c1-a05b-4418-9e70-834048f14fd8" />
+
+An example of a server running the Extended Weapon Reverts plugin
 
 > ## Content
 > - [Needed files](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#needed-files)
@@ -9,6 +11,7 @@ Put image here
 >	- [MetaMod and SourceMod](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#metamod-and-sourcemod)
 >	- [Compiling](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#compiling)
 > - [See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#see-also)
+> - [Additional Notes](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#additional-notes)
 
 ## Needed Files
 - 32 bit server/sourcemod - 64 bit not currently supported
@@ -73,7 +76,7 @@ https://youtu.be/QF7urRJIgrE
 - Once installation is complete, you may now try running the plugin on your server.
 - When first starting up the server, make sure you pay extra attention to the server console for any errors that may pop up.
 - After the server loads in all the plugins and such, type the following commands:
-	- `sm version` - Check if you have SourceMod in the server
+	- `sm version` - Check if you have SourceMod in the server. Should be either version 1.12 or version 1.13.
 	- `sm plugins list` - Check for `"TF2 Weapon Reverts Extended" (x.x.x-<OS NAME HERE>32) by Bakugo, NotnHeavy, random, huutti, VerdiusArcana, MindfulProtons, EricZhang456` somewhere in the list. 
 	- If the server is on Windows, it should state Windows at the end, and for Linux, it should state Linux at the end.
 		- Additionally, check for the following plugins in the plugins list (version numbers should be the latest as much as possible):
@@ -82,7 +85,10 @@ https://youtu.be/QF7urRJIgrE
 		- `"[TF2] Condition Manager" (x.x.x) by Scag` (this corresponds to TF2 Condition Hooks mentioned earlier)
 		- `"[TF2] TF2Attributes" (x.x.x) by FlaminSarge`
 	- Once these plugins are listed, the reverts plugin should be hopefully be installed without problems.
-- Next, confirm if the memory patch weapon reverts work correctly. When you spawn in the game, the description for a reverted weapon should pop up in the text chat.
+- Next, confirm if the memory patch weapon reverts work correctly. Connect to the server you set up.
+	- When you spawn in the game, the description for a reverted weapon should pop up in the text chat.
+	- Type `!reverts` in text chat to see if the menu works and test out the options. If your game runs on a supported language, the info should display in the corresponding language.
+	- Type `!revertsinfo` or `sm_revertsinfo` to see the full list of weapons currently reverted in the Developer Console.
 	- The fastest way to check is to switch to the Sandvich (assuming the plugin uses the default settings), taking some self-damage by jumping off a high ledge (or via hurtme with sv_cheats 1), dropping the Sandvich via alt-fire, then picking it up to see if it heals you.
 	- Another quick way to check if the memory patches work is to go Sniper, use any Sniper Rifle primary, scope in, shoot, then jump immediately to test out the Sniper Jump Scope revert. If you're able to jump immediately after firing a scoped shot, the memory patches should be working correctly.
 	- If you want to fully test out all the memory patch based reverts, try testing out these weapons and see if their behavior matches the reverts description:
@@ -101,6 +107,12 @@ https://youtu.be/QF7urRJIgrE
 		- Quick-Fix
 		- _This list of memory patch based reverts might not be updated. Check out reverts.sp and look for [reverts that are inside #if and #endif lines](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/64fc6663707a776aa5ebcdb01530c1ee34587ab2/scripting/reverts.sp#L573)._
 - Finally, after confirming everything works as intended, you may now want to set up which weapons you want to be reverted. Check out the [weapon reverts list](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Revert-List) and the [available reverted weapon pre-sets](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Config-Presets)
+
+### Additional notes
+- The weapon reverts plugin is not fully tested on Mann vs. Machine mode and in Freaky Fair. The plugin technically works in those modes, but there will be bugs.
+- Make sure the specifications of your TF2 server can handle the reverts plugin. The plugin might use _some_ resources, especially when bundled with other plugins. Always check the CPU and RAM usage of your server.
+- Hard-restarting the server is a good practice in case bugs pop up with the reverts plugin.
+- If there are any problems that come up, please go to the [Castaway.tf Steam Group Forums and list your problem in this thread](https://steamcommunity.com/groups/castawaytf/discussions/0/601891815092704779/). 
 
 ## See also
 - [Useful Links on Running the Reverts Plugin in Your Own Server](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Useful-Links-on-How-to-Run-TF2-Weapon-Reverts-in-Your-Own-Server)
