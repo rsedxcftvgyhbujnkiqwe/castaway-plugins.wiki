@@ -32,6 +32,7 @@
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
 ### December 29, 2025
+- **[Server] Reverted the Sandvich to pre-February 14, 2012, Blutsauger to release, Buff Banner to release, Equalizer/Escape Plan to pre-Hatless Update, Wrangler to pre-Love & War, and Rescue Ranger to pre-Tough Break.**
 - **[Plugin] Fixed reverted Shortstop autoreload bug for shoveless variants by forcing a reload whenever alt-fire is pressed.**
 - **[Plugin] Fixed reverted Ambassador long-range headshots not counting towards the headshot score. This only applies to every first headshot after the 1.0 s accuracy cooldown.**
 - **[Plugin] Fully reverted the projectile hitboxes for both the Pomson 6000 and Righteous Bison variants back to the original 48x48x48 hammer units sized projectile cube hitbox.**
