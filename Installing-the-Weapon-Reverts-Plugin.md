@@ -53,7 +53,11 @@ https://youtu.be/QF7urRJIgrE
 - After that, you need to install the other dependencies. Installation is just a simple copy-paste, and there is no need for compiling their .sp files:
 	- TF2Items
 	- More Colors
-- Once you have the dependencies installed, you have **2 (TWO)** methods to proceed: **1.** run the pre-compiled plugin, or **2.** compile the reverts.sp plugin yourself. Compiling it yourself is recommended for more control.
+- Once you have the dependencies installed, you have **2 (TWO)** methods to proceed: 
+	- **1.** [Run the pre-compiled plugin](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#method-1-pre-compiled)
+		- Recommended for the non-technically inclined
+	- **2.** [Compile the reverts.sp plugin yourself](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Installing-the-Weapon-Reverts-Plugin#method-2-self-compiled)
+		- Compiling it yourself is recommended for more control.
 
 #### **Method 1. Pre-compiled**
 - See Actions page, click the latest workflow (topmost), go to Artifacts, download either package-1.12/1.13.zip depending on what SourceMod version you have.
