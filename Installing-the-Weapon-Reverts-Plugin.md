@@ -60,7 +60,7 @@ https://youtu.be/QF7urRJIgrE
 		- Compiling it yourself is recommended for more control.
 
 #### **Method 1. Pre-compiled**
-- See (Actions page)[https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/releases], click the latest workflow (topmost), go to Artifacts, download either package-1.12/1.13.zip depending on what SourceMod version you have.
+- See [Actions page](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/releases), click the latest workflow (topmost), go to Artifacts, download either package-1.12/1.13.zip depending on what SourceMod version you have.
 - Extract the contents to `tf\addons\sourcemod`.
 - Go to `tf\addons\sourcemod\plugins`
 - Check what OS you use (Linux or Windows). 
