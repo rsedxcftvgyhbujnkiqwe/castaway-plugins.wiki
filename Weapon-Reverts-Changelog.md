@@ -34,6 +34,17 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### January 18, 2026
+- **[Plugin] Added pre-Tough Break Vaccinator Variant**
+  - *Reverted to pre-toughbreak, +50% Uber rate, -66% Uber rate on overhealed patients, you are healed for 10% of the matched incoming damage on patient*
+- **[Plugin] Added pre-Pyromania Bonk variant**
+  - *Reverted to pre-pyromania, no post-effect slowdown, effect lasts 6 seconds*
+- **[Plugin] Minigun ramp-up revert is now fully patchless**
+- **[Plugin] Old-style Dead Ringer does not reduce debuff duration**
+- **[Plugin] Code refactoring**
+  - Relevant reverts: Dead Ringer, Spy-cicle, Buff Banner, Phlogistinator, Grenade Launchers, Stickybomb Launchers, Swords, Gunslinger
+- **[Plugin] Renamed pre-2011 Spy-cicle to release Spy-cicle**
+
 ### January 10, 2026
 - **[Plugin] Added Pre-July 2011 Buffalo Steak Sandvich variant with no cooldown at full health and weapon switching and also reverted the no cooldown mechanic to pre-2011 Steak variants.**
 	- Replaces the pre-February 14, 2012 variant with the pre-Manniversary variant which is the same but has the no cooldown at full health bug.
