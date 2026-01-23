@@ -144,13 +144,10 @@ Alternatively, you can simply pass `NO_MEMPATCHES=` as a command line argument w
 
 ### Reverts that use memory patches
 
-- Heavy Minigun ramp up (All miniguns)
 - Cozy Camper
 - Dragon's Fury
 - Disciplinary Action
 - Quick-Fix
-- Wrangler
-- Rescue Ranger
 - Mad Milk
 
 ## Contributing/Modding
