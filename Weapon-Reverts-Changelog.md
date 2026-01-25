@@ -35,6 +35,12 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### January 25, 2026
+- **[Plugin] Added the remaining Polycount item set bonus reverts for Medic (Medieval Medic) and Soldier (Tank Buster).**
+   - Medieval Medic - Restored release item set bonus, +1 health regenerated per second on wearer. Equip the Crusader's Crossbow and Amputator to gain the bonus, the hat is not required
+   - Tank Buster - Restored release item set bonus, +20% sentry damage resist on wearer. Equip the Black Box and Battalion's Backup to gain the bonus, the hat is not required
+- **[Plugin] Updated localization files and code.**
+
 ### January 23, 2026
 - **[Plugin] Did [various fixes](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/pull/379) and code refactoring**
 	- Relevant reverts: Sandman, Natascha, Shortstop
