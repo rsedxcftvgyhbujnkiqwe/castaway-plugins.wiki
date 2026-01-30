@@ -35,6 +35,10 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### January 30, 2026
+- **[Plugin] Added pre-Gun Mettle Vaccinator variant**
+  - *Pre-GM: full crit base resist, bubbles gone when cut off, no overhealed Uber rate penalties, no Uber rate penalty from multiple healers, only 1 resist on patient, 25% HP regen on proper resist, +50% Uber rate, -66% overheal build rate*
+
 ### January 25, 2026
 - **[Plugin] Added the remaining Polycount item set bonus reverts for Medic (Medieval Medic) and Soldier (Tank Buster).**
    - Medieval Medic - Restored release item set bonus, +1 health regenerated per second on wearer. Equip the Crusader's Crossbow and Amputator to gain the bonus, the hat is not required
