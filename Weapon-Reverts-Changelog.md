@@ -7,6 +7,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2026**
+> * [February 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#february-1-2026)
 > * [January 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#january-4-2026)
 >
 > **2025**
@@ -34,6 +35,10 @@
 ## Changelog
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
+
+### February 1, 2026
+- **[Plugin] Updated post-Gun Mettle Dalokohs Bar to not require a memory patch revert.**
+- **[Plugin] Updated localization files, updated cfg files.**
 
 ### January 30, 2026
 - **[Plugin] Added pre-Gun Mettle Vaccinator variant**
