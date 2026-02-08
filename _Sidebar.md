@@ -33,3 +33,4 @@
 
 - _[Castaway.tf Website](https://castaway.tf/)_
 - _[Castaway.tf Steam Group](https://steamcommunity.com/groups/castawaytf)_
+- _[Castaway.tf Forums](https://forums.castaway.tf/)_
