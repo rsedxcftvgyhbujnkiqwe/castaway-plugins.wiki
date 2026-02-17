@@ -39,7 +39,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
 ### February 17, 2026
 - **[Plugin] Added revert to be able to detonate stickybombs as Demoman while taunting.**
 - **[Plugin] Added more Pretty Boy's Pocket Pistol Variants (Pre-Jungle Inferno, Pre-Tough Break)**
-- **[Plugin] Offsetted reverted Short Circuit particle origin**
+- **[Plugin] Added an offset to reverted Short Circuit particle origin**
 - **[Plugin] Updated localization files**
 
 ### February 1, 2026
