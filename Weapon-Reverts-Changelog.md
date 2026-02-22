@@ -36,6 +36,14 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### February 21, 2026
+- **[Plugin] Refactored item set code**
+- **[Plugin] Added Special Delivery set variant that allows any stock melee/reskin to be used**
+- **[Plugin] Medieval Medic item set now has full health regeneration**
+- **[Plugin] Rewrote reverted Vaccinator heal amount to always round up (ceil) the self-healing on damage matched on the patient**
+- **[Plugin] Fixed a bug with the reverted Powerjack that caused more healing than intended**
+- **[Plugin] Updated item phrases**
+
 ### February 17, 2026
 - **[Plugin] Added revert to be able to detonate stickybombs as Demoman while taunting.**
 - **[Plugin] Added more Pretty Boy's Pocket Pistol Variants (Pre-Jungle Inferno, Pre-Tough Break)**
