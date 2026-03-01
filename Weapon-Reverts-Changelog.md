@@ -36,6 +36,16 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### February 28, 2026
+- **[Plugin] Breaking changes:**
+  - Stickybomb revert disabled by default
+  - Pre-Jungle Inferno Darwin's Danger Shield is the base variant again
+  - Pre-Meet your Match Soda Popper is now the base variant
+- **[Plugin] Fixed a bug where cloak would not be drained by 50% when using any 'new-style' Dead Ringer version (Gun Mettle and later)**
+- **[Plugin] Old-style Dead Ringer uses the game's feign buffs again for feigning the death status on the scoreboard/team status HUD**
+  - Speed-boost sound plays again client-side
+- **[Plugin] Code refactoring**
+
 ### February 21, 2026
 - **[Plugin] Refactored item set code**
 - **[Plugin] Added Special Delivery set variant that allows any stock melee/reskin to be used**
