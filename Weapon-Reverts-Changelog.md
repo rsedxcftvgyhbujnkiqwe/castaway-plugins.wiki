@@ -7,6 +7,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2026**
+> * [March 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#march-10-2026)
 > * [February 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#february-1-2026)
 > * [January 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#january-4-2026)
 >
@@ -35,6 +36,12 @@
 ## Changelog
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
+
+### March 10, 2026
+- **Plugin changes**
+  - Pre-Gun Mettle Natascha slowdown has distance falloff based on the formula obtained from decompilation of a pre-Gun Mettle build of TF2
+  - Release Cow Mangler has 150% close range rampup (from 125%)
+  - Minor code tweaks
 
 ### February 28, 2026
 - **[Plugin] Breaking changes:**
