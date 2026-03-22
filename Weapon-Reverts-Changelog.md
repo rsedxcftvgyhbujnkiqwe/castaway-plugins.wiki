@@ -37,6 +37,13 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### March 22, 2026
+- **Plugin changes**
+  - **The Great Reverts Purge**
+    - Removed many reverts deemed pointless or unnecessary. See the [commit](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/commit/97f86f850a3f783832547c7c9c0a49e1d7e8b4ba) for more details.
+  - Increased the slowdown strength for 2010 Natascha from 60% to 75%, as well as making it slow enemies who are being healed. Obtained from decompilation of a 2010 build of TF2.
+  - Natascha variants pre-Gun Mettle no longer slow disguised Spies.
+
 ### March 10, 2026
 - **Plugin changes**
   - Pre-Gun Mettle Natascha slowdown has distance falloff based on the formula obtained from decompilation of a pre-Gun Mettle build of TF2
