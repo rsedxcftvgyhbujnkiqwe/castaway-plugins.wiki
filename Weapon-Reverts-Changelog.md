@@ -37,6 +37,12 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### March 25, 2026
+- **Plugin changes**
+  - Old Dead Ringer uses the armor duration reduction formula obtained from reverse-engineering a pre-Gun Mettle build of TF2.
+  - Code cleanup
+  - Updated phrases
+
 ### March 22, 2026
 - **Plugin changes**
   - **The Great Reverts Purge**
