@@ -7,6 +7,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2026**
+> * [April 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#april-3-2026)
 > * [March 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#march-10-2026)
 > * [February 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#february-1-2026)
 > * [January 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#january-4-2026)
@@ -36,6 +37,15 @@
 ## Changelog
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
+
+### April 3, 2026
+- **Plugin changes**
+  - Added pre-April 2010 Sandman variant
+    - Same as base version except stunned players have a 10% speed reduction instead of 50%.
+    - Sandman variants pre-WAR! Update have been moved up by 1.
+    - Should be the last variant added to the plugin.
+  - Natascha variants pre-Gun Mettle no longer slow invulnerable players.
+  - Fixed a bug where pre-Classless Update Sandman could stun friendly ÜberCharges.
 
 ### March 25, 2026
 - **Plugin changes**
