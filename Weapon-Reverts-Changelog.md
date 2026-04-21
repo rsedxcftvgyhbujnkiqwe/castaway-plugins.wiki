@@ -38,6 +38,17 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### April 21, 2026
+- **Plugin changes**
+  - Added support for picking up dropped weapons
+    - Given this, added Medigun revert where dropped Medigun charge does not decay over time.
+  - Pre-April 2010 Sandman:
+    - Removed 10% base speed penalty
+    - Added 50% movement stun (slowdown, speed is capped at approx 225 HU/s)
+    - Obtained from decompilation of a pre-April 2010 build of TF2.
+  - Code refactoring
+    - Relevant reverts: Equalizer, Sandvich, Amputator, Dead Ringer, Vaccinator, Wrangler, Gunboats, Sandman, Gunslinger
+
 ### April 3, 2026
 - **Plugin changes**
   - Added pre-April 2010 Sandman variant
