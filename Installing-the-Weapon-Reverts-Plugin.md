@@ -19,9 +19,6 @@ An example of a server running the Extended Weapon Reverts plugin
 - TF2Items (**Only copy-paste the files, compiling tf2items_manager.sp is NOT needed**): https://forums.alliedmods.net/forumdisplay.php?f=146
 - TF2Attributes (must be compiled): https://github.com/FlaminSarge/tf2attributes
 - TFUtils (must be compiled): https://github.com/nosoop/SM-TFUtils
-- TF2 Condition Hooks (must be compiled): https://github.com/Scags/TF2-Condition-Hooks
-	- Modified source file (!!!Use this or it will not work!!!): https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/scripting/tf2condhooks.sp
-	- Gamedata (!!!Use this or it will not work!!!): https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/blob/master/gamedata/tf2.condmgr.txt
 - Source Scramble (must be compiled): https://github.com/nosoop/SMExt-SourceScramble
 - More Colors (the include file is needed): https://forums.alliedmods.net/showthread.php?t=185016
 
@@ -48,7 +45,6 @@ https://youtu.be/QF7urRJIgrE
 - Next are the **dependencies that need to be compiled from their respective .sp files**. These are:
 	- TF2Attributes
 	- TFUtils
-	- TF2 Condition Hooks
 	- Source Scramble
 - After that, you need to install the other dependencies. Installation is just a simple copy-paste, and there is no need for compiling their .sp files:
 	- TF2Items
@@ -104,7 +100,6 @@ https://youtu.be/QF7urRJIgrE
 		- Additionally, check for the following plugins in the plugins list (version numbers should be the latest as much as possible):
 		- `"TF2 Utils" (x.x.x) by nosoop`
 		- `"Source Scramble Manager" (x.x.x) by nosoop`
-		- `"[TF2] Condition Manager" (x.x.x) by Scag` (this corresponds to TF2 Condition Hooks mentioned earlier)
 		- `"[TF2] TF2Attributes" (x.x.x) by FlaminSarge`
 	- Once these plugins are listed, the reverts plugin should be hopefully be installed without problems.
 - Next, confirm if the memory patch weapon reverts work correctly. Connect to the server you set up.
