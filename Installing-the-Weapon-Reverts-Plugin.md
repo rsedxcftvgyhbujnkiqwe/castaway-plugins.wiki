@@ -17,10 +17,10 @@ An example of a server running the Extended Weapon Reverts plugin
 ## Needed Files
 - 32 bit server/sourcemod - 64 bit not currently supported
 - TF2Items (**Only copy-paste the files, compiling tf2items_manager.sp is NOT needed**): https://forums.alliedmods.net/forumdisplay.php?f=146
-- TF2Attributes (must be compiled): https://github.com/FlaminSarge/tf2attributes
-- TFUtils (must be compiled): https://github.com/nosoop/SM-TFUtils
-- Source Scramble (must be compiled): https://github.com/nosoop/SMExt-SourceScramble
-- More Colors (the include file is needed): https://forums.alliedmods.net/showthread.php?t=185016
+- TF2Attributes: https://github.com/FlaminSarge/tf2attributes
+- TFUtils: https://github.com/nosoop/SM-TFUtils
+- Source Scramble: https://github.com/nosoop/SMExt-SourceScramble
+- More Colors (the include file is needed, if not already present): https://forums.alliedmods.net/showthread.php?t=185016
 
 ## Installation
 
