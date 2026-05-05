@@ -46,7 +46,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
     - *Reverted to pre-Hatless Update, rage builds via damage taken (175 damage total), no health bonus, 35% sentry resistance (from 50%)*
     - Disabled by default
   - Added release Wrangler
-    - *"Reverted to release, fully repair and refill while shielded, increased long-range accuracy, no damage falloff beyond scan range, damage rampup based on user's position*
+    - *Reverted to release, fully repair and refill while shielded, increased long-range accuracy, no damage falloff beyond scan range, damage rampup based on user's position*
   - Grenade revert changes:
     - Grenades have 112 base damage
     - Tweaked damage variance
