@@ -7,6 +7,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2026**
+> * [May 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#may-5-2026)
 > * [April 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#april-3-2026)
 > * [March 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#march-10-2026)
 > * [February 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#february-1-2026)
@@ -37,6 +38,25 @@
 ## Changelog
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
+
+### May 5, 2026
+- **Plugin changes**
+  - Re-added Tomislav sound revert with higher pitched firing sounds.
+  - Added Battalion's Backup revert
+    - *Reverted to pre-Hatless Update, rage builds via damage taken (175 damage total), no health bonus, 35% sentry resistance (from 50%)*
+    - Disabled by default
+  - Added release Wrangler
+    - *"Reverted to release, fully repair and refill while shielded, increased long-range accuracy, no damage falloff beyond scan range, damage rampup based on user's position*
+  - Grenade revert changes:
+    - Grenades have 112 base damage
+    - Tweaked damage variance
+  - Removed increased rampup for reverted Cow Mangler 5000.
+  - Massively simplified Ambassador revert code
+  - Reworked code for stun modifications.
+    - The Sandman revert no longer cancels an existing stun on the victim.
+  - Removed dependency on TF2CondHooks by integrating condition hooking into the plugin itself.
+  - Added server command to disable all reverts in the plugin `sm_reverts__disable_all`
+  - Code cleanup
 
 ### April 21, 2026
 - **Plugin changes**
