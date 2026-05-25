@@ -39,6 +39,19 @@
 
 _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
+### May 24, 2026
+- **Plugin changes**
+  - Heavily refactored Sandvich heal-on-self-drop code
+    - Added generic lunchbox revert
+  - Refactored code for the Dead Ringer and Razorback
+  - Buffalo Steak Sandvich speed boost/cap modifications are now handled via memory patches
+    - Previous implementation kept as patchless
+  - Added pre-February 2014 Short Circuit
+    - *Reverted to pre-February 7, 2014; primary fire destroys projectiles (costs 5 metal + 15 per projectile destroyed)*
+    - Same as pre-Gun Mettle but can receive metal from dispensers when active
+  - Axtinguisher (pre-Love&War) has "random crits" enabled and cannot deal crits vs non-burning players
+  - Persian Persuader revert now removes Plague debuff in Mannpower when healing from ammo
+
 ### May 5, 2026
 - **Plugin changes**
   - Re-added Tomislav sound revert with higher pitched firing sounds.
