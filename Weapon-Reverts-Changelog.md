@@ -44,6 +44,7 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
   - Heavily refactored Sandvich heal-on-self-drop code
     - Added generic lunchbox revert
   - Refactored code for the Dead Ringer and Razorback
+  - Reworked Cozy Camper to not use a memory patch
   - Buffalo Steak Sandvich speed boost/cap modifications are now handled via memory patches
     - Previous implementation kept as patchless
   - Added pre-February 2014 Short Circuit
