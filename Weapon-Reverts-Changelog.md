@@ -7,6 +7,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2026**
+> * [June 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#june-12-2026)
 > * [May 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#may-5-2026)
 > * [April 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#april-3-2026)
 > * [March 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#march-10-2026)
@@ -37,7 +38,23 @@
 
 ## Changelog
 
-_**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
+### June 20, 2026
+- Release Pomson revert damage no longer depends on the Bison revert
+  - Plugin now has both historically inaccurate and accurate variants
+- Updated phrases
+
+### June 13, 2026
+- Disciplinary Action revert no longer uses a memory patch.
+- Reworked Scout air-dash handling
+- Reworked Black Box to have its old heal attribute displayed on the inspect panel
+- Pre-Jungle Inferno Pocket Pistol now heals flat +5 health on any hit
+- Added pre-Summer 2013 Dead Ringer variant
+  - *Reverted to pre-Summer 2013, can refill via ammo (35% cap), 90% damage resist for 6s, no speedboost or afterburn immunity, no debuff reduction when cloaked*
+- Reverted mini-sentries now play a ding sound (hit did nothing) when trying to wrench boost
+- Updated phrases and premade configs
+
+### June 12, 2026
+- Changed weapon attribute application method. No longer uses TF2Items and applies attributes via TF2Attributes once weapons are spawned.
 
 ### May 24, 2026
 - **Plugin changes**
@@ -110,6 +127,8 @@ _**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [S
   - Pre-Gun Mettle Natascha slowdown has distance falloff based on the formula obtained from decompilation of a pre-Gun Mettle build of TF2
   - Release Cow Mangler has 150% close range rampup (from 125%)
   - Minor code tweaks
+
+_**NOTE: [Plugin] means a change applied to the weapon reverts plugin itself. [Server] means a change applied to the Castaway.tf game servers. [Plugin/Server] means changes are applied to both.**_
 
 ### February 28, 2026
 - **[Plugin] Breaking changes:**
