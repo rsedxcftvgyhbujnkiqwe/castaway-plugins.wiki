@@ -7,6 +7,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2026**
+> * [July 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#july-8-2026)
 > * [June 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#june-12-2026)
 > * [May 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#may-5-2026)
 > * [April 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#april-3-2026)
@@ -37,6 +38,22 @@
 > **[See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#see-also)**
 
 ## Changelog
+
+### July 9, 2026
+- Pre-Smissmas 2014 Tide Turner only regains charge from kills while charging and not from regular melee kills
+  - Booties and Claid are unaffected.
+- Reverted Loose Cannon now uses its pre-Tough Break knockback formula and no longer stunlocks the victim on hit.
+
+### July 8, 2026
+- [Code refactoring and various fixes](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/commit/1f8007cc4af817e7286d25c8c9056acf26d509e0)
+  - Fixed reverted Shortstop not using pistol ammo
+
+### June 30, 2026
+- Re-added some purged reverts
+  - Blutsauger - Reverted to release, no passive health regen penalty, no random crits, can heal off disguised spies
+  - Phlogistinator - Reverted to pre-January 20, 2016; activating MMMPH refills health, MMMPH requires 225 fire damage
+  - Red-Tape Recorder - Reverted to release, faster downgrade speed on upgraded enemy buildings (1.6 s)
+  - Splendid Screen - Reverted to release, 25% fire resist, no faster recharge, crit after bash, no debuff removal, full 85 base bash damage at any range
 
 ### June 20, 2026
 - Release Pomson revert damage no longer depends on the Bison revert
