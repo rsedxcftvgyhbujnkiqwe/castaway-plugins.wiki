@@ -39,6 +39,12 @@
 
 ## Changelog
 
+### July 17, 2026
+- Pre-Smissmas 2014 grenade revert is now historically accurate
+  - The game checks the saved entity handle on the projectile, and if it matches, it applies full damage. The projectile saves the entity handle only on direct hits. The revert always returns an invalid entity such that full damage is not applied and is varied on the hit location.
+    - Obtained from examining a pre-Smissmas 2014 build of TF2
+  - Random spread variance reverted to +/- 15%
+
 ### July 9, 2026
 - Pre-Smissmas 2014 Tide Turner only regains charge from kills while charging and not from regular melee kills
   - Booties and Claid are unaffected.
