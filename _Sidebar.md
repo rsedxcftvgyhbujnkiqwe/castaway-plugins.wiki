@@ -2,16 +2,6 @@
 
 - [Home](Home)
 
-## Server Settings and Plugins
-- [Castaway Server CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars)
-- [Old Quickplay Public Server Console Commands](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Old-Quickplay-Public-Server-Console-Commands)
-- _[Castaway Server Mapcycle (external link)](https://castaway.tf/tf/mapcycle.txt)_
-- [Chat Adverts (chat-adverts.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat%E2%80%90adverts.sp)>)
-- [Force Stalemate (forcestalemate.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)>)
-- [Votescramble (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Votescramble-Plugin)
-- [Nativevotes (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Nativevotes-Plugin)
-- [Miscellaneous Plugins](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins)
-
 ## Weapon Reverts Plugin
 
 - **[CHANGELOG](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog)**
@@ -22,6 +12,16 @@
 - [Weapon Reverts Plugin Translators List](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Localization-Translation-Credits)
 - _[Castaway Weapon Reverts Info (external link)](https://castaway.tf/reverts.html)_
 - [Mann vs. Machine Weapon Reverts (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-in-Mann-vs.-Machine-(MvM))
+
+## Server Settings and Plugins
+- [Castaway Server CVars](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Castaway-Server-CVars)
+- [Old Quickplay Public Server Console Commands](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Old-Quickplay-Public-Server-Console-Commands)
+- _[Castaway Server Mapcycle (external link)](https://castaway.tf/tf/mapcycle.txt)_
+- [Chat Adverts (chat-adverts.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Chat-Adverts-(chat%E2%80%90adverts.sp)>)
+- [Force Stalemate (forcestalemate.sp)](<https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Force-Stalemate-(forcestalemate.sp)>)
+- [Votescramble (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Votescramble-Plugin)
+- [Nativevotes (under construction)](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Nativevotes-Plugin)
+- [Miscellaneous Plugins](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Miscellaneous-Plugins)
 
 ## Guides
 
