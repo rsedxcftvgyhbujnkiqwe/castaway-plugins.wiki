@@ -7,6 +7,7 @@
 > **Specific dates can be selected by expanding the Pages box on the right side of the screen.**
 >
 > **2026**
+> * [August 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#august-1-2026)
 > * [July 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#july-8-2026)
 > * [June 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#june-12-2026)
 > * [May 2026](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#may-5-2026)
@@ -38,6 +39,18 @@
 > **[See also](https://github.com/rsedxcftvgyhbujnkiqwe/castaway-plugins/wiki/Weapon-Reverts-Changelog#see-also)**
 
 ## Changelog
+
+### August 1, 2026
+- Crusader's Crossbow and Sniper Rifle "jump scope" reverts are now available patchless
+- Fixed a critical oversight in Vaccinator uber gain code
+
+### July 31, 2026
+- Release Pomson variants now use the Pomson projectile rather than the Bison's projectile
+- Renamed "All Mediguns" revert to "All Dropped Mediguns"
+- Removed HUD meter from 2009 Sandvich
+- Ullapool Caber and Grenade reverts now use the game's internal logic for calculating close range ramp-up/random variance
+- Loose Cannon has increased blast radius if Grenade revert is enabled
+- Code refactoring
 
 ### July 17, 2026
 - Pre-Smissmas 2014 grenade revert is now historically accurate
