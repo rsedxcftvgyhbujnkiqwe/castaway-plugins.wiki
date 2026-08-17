@@ -40,6 +40,15 @@
 
 ## Changelog
 
+### August 15, 2026
+- Loose Cannon now has increased damage if Grenade revert is enabled
+- Removed close-range ramp-up for Wrangler variants with no fall-off
+- Fixed a bug where reflected Sandman balls wouldn't stun the owner if it had traveled less than 0.8 seconds and Bonk revert is enabled
+- Fixed Caber melee damage not having +/-15% variance with random spread enabled
+- Fixed Vita-Saw not retaining charge if the player changes melee weapons while dead
+- Fixed reflected cannonball impacts stunning players
+- Code refactoring for Crusader's Crossbow, Equalizer, Rescue Ranger, Sniper Rifle
+
 ### August 1, 2026
 - Crusader's Crossbow and Sniper Rifle "jump scope" reverts are now available patchless
 - Fixed a critical oversight in Vaccinator uber gain code
